@@ -3,26 +3,27 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="Find answers to common questions about joining, playing, and voting on the PyroCraft Minecraft server." data-i18n-attrs="{&quot;content&quot;: &quot;a0008&quot;}" />
 		<meta name="theme-color" content="#0b1118" />
 		<link rel="icon" type="image/png" href="../assets/logo.png" />
-        <title>Frequently Asked Questions | PyroCraft</title>
+        <title data-i18n-text="t0001">Frequently Asked Questions | PyroCraft</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+		<script src="../language.js" data-page-text="faq/en-faq.json"></script>
 		<script src="../theme.js"></script>
 		<script src="../animations.js" defer></script>
 		<script src="../external-links.js" defer></script>
-		<link rel="stylesheet" href="../style.css" />
-		<link rel="stylesheet" href="../redesign.css?v=10" />
-		<link rel="stylesheet" href="../theme-switch.css" />
+		<link rel="stylesheet" href="../universal.css" />
+		<link rel="stylesheet" href="faq.css" />
 	</head>
 	<body>
 		<div class="app-shell">
 			<main class="main-content" id="top">
 				<header class="topbar">
-					<a class="brand" id="brand-logo" href="../" aria-label="Pyrocraft home"><img class="brand-mark" src="../assets/logo.png" alt="" /><span>PyroCraft</span></a>
-					<nav class="site-nav" aria-label="Main"><a href="../">Home</a><a href="../settlements/">Settlements</a><a href="../community/">Community</a><a href="../commands/">Commands</a><a href="../rules/">Rules</a><a href="../faq/" aria-current="page">FAQ</a><a href="../vote/">Vote</a></nav>
-					<div class="topbar-actions"><fieldset class="theme-switch"><legend>Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span>System</span></label><label><input type="radio" name="theme" value="dark" /><span>Dark</span></label><label><input type="radio" name="theme" value="light" /><span>Light</span></label></div></fieldset></div>
+					<a class="brand" id="brand-logo" href="../" aria-label="Pyrocraft home" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0001&quot;}"><img class="brand-mark" src="../assets/logo.png" alt="" /><span><!--i18n:t0002-->PyroCraft</span></a>
+					<nav class="site-nav" aria-label="Main" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0002&quot;}"><a href="../"><!--i18n:t0003-->Home</a><a href="../settlements/"><!--i18n:t0004-->Settlements</a><a href="../community/"><!--i18n:t0005-->Community</a><a href="../commands/"><!--i18n:t0006-->Commands</a><a href="../rules/"><!--i18n:t0007-->Rules</a><a href="../faq/" aria-current="page"><!--i18n:t0008-->FAQ</a><a href="../vote/"><!--i18n:t0009-->Vote</a></nav>
+					<div class="topbar-actions"><details class="switcher-menu theme-menu"><summary aria-label="Theme" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0006&quot;}"></summary><fieldset class="theme-switch"><legend><!--i18n:t0010-->Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span><!--i18n:t0011-->System</span></label><label><input type="radio" name="theme" value="dark" /><span><!--i18n:t0012-->Dark</span></label><label><input type="radio" name="theme" value="light" /><span><!--i18n:t0013-->Light</span></label></div></fieldset></details><details class="switcher-menu language-menu"><summary aria-label="Language" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0007&quot;}"></summary><fieldset class="language-switch"><legend><!--i18n:t0014-->Language</legend><div class="language-options"><label><input type="radio" name="language" value="en" checked /><span><!--i18n:t0015-->English</span></label><label><input type="radio" name="language" value="nl" /><span><!--i18n:t0113-->Dutch</span></label></div></fieldset></details></div>
 				</header>
 
 				<div class="page-content" id="overview">
@@ -31,187 +32,187 @@
 					<div class="main-column">
 						<section class="welcome-row" style="align-items: flex-start;">
 							<div>
-								<p class="eyebrow">ABOUT OUR SERVER <span>•</span> Learn more about our server</p>
-								<h1>Frequently Asked <em>Questions</em></h1>
+								<p class="eyebrow"><!--i18n:t0016-->ABOUT OUR SERVER <span>•</span><!--i18n:t0018--> Learn more about our server</p>
+								<h1><!--i18n:t0019-->Frequently Asked <em><!--i18n:t0020-->Questions</em></h1>
 							</div>
 						</section>
 
                         <div class="panel">
                             <div class="faq-search">
-                                <label for="faq-search">Search questions</label>
-                                <input id="faq-search" type="search" placeholder="Search questions and answers" autocomplete="off" />
+                                <label for="faq-search"><!--i18n:t0021-->Search questions</label>
+                                <input id="faq-search" type="search" placeholder="Search questions and answers" autocomplete="off"  data-i18n-attrs="{&quot;placeholder&quot;: &quot;a0003&quot;}"/>
                                 <p class="faq-search-status" id="faq-search-status" aria-live="polite"></p>
                             </div>
                             <div class="faq-list" id="faq-list">
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="0">
                                 <button class="faq-question">
-                                    <span>How can I join Pyrocraft?</span>
+                                    <span><!--i18n:t0022-->How can I join Pyrocraft?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0023-->
                                             To join PyroCraft, open Minecraft Java 26.3, click "Multiplayer", then "Add Server", and paste the server address below into the second box. Then, click "Done" and select the server from your list to join.
                                         </p>
                                         <div class="server-address" id="connect">
-                                            <span>Server address</span>
-                                            <strong id="server-address">play.pyrocraft.world</strong>
-                                            <button id="copy-address" aria-label="Copy server address">
+                                            <span><!--i18n:t0024-->Server address</span>
+                                            <strong id="server-address"><!--i18n:t0025-->play.pyrocraft.world</strong>
+                                            <button id="copy-address" aria-label="Copy server address" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0004&quot;}"><!--i18n:t0026-->
                                                 Copy link
                                             </button>
                                         </div>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="0">
                                 <button class="faq-question">
-                                    <span>What is Pyrocraft?</span>
+                                    <span><!--i18n:t0027-->What is Pyrocraft?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0028-->
                                             PyroCraft is a vanilla+ Minecraft server that keeps the vanilla feel of the game while adding unique features and enhancements to improve the overall gameplay experience. PyroCraft features custom terrain, making exploration and building more engaging and dynamic.
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="0">
                                 <button class="faq-question">
-                                    <span>What can I expect when playing on Pyrocraft?</span>
+                                    <span><!--i18n:t0029-->What can I expect when playing on Pyrocraft?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0030-->
                                             When playing on PyroCraft, you can expect a vanilla+ Minecraft experience that maintains the classic feel of the game while introducing unique features and enhancements. You will encounter custom terrain that makes exploration and building more engaging and dynamic. Additionally, our friendly community is always ready to help new players get started and enjoy their time on the server.
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="0">
                                 <button class="faq-question">
-                                    <span>What makes Pyrocraft unique?</span>
+                                    <span><!--i18n:t0031-->What makes Pyrocraft unique?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0032-->
                                             PyroCraft stands out due to its vanilla+ approach, which enhances the classic Minecraft experience with unique features and custom terrain. This combination makes exploration and building more engaging and dynamic.
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="2">
                                 <button class="faq-question">
-                                    <span>Is PvP allowed on PyroCraft?</span>
+                                    <span><!--i18n:t0033-->Is PvP allowed on PyroCraft?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
-                                           Yes, PvP is allowed on PyroCraft, however, it is toggled off by default and can be enabled by typing this command in chat: "<code>/pvptoggle</code>"
+                                        <p><!--i18n:t0034-->
+                                           Yes, PvP is allowed on PyroCraft, however, it is toggled off by default and can be enabled by typing this command in chat: "<code><!--i18n:t0035-->/pvptoggle</code>"
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="1">
                                 <button class="faq-question">
-                                    <span>How do I earn money in PyroCraft?</span>
+                                    <span><!--i18n:t0037-->How do I earn money in PyroCraft?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0038-->
                                             There are multiple ways to earn money in PyroCraft. Here are a few methods:
                                         </p>
                                         <ul>
-                                            <li>Type "<code>/jobs browse</code>" in chat to view and join jobs.</li>
-                                            <li>Type "<code>/vote all</code>" in chat and follow the links to vote for our server.</li>
+                                            <li><!--i18n:t0039-->Type "<code><!--i18n:t0040-->/jobs browse</code><!--i18n:t0041-->" in chat to view and join jobs.</li>
+                                            <li><!--i18n:t0042-->Type "<code><!--i18n:t0043-->/vote all</code><!--i18n:t0044-->" in chat and follow the links to vote for our server.</li>
                                         </ul>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="1">
                                 <button class="faq-question" type="button">
-                                    <span>What do I get for voting?</span>
+                                    <span><!--i18n:t0045-->What do I get for voting?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>Each vote earns you a Voting Key, $250 in server balance, and one experience level. Take your key to spawn to claim an in-game reward. Voting also helps new players discover PyroCraft on public server lists.</p>
+                                        <p><!--i18n:t0046-->Each vote earns you a Voting Key, $250 in server balance, and one experience level. Take your key to spawn to claim an in-game reward. Voting also helps new players discover PyroCraft on public server lists.</p>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="1">
                                 <button class="faq-question" type="button">
-                                    <span>How do I vote for PyroCraft?</span>
+                                    <span><!--i18n:t0047-->How do I vote for PyroCraft?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>Join the server and type <code>/vote all</code> in chat, then follow the voting links. Enter your exact Minecraft username on each site, stay logged into the server, and leave at least one open inventory slot for your rewards.</p>
+                                        <p><!--i18n:t0048-->Join the server and type <code><!--i18n:t0049-->/vote all</code><!--i18n:t0050--> in chat, then follow the voting links. Enter your exact Minecraft username on each site, stay logged into the server, and leave at least one open inventory slot for your rewards.</p>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="1">
                                 <button class="faq-question" type="button">
-                                    <span>Where do I use my Voting Key?</span>
+                                    <span><!--i18n:t0051-->Where do I use my Voting Key?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>Take your Voting Key to spawn and use it there to claim an in-game reward.</p>
+                                        <p><!--i18n:t0052-->Take your Voting Key to spawn and use it there to claim an in-game reward.</p>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="1">
                                 <button class="faq-question" type="button">
-                                    <span>What should I do if I don't receive my vote rewards?</span>
+                                    <span><!--i18n:t0053-->What should I do if I don't receive my vote rewards?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>Double-check that you entered your exact Minecraft username and wait up to two minutes. If your rewards still haven't arrived, report the issue in the PyroCraft Discord reports channel.</p>
+                                        <p><!--i18n:t0054-->Double-check that you entered your exact Minecraft username and wait up to two minutes. If your rewards still haven't arrived, report the issue in the PyroCraft Discord reports channel.</p>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="1">
                                 <button class="faq-question" type="button">
-                                    <span>How often can I vote?</span>
+                                    <span><!--i18n:t0055-->How often can I vote?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>Each voting site has its own reset schedule. Check the note beside each link on the voting page to see when you can vote there again.</p>
+                                        <p><!--i18n:t0056-->Each voting site has its own reset schedule. Check the note beside each link on the voting page to see when you can vote there again.</p>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="0">
                                 <button class="faq-question" type="button">
-                                    <span>What Minecraft version does PyroCraft support?</span>
+                                    <span><!--i18n:t0057-->What Minecraft version does PyroCraft support?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>The server currently lists Minecraft Java Edition 26.3 as its version.</p>
+                                        <p><!--i18n:t0058-->The server currently lists Minecraft Java Edition 26.3 as its version.</p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="2">
                                 <button class="faq-question" type="button">
-                                    <span>Are farms and redstone machines allowed?</span>
+                                    <span><!--i18n:t0059-->Are farms and redstone machines allowed?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0060-->
                                             Farms and redstone machines can be useful for gathering
                                             resources and automating tasks, so we generally allow it
                                             as long as it creates no server lag.
@@ -219,14 +220,14 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="3">
                                 <button class="faq-question" type="button">
-                                    <span>Can I build with other players?</span>
+                                    <span><!--i18n:t0061-->Can I build with other players?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0062-->
                                             You can work with other players on shared building
                                             projects. Make sure everyone involved agrees on the
                                             plans and has permission to build in the area.
@@ -234,40 +235,40 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="3">
                                 <button class="faq-question" type="button">
-                                    <span>Can I create my own town or kingdom?</span>
+                                    <span><!--i18n:t0063-->Can I create my own town or kingdom?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0064-->
                                             Yes! Our server has a built-in lands plugin, allowing you to create a kingdom!
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="2">
                                 <button class="faq-question" type="button">
-                                    <span>Is griefing allowed?</span>
+                                    <span><!--i18n:t0065-->Is griefing allowed?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0066-->
                                             No. 
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="2">
                                 <button class="faq-question" type="button">
-                                    <span>What happens if another player steals my items?</span>
+                                    <span><!--i18n:t0067-->What happens if another player steals my items?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0068-->
                                             If you believe another player has stolen your items,
                                             report the incident to the staff team through the
                                             appropriate Discord reports channel. Include as much
@@ -276,51 +277,51 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="2">
                                 <button class="faq-question" type="button">
-                                    <span>Can I teleport to other players?</span>
+                                    <span><!--i18n:t0069-->Can I teleport to other players?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
-                                            Yes! Just type <code>/tpa [player_name]</code> 
+                                        <p><!--i18n:t0070-->
+                                            Yes! Just type <code><!--i18n:t0071-->/tpa [player_name]</code><!--i18n:t0072-->
                                             in chat, and from there they can accept your
-                                            request by just typing <code>/tpaccept</code>
+                                            request by just typing <code><!--i18n:t0073-->/tpaccept</code><!--i18n:t0074-->
                                             Or, if you want them to teleport to you, 
-                                            just type <code>/tpahere [player_name]</code>
+                                            just type <code><!--i18n:t0075-->/tpahere [player_name]</code>
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="2">
                                 <button class="faq-question" type="button">
-                                    <span>What happens when I die?</span>
+                                    <span><!--i18n:t0076-->What happens when I die?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
-                                            Just type <code>/back</code> to get your items
+                                        <p><!--i18n:t0077-->
+                                            Just type <code><!--i18n:t0078-->/back</code><!--i18n:t0079--> to get your items
                                             back. Yep, thats all! 
-                                            <br>
+                                            <br><!--i18n:t0080-->
                                             Unless you died in the void, lava, fire, or on
                                             a cactus, your items may have been destroyed.
-                                            <br>
+                                            <br><!--i18n:t0081-->
                                             If a server glitch causes you to lose your items,
                                             just report it to staff and we can help you!
                                         </p>
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="2">
                                 <button class="faq-question" type="button">
-                                    <span>Can I use client-side mods?</span>
+                                    <span><!--i18n:t0082-->Can I use client-side mods?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0083-->
                                             Sometimes. As long as they do not provide unfair
                                             advantages (Yes, we realize calling it this is
                                             kinda up for interpitation), you might be able
@@ -329,14 +330,14 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="3">
                                 <button class="faq-question" type="button">
-                                    <span>How can I suggest a new feature?</span>
+                                    <span><!--i18n:t0084-->How can I suggest a new feature?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0085-->
                                             Have an idea that could improve PyroCraft?
                                             Just leave it in our Reccomendations
                                             channel on our Discord!
@@ -344,14 +345,14 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="faq-item">
+                            <div class="faq-item" data-category="2">
                                 <button class="faq-question" type="button">
-                                    <span>Does PyroCraft have a world border?</span>
+                                    <span><!--i18n:t0086-->Does PyroCraft have a world border?</span>
                                     <span class="faq-icon"></span>
                                 </button>
                                 <div class="faq-answer">
                                     <div class="faq-answer-content">
-                                        <p>
+                                        <p><!--i18n:t0087-->
                                             Yes, at 25,000 blocks out, we have a world border.
                                             Border size may change if we get enough players.
                                         </p>
@@ -359,19 +360,19 @@
                                 </div>
                             </div>
 							</div>
-							<p class="faq-empty" id="faq-empty" hidden>No questions match that search.</p>
+							<p class="faq-empty" id="faq-empty" hidden><!--i18n:t0088-->No questions match that search.</p>
 						</div>
 					</div>
 
-                    <aside class="side-column" aria-label="FAQ help and links">
+                    <aside class="side-column" aria-label="FAQ help and links" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0005&quot;}">
                         <article class="community-card">
-                            <p>Can't find an answer?</p>
+                            <p><!--i18n:t0089-->Can't find an answer?</p>
                             <div style="flex-direction: column; gap: 8px;">
-                                <span style="color: #a0afb5; font-size: 11px; line-height: 1.5; display: block; margin-bottom: 6px;">
+                                <span style="color: #a0afb5; font-size: 11px; line-height: 1.5; display: block; margin-bottom: 6px;"><!--i18n:t0090-->
                                     Ask our community on Discord and we'll be happy to help.
                                 </span>
                                 <a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer" style="justify-content: center;">
-                                    <span class="community-icon discord-icon">◌</span>
+                                    <span class="community-icon discord-icon">◌</span><!--i18n:t0092-->
                                     Ask on Discord
                                 </a>
                             </div>
@@ -380,25 +381,25 @@
                         <article class="panel">
                             <div class="panel-heading">
                                 <div>
-                                    <h2>Quick links</h2>
-                                    <p>More PyroCraft information</p>
+                                    <h2><!--i18n:t0093-->Quick links</h2>
+                                    <p><!--i18n:t0094-->More PyroCraft information</p>
                                 </div>
                             </div>
                             <div class="latest-updates">
                                 <a class="update-preview" href="../vote/">
-                                    <div><strong>Vote for PyroCraft</strong><span>Earn keys and in-game rewards</span></div>
+                                    <div><strong><!--i18n:t0095-->Vote for PyroCraft</strong><span><!--i18n:t0096-->Earn keys and in-game rewards</span></div>
                                     <span class="update-arrow" aria-hidden="true">→</span>
                                 </a>
                                 <a class="update-preview" href="../">
-                                    <div><strong>Server home</strong><span>Server status and details</span></div>
+                                    <div><strong><!--i18n:t0098-->Server home</strong><span><!--i18n:t0099-->Server status and details</span></div>
                                     <span class="update-arrow" aria-hidden="true">→</span>
                                 </a>
                                 <a class="update-preview" href="../rules/">
-                                    <div><strong>Server rules</strong><span>Read the rules on Pyrocraft</span></div>
+                                    <div><strong><!--i18n:t0101-->Server rules</strong><span><!--i18n:t0102-->Read the rules on Pyrocraft</span></div>
                                     <span class="update-arrow" aria-hidden="true">→</span>
                                 </a>
                                 <a class="update-preview" href="../commands/">
-                                    <div><strong>Commands guide</strong><span>Server commands that you can use</span></div>
+                                    <div><strong><!--i18n:t0104-->Commands guide</strong><span><!--i18n:t0105-->Server commands that you can use</span></div>
                                     <span class="update-arrow" aria-hidden="true">→</span>
                                 </a>
                             </div>
@@ -409,27 +410,28 @@
 				<footer class="main-footer">
 					<div class="footer-brand">
 						<div class="footer-name">
-							<img src="../assets/logo.png" class="footer-logo">
+							<img src="../assets/logo.png" class="footer-logo" alt="">
 							<div>
-								<h1>Pyrocraft</h1>
-								<small>© 2026 KevoPyro. All rights reserved.</small>
+								<p class="footer-title"><!--i18n:t0107-->Pyrocraft</p>
+								<small><!--i18n:t0108-->© 2026 KevoPyro. All rights reserved.</small>
 							</div>
 						</div>
 					</div>
 					<span class="spacer"></span>
 					<div class="footer-links">
-						<h2>Links:</h2>
+						<h2><!--i18n:t0109-->Links:</h2>
 						<ul>
-							<li><a href="../vote/">Vote For Pyrocraft!</a></li>
-							<li><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener">Discord</a></li>
-							<li><a data-external-link="youtube" href="https://youtube.com/@kevopyro" target="_blank" rel="noopener">Youtube</a></li>
+							<li><a href="../vote/"><!--i18n:t0110-->Vote For Pyrocraft!</a></li>
+							<li><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener"><!--i18n:t0111-->Discord</a></li>
+							<li><a data-external-link="youtube" href="https://youtube.com/@kevopyro" target="_blank" rel="noopener"><!--i18n:t0112-->Youtube</a></li>
 						</ul>
 					</div>
 				</footer>
 			</main>
 		</div>
         <script>
-            document.addEventListener("DOMContentLoaded", () => {
+            window.pyroTextReady.then(({ page, format }) => {
+            const text = page.messages;
             const faqItems = [...document.querySelectorAll(".faq-item")];
             const faqQuestions = faqItems.map(item => item.querySelector(".faq-question"));
             const faqList = document.querySelector("#faq-list");
@@ -438,36 +440,11 @@
             const faqEmpty = document.querySelector("#faq-empty");
             const copyAddressButton = document.querySelector("#copy-address");
 
-            const categoryOrder = ["Getting Started", "Voting & Economy", "Gameplay & Rules", "Community & Building"];
-            const categoryByQuestion = new Map([
-                ["How can I join Pyrocraft?", "Getting Started"],
-                ["What is Pyrocraft?", "Getting Started"],
-                ["What can I expect when playing on Pyrocraft?", "Getting Started"],
-                ["What makes Pyrocraft unique?", "Getting Started"],
-                ["What Minecraft version does PyroCraft support?", "Getting Started"],
-                ["How often can I vote?", "Voting & Economy"],
-                ["How do I earn money in PyroCraft?", "Voting & Economy"],
-                ["How do I vote for PyroCraft?", "Voting & Economy"],
-                ["What do I get for voting?", "Voting & Economy"],
-                ["What should I do if I don't receive my vote rewards?", "Voting & Economy"],
-                ["Where do I use my Voting Key?", "Voting & Economy"],
-                ["Are farms and redstone machines allowed?", "Gameplay & Rules"],
-                ["Can I teleport to other players?", "Gameplay & Rules"],
-                ["Can I use client-side mods?", "Gameplay & Rules"],
-                ["Does PyroCraft have a world border?", "Gameplay & Rules"],
-                ["Is griefing allowed?", "Gameplay & Rules"],
-                ["Is PvP allowed on PyroCraft?", "Gameplay & Rules"],
-                ["What happens if another player steals my items?", "Gameplay & Rules"],
-                ["What happens when I die?", "Gameplay & Rules"],
-                ["Can I build with other players?", "Community & Building"],
-                ["Can I create my own town or kingdom?", "Community & Building"],
-                ["How can I suggest a new feature?", "Community & Building"],
-            ]);
+            const categoryOrder = text.categories;
             const groupedItems = new Map(categoryOrder.map(category => [category, []]));
 
             faqItems.forEach(item => {
-                const title = item.querySelector(".faq-question span")?.textContent.trim();
-                const category = categoryByQuestion.get(title) || "Other Questions";
+                const category = categoryOrder[Number(item.dataset.category)] || text.other;
                 if (!groupedItems.has(category)) groupedItems.set(category, []);
                 groupedItems.get(category).push(item);
             });
@@ -504,7 +481,9 @@
                     group.hidden = !group.querySelector(".faq-item:not([hidden])");
                 });
                 faqEmpty.hidden = visibleCount > 0;
-                faqSearchStatus.textContent = query ? `${visibleCount} ${visibleCount === 1 ? "result" : "results"}` : `${faqItems.length} questions`;
+                faqSearchStatus.textContent = query
+                    ? format(visibleCount === 1 ? text.result : text.results, { count: visibleCount })
+                    : format(text.questions, { count: faqItems.length });
             };
 
             faqSearch.addEventListener("input", filterFaq);
@@ -523,16 +502,16 @@
 
                 try {
                     await navigator.clipboard.writeText(address);
-                    copyAddressButton.textContent = "Link copied";
-                    copyAddressButton.setAttribute("aria-label", "Server address copied");
+                    copyAddressButton.textContent = text.linkCopied;
+                    copyAddressButton.setAttribute("aria-label", text.addressCopied);
                 } catch (error) {
-                    copyAddressButton.textContent = "Copy unavailable";
-                    copyAddressButton.setAttribute("aria-label", "Could not copy server address");
+                    copyAddressButton.textContent = text.copyUnavailable;
+                    copyAddressButton.setAttribute("aria-label", text.copyFailed);
                 }
 
                 window.setTimeout(() => {
-                    copyAddressButton.textContent = "Copy link";
-                    copyAddressButton.setAttribute("aria-label", "Copy server address");
+                    copyAddressButton.textContent = text.copyLink;
+                    copyAddressButton.setAttribute("aria-label", text.copyAddress);
                 }, 1600);
             });
 
@@ -559,7 +538,7 @@
                 }
                 });
             });
-            });
+            }).catch(error => console.error("Could not initialize FAQ text.", error));
 
         </script>
 	</body>

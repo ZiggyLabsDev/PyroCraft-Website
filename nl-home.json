@@ -1,0 +1,254 @@
+{
+  "text": {
+    "t0001": "PyroCraft | Your world, your story",
+    "t0002": {
+      "$ref": "skip_to_content"
+    },
+    "t0003": {
+      "$ref": "pyrocraft"
+    },
+    "t0005": {
+      "$ref": "home"
+    },
+    "t0006": {
+      "$ref": "settlements"
+    },
+    "t0007": {
+      "$ref": "community"
+    },
+    "t0008": {
+      "$ref": "commands"
+    },
+    "t0009": {
+      "$ref": "rules"
+    },
+    "t0010": {
+      "$ref": "faq"
+    },
+    "t0011": {
+      "$ref": "vote"
+    },
+    "t0012": {
+      "$ref": "theme"
+    },
+    "t0013": {
+      "$ref": "system"
+    },
+    "t0014": {
+      "$ref": "dark"
+    },
+    "t0015": {
+      "$ref": "light"
+    },
+    "t0016": {
+      "$ref": "language"
+    },
+    "t0017": {
+      "$ref": "english"
+    },
+    "t0018": " A MINECRAFT JAVA COMMUNITY",
+    "t0019": {
+      "$ref": "welcome_to_a_community",
+      "suffix": " "
+    },
+    "t0020": {
+      "$ref": "without_competition"
+    },
+    "t0021": "Find your place in a friendly Vanilla+ world. Build something brilliant, explore custom terrain, and make stories worth coming back for.",
+    "t0022": "Start your adventure ",
+    "t0024": "Explore PyroCraft ",
+    "t0026": "Checking status",
+    "t0027": "JAVA EDITION 26.3",
+    "t0028": "YOUR NEXT ADVENTURE AWAITS",
+    "t0029": "Made for exploring",
+    "t0031": "PyroCraft spawn",
+    "t0032": "PC / 01",
+    "t0033": "THE PYROCRAFT EXPERIENCE ",
+    "t0035": "Familiar game.",
+    "t0036": "Fresh possibilities.",
+    "t0037": "All the survival you love, with thoughtful extras that make this world your own.",
+    "t0038": "01 / EXPLORE",
+    "t0039": "Go beyond the familiar.",
+    "t0040": "Discover custom terrain and find a new favorite place to call home.",
+    "t0041": "02 / BUILD",
+    "t0042": "Claim your corner.",
+    "t0043": "Protect your builds, team up with friends, and create a town or kingdom with Lands.",
+    "t0044": "03 / PLAY YOUR WAY",
+    "t0045": "Make your own path.",
+    "t0046": "Earn with jobs, meet other players, and opt into PvP when you're ready.",
+    "t0047": "Pyrocraft. A small survival Minecraft server. But what makes it special? What sets it apart from other Minecraft servers?",
+    "t0048": "To be honest, PyroCraft isn't \"special.\" Not special in the way most would call special, and certainly not in ways you can see. It's special in a different way.",
+    "t0049": "Many could look at PyroCraft and say, \"Oh, custom terrain great for building and exploring? Rewards that you get for doing certain things and participating in certain events? A small player base? Yeah, sounds like the typical small Minecraft server.\"",
+    "t0050": "But, none of those features is what makes PyroCraft special. What sets it apart from other servers is the goal the owner, Kevo, had in mind while creating PyroCraft:",
+    "t0051": "\"Create a friendly, non-toxic place for people to make friends, without competition.\"",
+    "t0052": "Kevo wanted to make a server ",
+    "t0053": "where the goal wasn't to be the richest, be the biggest, be the strongest, or anything like that.",
+    "t0054": " All he wanted was a place for people from all around the world to come and play together, as friends but strangers. A place without competition. A place where it isn't about winning or losing. Kevo wanted a place where you can just have fun and make friends.",
+    "t0055": "And that place is PyroCraft.",
+    "t0056": "BUILT BY THE COMMUNITY ",
+    "t0058": "Every settlement has",
+    "t0059": "a story.",
+    "t0060": "Big plans, shared adventures, and places made by players. ",
+    "t0061": "Explore all settlements ↗",
+    "t0062": {
+      "$ref": "featured_settlement_01"
+    },
+    "t0063": {
+      "$ref": "the_ziggy_empire"
+    },
+    "t0064": {
+      "$ref": "a_player_created_empire_with_a_constitution_and_a_community_of_it"
+    },
+    "t0065": "Explore the empire ",
+    "t0067": {
+      "$ref": "settlement_02"
+    },
+    "t0068": {
+      "$ref": "shire"
+    },
+    "t0069": {
+      "$ref": "a_player_created_settlement_on_pyrocraft_more_details_coming_soon"
+    },
+    "t0070": {
+      "$ref": "settlement_03"
+    },
+    "t0071": {
+      "$ref": "yappy"
+    },
+    "t0072": {
+      "$ref": "the_server_owner_s_settlement_on_pyrocraft_more_details_coming_so"
+    },
+    "t0073": "YOUR COMMUNITY HUB ",
+    "t0075": "Stay in the ",
+    "t0076": "loop.",
+    "t0077": "Check the server or find your people. ",
+    "t0078": "Visit the community page ↗",
+    "t0079": "YOUR SERVER AT A GLANCE",
+    "t0080": "SAY HELLO",
+    "t0081": {
+      "$ref": "online_now"
+    },
+    "t0082": {
+      "$ref": "unavailable"
+    },
+    "t0083": {
+      "$ref": "checking_server_data"
+    },
+    "t0084": {
+      "$ref": "checking_player_data"
+    },
+    "t0085": "GOOD TO HAVE YOU HERE",
+    "t0086": "Better together.",
+    "t0087": "Find friends, get help, and support the server.",
+    "t0088": "Join our Discord ",
+    "t0090": "Watch on YouTube ",
+    "t0092": "Vote & earn rewards ",
+    "t0094": "Browse the FAQ ",
+    "t0096": "Server uptime",
+    "t0098": {
+      "$ref": "collecting_data"
+    },
+    "t0099": {
+      "$ref": "waiting_for_history"
+    },
+    "t0100": "Uptime history",
+    "t0102": "Server location",
+    "t0104": "Amsterdam",
+    "t0105": "Netherlands",
+    "t0106": "Daily restart",
+    "t0107": "Restart Time Unavalible",
+    "t0108": "Next Restart",
+    "t0109": "YOUR NEXT CHAPTER STARTS HERE ",
+    "t0111": "Come on in.",
+    "t0112": "We'll save you a spot.",
+    "t0113": "Getting started only takes a moment. Bring your curiosity; the rest is up to you.",
+    "t0114": "MINECRAFT JAVA SERVER ADDRESS",
+    "t0115": {
+      "$ref": "play_pyrocraft_world"
+    },
+    "t0116": {
+      "$ref": "copy_address"
+    },
+    "t0118": "Open Minecraft Java",
+    "t0119": "Use Java Edition 26.3 to play.",
+    "t0121": "Add the server",
+    "t0122": "Choose Multiplayer, then Add Server, and paste the address.",
+    "t0124": "Join the world",
+    "t0125": "Select PyroCraft, hop in, and start exploring.",
+    "t0126": "Explore the quick-start commands ",
+    "t0128": {
+      "$ref": "pyrocraft"
+    },
+    "t0130": {
+      "$ref": "a_world_worth_coming_back_to"
+    },
+    "t0131": {
+      "$ref": "2026_kevopyro_all_rights_reserved"
+    },
+    "t0132": {
+      "$ref": "explore"
+    },
+    "t0133": {
+      "$ref": "join_the_server"
+    },
+    "t0134": {
+      "$ref": "faq"
+    },
+    "t0135": {
+      "$ref": "vote"
+    },
+    "t0136": "COMMUNITY",
+    "t0137": "Discord ↗",
+    "t0138": "YouTube ↗",
+    "t0139": {
+      "$ref": "settlements"
+    },
+    "t0140": {
+      "$ref": "community"
+    },
+    "t0141": "PYROCRAFT ",
+    "t0143": " SERVER GUIDE",
+    "t0144": "Your first steps.",
+    "t0145": "Copy a command and replace placeholders such as <player> before sending.",
+    "t0147": "Be kind. Griefing is not allowed.",
+    "t0148": "View all listed commands ↗",
+    "t0149": "Read the FAQ ↗",
+    "t0150": "Ask on Discord ↗",
+    "t0151": {
+      "$ref": "dutch"
+    }
+  },
+  "attributes": {
+    "a0001": {
+      "$ref": "explore_build_and_make_your_mark_on_pyrocraft_a_friendly_vanilla"
+    },
+    "a0002": {
+      "$ref": "pyrocraft_home"
+    },
+    "a0003": {
+      "$ref": "main_navigation"
+    },
+    "a0004": "The PyroCraft spawn area, with buildings and colorful banners",
+    "a0005": "What makes PyroCraft different",
+    "a0006": {
+      "$ref": "a_view_of_the_ziggy_empire_settlement"
+    },
+    "a0007": {
+      "$ref": "a_view_of_the_shire_settlement"
+    },
+    "a0008": {
+      "$ref": "a_view_of_the_yappy_settlement"
+    },
+    "a0009": "Join PyroCraft",
+    "a0010": {
+      "$ref": "copy_server_address"
+    },
+    "a0011": "Close server information",
+    "a0012": {
+      "$ref": "theme"
+    },
+    "a0013": {
+      "$ref": "language"
+    }
+  }
+}

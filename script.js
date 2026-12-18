@@ -1,10 +1,12 @@
+const siteRoot = new URL(".", document.currentScript.src);
+window.pyroTextReady.then(({ shared, format }) => {
+const text = shared.dashboard;
 const copyAddressButtons = document.querySelectorAll(".copy-address");
 const openInfoButtons = document.querySelectorAll(".open-info");
 const closeInfoButton = document.querySelector("#close-info");
 const infoModal = document.querySelector("#info-modal");
 const brandLogo = document.querySelector("#brand-logo");
 const easterEgg = document.querySelector("#easter-egg");
-const siteRoot = new URL(".", document.currentScript.src);
 const statsUrl = new URL("data/stats.json", siteRoot);
 const workerStatsUrl = "https://pyrocraft-stats-worker.ziggylabsdev.workers.dev/stats";
 
@@ -119,7 +121,7 @@ function renderRestartTime() {
 
         if (restartTime) {
             restartTime.textContent =
-                `${localTimeFormatter.format(nextRestart)} local`;
+                format(text.localTime, { time: localTimeFormatter.format(nextRestart) });
         }
 
         if (countdown) {
@@ -137,7 +139,7 @@ function renderRestartTime() {
             );
 
             countdown.textContent =
-                `${hours}h ${minutes}m`;
+                format(text.countdown, { hours, minutes });
         }
     }
 
@@ -239,7 +241,7 @@ function setupChartHover() {
 		guide.style.display = "";
 		const players = Number(point.players);
 		const date = new Date(point.time);
-		tip.innerHTML = `<strong>${players} player${players === 1 ? "" : "s"}</strong><span>${date.toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" })} · ${formatChartTime(point.time)}</span>${point.online === false ? "<span>Server offline</span>" : ""}`;
+		tip.innerHTML = `<strong>${escapeHtml(format(players === 1 ? text.player : text.players, { count: players }))}</strong><span>${date.toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" })} · ${formatChartTime(point.time)}</span>${point.online === false ? `<span>${escapeHtml(text.serverOffline)}</span>` : ""}`;
 		tip.hidden = false;
 		const left = rect.left - wrapRect.left + (x / chartState.width) * rect.width;
 		tip.style.left = `${Math.min(Math.max(left, tip.offsetWidth / 2), wrapRect.width - tip.offsetWidth / 2)}px`;
@@ -274,11 +276,11 @@ function renderChart(history, now = Date.now(), preserveScroll = false) {
 		elements.chartArea?.removeAttribute("d");
 		if (elements.chartPoints) elements.chartPoints.replaceChildren();
 		if (elements.chartYLabels) elements.chartYLabels.replaceChildren();
-		if (elements.chartLatest) elements.chartLatest.textContent = "-- online";
+		if (elements.chartLatest) elements.chartLatest.textContent = text.noOnline;
 		if (elements.chartLabels) elements.chartLabels.replaceChildren();
 		if (elements.chartStats) elements.chartStats.replaceChildren();
 		if (elements.chartEmpty) {
-			elements.chartEmpty.textContent = "No activity data from the last 96 hours";
+			elements.chartEmpty.textContent = text.noActivity;
 			elements.chartEmpty.hidden = false;
 		}
 		return;
@@ -333,7 +335,7 @@ function renderChart(history, now = Date.now(), preserveScroll = false) {
 	}
 	if (elements.chartLatest) {
 		const latestPlayers = Number(pointsData.at(-1).players);
-		elements.chartLatest.textContent = `${latestPlayers} at last sample`;
+		elements.chartLatest.textContent = format(text.lastSample, { count: latestPlayers });
 	}
 	if (elements.chartLabels) {
 		elements.chartLabels.replaceChildren(...Array.from({ length: 9 }, (_, index) => {
@@ -348,7 +350,7 @@ function renderChart(history, now = Date.now(), preserveScroll = false) {
 	if (elements.chartStats) {
 		const counts = pointsData.map((point) => Number(point.players));
 		const average = counts.reduce((sum, value) => sum + value, 0) / counts.length;
-		elements.chartStats.innerHTML = `<span>Peak <strong>${Math.max(...counts)}</strong></span><span>Average <strong>${average.toFixed(1)}</strong></span><span>Low <strong>${Math.min(...counts)}</strong></span>`;
+		elements.chartStats.innerHTML = `<span>${escapeHtml(text.peak)} <strong>${Math.max(...counts)}</strong></span><span>${escapeHtml(text.average)} <strong>${average.toFixed(1)}</strong></span><span>${escapeHtml(text.low)} <strong>${Math.min(...counts)}</strong></span>`;
 	}
 	scroll.scrollLeft = scroll.scrollWidth - scroll.clientWidth - rightOffset * width;
 }
@@ -356,7 +358,7 @@ function renderChart(history, now = Date.now(), preserveScroll = false) {
 function renderPlayers(players = [], onlineCount = null) {
 	if (!elements.playerList || !Array.isArray(players) || !players.length) {
 		if (elements.playerList) {
-			elements.playerList.textContent = onlineCount === 0 ? "No players online at the last check. Your adventure awaits!" : "Player names unavailable.";
+			elements.playerList.textContent = onlineCount === 0 ? text.noPlayers : text.namesUnavailable;
 			elements.playerList.className = "activity-list empty-state";
 		}
 		return;
@@ -371,7 +373,7 @@ function renderPlayers(players = [], onlineCount = null) {
 			<div class="activity-item player-row">
 				<p>
 					<strong>${escapeHtml(player.name)}</strong>
-					<span>${escapeHtml(player.location || "Exploring the world")}</span>
+					<span>${escapeHtml(player.location || text.exploring)}</span>
 				</p>
 				<i class="online-dot"></i>
 			</div>
@@ -379,7 +381,7 @@ function renderPlayers(players = [], onlineCount = null) {
 
 		${remainingPlayers > 0 ? `
 			<div class="plus-more" id="plus-more">
-				+${remainingPlayers} more
+				${escapeHtml(format(text.morePlayers, { count: remainingPlayers }))}
 			</div>
 		` : ""}
 	`;
@@ -399,8 +401,8 @@ function calculateUptime(history) {
 	if (!checks.length) return null;
 	return {
 		percent: Number(((checks.filter((point) => point.online !== false).length / checks.length) * 100).toFixed(1)),
-		detail: `Based on ${checks.length} check${checks.length === 1 ? "" : "s"}`,
-		period: `Last ${checks.length} checks`,
+		detail: format(checks.length === 1 ? text.oneCheck : text.checks, { count: checks.length }),
+		period: format(text.lastChecks, { count: checks.length }),
 	};
 }
 
@@ -432,7 +434,7 @@ async function fetchLiveStatus(address) {
 				name: player.name_clean || player.name_raw || player.name,
 				initial: (player.name_clean || player.name || "?").charAt(0).toUpperCase(),
 				color: "orange",
-				location: "Online now",
+				location: text.onlineNow,
 			})),
 		},
 	};
@@ -465,8 +467,8 @@ async function loadStats() {
 		}
 		if (elements.historyFreshness) {
 			const updatedAt = new Date(stats.updatedAt);
-			const timestamp = Number.isFinite(updatedAt.getTime()) ? updatedAt.toLocaleString() : "time unavailable";
-			elements.historyFreshness.textContent = `${usingSnapshot ? "Saved activity snapshot" : "Activity history updated"}: ${timestamp}.`;
+			const timestamp = Number.isFinite(updatedAt.getTime()) ? updatedAt.toLocaleString() : text.timeUnavailable;
+			elements.historyFreshness.textContent = format(text.historyTime, { description: usingSnapshot ? text.savedSnapshot : text.historyUpdated, time: timestamp });
 		}
 		let checkedAt = stats.updatedAt;
 		let isLive = false;
@@ -483,32 +485,32 @@ async function loadStats() {
 			}
 		}
 		const statusClass = stats.online === true ? "status-online" : stats.online === false ? "status-offline" : "status-unknown";
-		if (elements.serverStatus) elements.serverStatus.textContent = stats.online === true ? (isLive ? "Server online" : "Last check: online") : stats.online === false ? (isLive ? "Server offline" : "Last check: offline") : "Status unavailable";
+		if (elements.serverStatus) elements.serverStatus.textContent = stats.online === true ? (isLive ? text.serverOnline : text.lastOnline) : stats.online === false ? (isLive ? text.serverOffline : text.lastOffline) : text.statusUnavailable;
 		if (elements.serverStatusDot) elements.serverStatusDot.className = statusClass;
-		if (elements.playersLabel) elements.playersLabel.textContent = isLive ? "Online now" : "Players at last check";
-		if (elements.serverVersion) elements.serverVersion.textContent = stats.version ? `JAVA EDITION · ${stats.version}` : "JAVA EDITION";
+		if (elements.playersLabel) elements.playersLabel.textContent = isLive ? text.onlineNow : text.lastPlayers;
+		if (elements.serverVersion) elements.serverVersion.textContent = stats.version ? format(text.javaVersion, { version: stats.version }) : text.javaEdition;
 		const versionNumber = stats.version?.match(/\d+(?:\.\d+)+/)?.[0];
 		if (versionNumber) document.querySelectorAll(".join-version").forEach((element) => {
-			element.textContent = `Use Java Edition ${versionNumber} to play.`;
+			element.textContent = format(text.joinVersion, { version: versionNumber });
 		});
 		if (elements.statsFreshness) {
 			const checkedDate = new Date(checkedAt);
 			elements.statsFreshness.textContent = (Number.isFinite(checkedDate.getTime())
-				? `Last checked ${checkedDate.toLocaleString()}. Player names may be unavailable.`
-				: "Last check time unavailable.") + (usingSnapshot ? " Activity history is from a saved snapshot." : "");
+				? format(text.lastChecked, { time: checkedDate.toLocaleString() })
+				: text.lastCheckUnavailable) + (usingSnapshot ? text.snapshotSuffix : "");
 		}
 		const online = Number.isFinite(stats.players?.online) ? stats.players.online : null;
 		const max = Number.isFinite(stats.players?.max) ? stats.players.max : null;
-		if (elements.onlineCount) elements.onlineCount.textContent = online === null ? "Unavailable" : max === null ? `${online}` : `${online} / ${max}`;
+		if (elements.onlineCount) elements.onlineCount.textContent = online === null ? text.unavailable : max === null ? `${online}` : `${online} / ${max}`;
 		const uptime = stats.uptime || calculateUptime(stats.history);
 		if (elements.uptimeValue && elements.uptimeDetail && elements.uptimeProgress && elements.uptimePeriod && Number.isFinite(uptime?.percent)) {
 			elements.uptimeValue.innerHTML = `${uptime.percent}<span class="stat-unit">%</span>`;
-			elements.uptimeDetail.textContent = uptime.detail || "Calculated from history";
+			elements.uptimeDetail.textContent = uptime.detail || text.uptimeHistory;
 			elements.uptimeProgress.style.width = `${Math.min(uptime.percent, 100)}%`;
 			elements.uptimePeriod.textContent = uptime.period || "--";
 		} else if (elements.uptimeValue && elements.uptimeDetail && elements.uptimeProgress && elements.uptimePeriod) {
-			elements.uptimeValue.textContent = "Collecting data";
-			elements.uptimeDetail.textContent = "Waiting for history";
+			elements.uptimeValue.textContent = text.collecting;
+			elements.uptimeDetail.textContent = text.waiting;
 			elements.uptimeProgress.style.width = "0%";
 			elements.uptimePeriod.textContent = "--";
 		}
@@ -516,12 +518,12 @@ async function loadStats() {
 		renderChart(stats.history);
 	} catch (error) {
 		console.warn("Could not load server stats.", error);
-		if (elements.serverStatus) elements.serverStatus.textContent = "Status unavailable";
+		if (elements.serverStatus) elements.serverStatus.textContent = text.statusUnavailable;
 		if (elements.serverStatusDot) elements.serverStatusDot.className = "status-unknown";
-		if (elements.statsFreshness) elements.statsFreshness.textContent = "Server data unavailable. Please try again later.";
-		if (elements.playerList) elements.playerList.textContent = "Player data unavailable.";
-		if (elements.chartEmpty) elements.chartEmpty.textContent = "Activity data unavailable.";
-		if (elements.historyFreshness) elements.historyFreshness.textContent = "Activity history unavailable.";
+		if (elements.statsFreshness) elements.statsFreshness.textContent = text.serverDataError;
+		if (elements.playerList) elements.playerList.textContent = text.playerDataError;
+		if (elements.chartEmpty) elements.chartEmpty.textContent = text.activityDataError;
+		if (elements.historyFreshness) elements.historyFreshness.textContent = text.historyError;
 	}
 }
 
@@ -537,20 +539,20 @@ renderRestartTime();
 copyAddressButtons.forEach((button) => button.addEventListener("click", async () => {
 	const joinSection = button.closest(".join-section");
 	const address = joinSection?.querySelector(".server-address strong")?.textContent;
-	if (!address || address === "Loading address" || address === "Address unavailable") return;
+	if (!address || address === text.loadingAddress || address === text.addressUnavailable) return;
 	const feedback = joinSection.querySelector(".copy-feedback");
 	try {
 		await navigator.clipboard.writeText(address);
-		button.textContent = "Address copied";
-		button.setAttribute("aria-label", "Server address copied");
-		if (feedback) feedback.textContent = "Address copied. See you in game!";
+		button.textContent = text.addressCopied;
+		button.setAttribute("aria-label", text.addressCopiedLabel);
+		if (feedback) feedback.textContent = text.copySuccess;
 	} catch (error) {
 		console.warn("Could not copy server address.", error);
-		if (feedback) feedback.textContent = "Could not copy automatically. Select and copy the address above.";
+		if (feedback) feedback.textContent = text.copyError;
 	}
 	window.setTimeout(() => {
-		button.textContent = "Copy address ↗";
-		button.setAttribute("aria-label", "Copy server address");
+		button.textContent = text.copyAddress;
+		button.setAttribute("aria-label", text.copyAddressLabel);
 	}, 1600);
 }));
 
@@ -573,6 +575,20 @@ infoModal?.addEventListener("click", (event) => {
 });
 document.addEventListener("keydown", (event) => {
 	if (event.key === "Escape" && infoModal && !infoModal.hidden) setInfoModal(false);
+	if (event.key === "Tab" && infoModal && !infoModal.hidden) {
+		const focusable = [...infoModal.querySelectorAll("a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex='-1'])")]
+			.filter((element) => element.getClientRects().length > 0);
+		const first = focusable[0];
+		const last = focusable.at(-1);
+		if (!first) return;
+		if (event.shiftKey && (document.activeElement === first || !infoModal.contains(document.activeElement))) {
+			event.preventDefault();
+			last.focus();
+		} else if (!event.shiftKey && (document.activeElement === last || !infoModal.contains(document.activeElement))) {
+			event.preventDefault();
+			first.focus();
+		}
+	}
 });
 
 let logoClickCount = 0;
@@ -586,7 +602,7 @@ brandLogo?.addEventListener("click", (event) => {
 	if (logoClickCount !== 5 || !easterEgg) return;
 	event.preventDefault();
 	logoClickCount = 0;
-	easterEgg.textContent = "Yo were calculating the route....we think its 1.0326794E15, but were not sure thats what Yap told us";
+	easterEgg.textContent = text.easterEgg;
 	easterEgg.hidden = false;
 	easterEgg.classList.add("is-visible");
 	window.clearTimeout(easterEggTimer);
@@ -595,3 +611,4 @@ brandLogo?.addEventListener("click", (event) => {
 		easterEggTimer = window.setTimeout(() => { easterEgg.hidden = true; }, 220);
 	}, 10000);
 });
+}).catch((error) => console.error("Could not initialize dashboard text.", error));

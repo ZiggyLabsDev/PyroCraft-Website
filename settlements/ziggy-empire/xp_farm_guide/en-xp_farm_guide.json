@@ -1,0 +1,145 @@
+{
+  "text": {
+    "t0001": "Silverfish XP Farm Guide | The Ziggy Empire",
+    "t0002": {
+      "$ref": "skip_to_content"
+    },
+    "t0003": {
+      "$ref": "pyrocraft"
+    },
+    "t0005": {
+      "$ref": "home"
+    },
+    "t0006": {
+      "$ref": "settlements"
+    },
+    "t0007": {
+      "$ref": "community"
+    },
+    "t0008": {
+      "$ref": "commands"
+    },
+    "t0009": {
+      "$ref": "rules"
+    },
+    "t0010": {
+      "$ref": "faq"
+    },
+    "t0011": {
+      "$ref": "vote"
+    },
+    "t0012": {
+      "$ref": "theme"
+    },
+    "t0013": {
+      "$ref": "system"
+    },
+    "t0014": {
+      "$ref": "dark"
+    },
+    "t0015": {
+      "$ref": "light"
+    },
+    "t0016": {
+      "$ref": "language"
+    },
+    "t0017": {
+      "$ref": "english"
+    },
+    "t0018": "THE ZIGGY EMPIRE ",
+    "t0020": " FARM GUIDE",
+    "t0021": "Silverfish XP farm.",
+    "t0022": "Follow this guide to start the Empire's silverfish farm, collect experience, and leave the campfire safely switched off when you're done.",
+    "t0023": "See how it works ",
+    "t0025": "Back to the Empire ",
+    "t0027": "FARM LOCATION",
+    "t0028": "Northwest of the castle",
+    "t0030": "The farm entrance, northwest of the Empire's castle.",
+    "t0031": "BEFORE YOU START",
+    "t0032": "A few things to know.",
+    "t0033": "You'll need a sword to kill the silverfish and a shovel to put out the campfire afterward. The farm's tools are stored in the barrels.",
+    "t0034": "01 / SETUP",
+    "t0035": "Borrow the farm tools",
+    "t0036": "Take the flint and steel from the lower barrel. A shovel is there too if you need one.",
+    "t0037": "02 / POTION",
+    "t0038": "Use Infestation",
+    "t0039": "Splash the armadillos through the trapdoor. The effect can also affect you, which is okay.",
+    "t0040": "03 / RETURNS",
+    "t0041": "Earn XP and more",
+    "t0042": "Repair Mending gear, gain enchanting levels, or earn money with the Hunter job.",
+    "t0043": "STEP BY STEP",
+    "t0044": "How to use the farm.",
+    "t0045": "Keep the lower door closed while the campfire is lit. This lets the farm run as intended.",
+    "t0047": "Find the flint and steel",
+    "t0048": "Go to the lower area of the building and open the barrel. Take the flint and steel, then close the barrel. Turn left and open either door, but don't go inside.",
+    "t0049": "The ladder passage leads between the farm's levels.",
+    "t0051": "Light the campfire",
+    "t0052": "Use the flint and steel to light the campfire inside, then be sure to close the door.",
+    "t0053": "The armadillo enclosure is behind the ladder.",
+    "t0054": "The door provides access to the armadillo enclosure.",
+    "t0056": "Give the armadillos Infestation",
+    "t0057": "Climb the ladder and take a splash potion of Infestation from the barrel labelled “Potions.” Hold the potion, sneak (hold Shift), and right-click the trapdoor to splash the armadillos below. You can splash yourself too; it's okay if you get the effect.",
+    "t0058": "Infestation can spawn silverfish when an affected player or mob takes damage. Splashing yourself lets you check the remaining duration in your inventory.",
+    "t0059": "Get the Infestation splash potions from the Potions barrel.",
+    "t0061": "Collect the silverfish",
+    "t0062": "Once the armadillos have the effect, go back down the ladder. Silverfish will begin appearing in the collection chamber at the bottom. Use your sword to kill them and collect the experience.",
+    "t0063": "Sneak and throw the potion through the trapdoor to reach the armadillos.",
+    "t0065": "Use your rewards",
+    "t0066": "Silverfish experience can repair your tools and armour if they have Mending, help you gain levels for enchanting, and earn money if you have the Hunter job.",
+    "t0067": "As a rough guide, one potion can repair about two tools or take you from level 0 to 35. Results vary.",
+    "t0068": "Silverfish collect beneath the armadillo enclosure, where you can hit them with your sword.",
+    "t0069": "WHEN YOU'RE DONE",
+    "t0070": "Switch the farm off.",
+    "t0071": "Wait until all silverfish are gone and the armadillos' Infestation effect has worn off before putting out the fire.",
+    "t0073": "Check that no more silverfish are appearing above the campfire. You can also check the effect timer in your inventory if you splashed yourself.",
+    "t0075": "Open the same door and right-click the campfire with a shovel to put it out.",
+    "t0077": "Return the flint and steel and, if borrowed, the shovel to the barrel.",
+    "t0078": "VIDEO WALKTHROUGH",
+    "t0079": "Prefer to watch?",
+    "t0080": "A video walkthrough will be added here when it's ready.",
+    "t0081": {
+      "$ref": "pyrocraft"
+    },
+    "t0083": {
+      "$ref": "a_world_worth_coming_back_to"
+    },
+    "t0084": {
+      "$ref": "explore"
+    },
+    "t0085": {
+      "$ref": "settlements"
+    },
+    "t0086": {
+      "$ref": "the_ziggy_empire"
+    },
+    "t0087": {
+      "$ref": "constitution"
+    },
+    "t0088": {
+      "$ref": "community"
+    },
+    "t0089": {
+      "$ref": "dutch"
+    }
+  },
+  "attributes": {
+    "a0001": "Learn how to safely use the Ziggy Empire's silverfish XP farm, from lighting the campfire to switching it off.",
+    "a0002": {
+      "$ref": "main_navigation"
+    },
+    "a0003": "Exterior of the wooden experience farm, with its entrance and signs reading Experience Farm and Open to Public",
+    "a0004": "A narrow wooden ladder passage inside the farm",
+    "a0005": "An armadillo inside its wooden enclosure, viewed behind the ladder",
+    "a0006": "An armadillo above the trapdoor opening in the farm",
+    "a0007": "Barrel marked Potions on the upper level of the farm",
+    "a0008": "View through the trapdoor into the armadillo enclosure below",
+    "a0009": "Silverfish gathered in the collection area beneath the trapdoor",
+    "a0010": "Silverfish XP farm video walkthrough, coming soon",
+    "a0011": {
+      "$ref": "theme"
+    },
+    "a0012": {
+      "$ref": "language"
+    }
+  }
+}

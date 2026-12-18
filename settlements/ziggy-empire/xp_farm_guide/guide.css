@@ -6,7 +6,7 @@
 .farm-location strong { font-size: 14px; }
 .farm-location code { color: var(--accent); font-size: 12px; }
 .farm-feature-image, .step-card figure { overflow: hidden; margin: 0; border: 1px solid var(--outline); border-radius: 12px; background: var(--surface); }
-.farm-feature-image img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.farm-feature-image img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .farm-feature-image figcaption, .step-card figcaption { padding: 11px 15px; color: var(--subtle); font-size: 12px; }
 .farm-overview { padding-top: 25px; }
 .farm-facts .detail-card { min-width: 0; }
@@ -18,7 +18,7 @@
 .step-copy h3 { margin: 2px 0 10px; font: 600 21px "Space Grotesk", sans-serif; letter-spacing: -.025em; }
 .step-copy p { margin: 0; color: var(--subtle); font-size: 14px; line-height: 1.75; }
 .step-copy .step-note { margin-top: 12px; color: var(--text); }
-.step-card figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.step-card figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .step-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .shutdown-panel { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 45px; padding: clamp(24px, 5vw, 55px); border: 1px solid var(--outline); border-radius: 16px; background: var(--surface-soft); }
 .shutdown-copy h2 { margin: 15px 0; font: 600 clamp(28px, 3.2vw, 40px)/1.1 "Space Grotesk", sans-serif; letter-spacing: -.04em; }

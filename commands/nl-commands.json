@@ -1,0 +1,112 @@
+{
+  "text": {
+    "t0001": "Commands | PyroCraft",
+    "t0002": {
+      "$ref": "skip_to_content"
+    },
+    "t0003": {
+      "$ref": "pyrocraft"
+    },
+    "t0005": {
+      "$ref": "home"
+    },
+    "t0006": {
+      "$ref": "settlements"
+    },
+    "t0007": {
+      "$ref": "community"
+    },
+    "t0008": {
+      "$ref": "commands"
+    },
+    "t0009": {
+      "$ref": "rules"
+    },
+    "t0010": {
+      "$ref": "faq"
+    },
+    "t0011": {
+      "$ref": "vote"
+    },
+    "t0012": {
+      "$ref": "theme"
+    },
+    "t0013": {
+      "$ref": "system"
+    },
+    "t0014": {
+      "$ref": "dark"
+    },
+    "t0015": {
+      "$ref": "light"
+    },
+    "t0016": {
+      "$ref": "language"
+    },
+    "t0017": {
+      "$ref": "english"
+    },
+    "t0018": "YOUR SERVER GUIDE ",
+    "t0020": "Commands for your ",
+    "t0021": "adventure",
+    "t0023": "Search the directory, copy a command, and replace anything in angle brackets with your own details before sending it in chat.",
+    "t0024": "COMMAND DIRECTORY",
+    "t0025": "Find your next move.",
+    "t0026": "Need help with a command? ",
+    "t0027": "Ask the community on Discord ↗",
+    "t0028": "Search commands",
+    "t0029": "All",
+    "t0030": {
+      "$ref": "getting_around"
+    },
+    "t0031": {
+      "$ref": "players"
+    },
+    "t0032": {
+      "$ref": "world_claims"
+    },
+    "t0033": {
+      "$ref": "jobs_voting"
+    },
+    "t0034": "Examples are illustrative. Copying keeps placeholders such as ",
+    "t0035": "<player>",
+    "t0036": " intact; replace them with real names and values before sending.",
+    "t0037": "Cooldowns are shown where confirmed. Permissions and limits have not been verified against the live server configuration.",
+    "t0038": "Loading commands...",
+    "t0039": {
+      "$ref": "pyrocraft"
+    },
+    "t0041": {
+      "$ref": "a_world_worth_coming_back_to"
+    },
+    "t0042": {
+      "$ref": "explore"
+    },
+    "t0043": {
+      "$ref": "join_the_server"
+    },
+    "t0044": {
+      "$ref": "faq"
+    },
+    "t0045": {
+      "$ref": "community"
+    },
+    "t0046": {
+      "$ref": "dutch"
+    }
+  },
+  "attributes": {
+    "a0001": "Browse useful commands for exploring, playing, and building on PyroCraft.",
+    "a0002": {
+      "$ref": "main_navigation"
+    },
+    "a0003": "Try /home, claims, or teleport",
+    "a0004": "Filter commands by category",
+    "a0005": {
+      "$ref": "theme"
+    },
+    "a0006": {
+      "$ref": "language"
+    }
+  }
+}

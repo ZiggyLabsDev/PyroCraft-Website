@@ -1,0 +1,138 @@
+{
+  "text": {
+    "t0001": "Community | PyroCraft",
+    "t0002": {
+      "$ref": "skip_to_content"
+    },
+    "t0003": {
+      "$ref": "pyrocraft"
+    },
+    "t0005": {
+      "$ref": "home"
+    },
+    "t0006": {
+      "$ref": "settlements"
+    },
+    "t0007": {
+      "$ref": "community"
+    },
+    "t0008": {
+      "$ref": "commands"
+    },
+    "t0009": {
+      "$ref": "rules"
+    },
+    "t0010": {
+      "$ref": "faq"
+    },
+    "t0011": {
+      "$ref": "vote"
+    },
+    "t0012": {
+      "$ref": "theme"
+    },
+    "t0013": {
+      "$ref": "system"
+    },
+    "t0014": {
+      "$ref": "dark"
+    },
+    "t0015": {
+      "$ref": "light"
+    },
+    "t0016": {
+      "$ref": "language"
+    },
+    "t0017": {
+      "$ref": "english"
+    },
+    "t0018": "THE PEOPLE BEHIND THE BUILDS ",
+    "t0020": "Better ",
+    "t0021": "together",
+    "t0023": "Get to know the community, check the server, and find a little help for your next adventure.",
+    "t0024": "PYROCRAFT RIGHT NOW",
+    "t0025": "What's happening?",
+    "t0026": "Player data is checked live when available; the last saved check is shown if it isn't.",
+    "t0027": "THE WORLD RIGHT NOW",
+    "t0028": "Server activity",
+    "t0029": "Players online over the last 96 hours. Scroll left to see earlier activity.",
+    "t0030": "Loading activity history...",
+    "t0031": {
+      "$ref": "online"
+    },
+    "t0032": "Collecting activity data",
+    "t0033": "PLAYERS",
+    "t0034": {
+      "$ref": "online_now"
+    },
+    "t0035": {
+      "$ref": "unavailable"
+    },
+    "t0036": {
+      "$ref": "checking_player_data"
+    },
+    "t0037": {
+      "$ref": "checking_server_data"
+    },
+    "t0038": "SERVER RELIABILITY",
+    "t0039": "Uptime",
+    "t0040": {
+      "$ref": "collecting_data"
+    },
+    "t0041": {
+      "$ref": "waiting_for_history"
+    },
+    "t0043": "COMING UP",
+    "t0044": "Events & gatherings",
+    "t0045": "No event schedule is published here yet. Check Discord for community announcements.",
+    "t0046": "Visit Discord ↗",
+    "t0047": "GET INVOLVED",
+    "t0048": "There's room for you here.",
+    "t0049": "Meet the community",
+    "t0050": "Ask questions, suggest features, and reach staff through Discord.",
+    "t0051": "Join Discord ↗",
+    "t0052": "Support the server",
+    "t0053": "Vote on server lists for a key, server balance, and experience.",
+    "t0054": "See voting and rewards ↗",
+    "t0055": {
+      "$ref": "explore_settlements"
+    },
+    "t0056": "See player-created places and learn how to start a claim of your own.",
+    "t0057": "Visit settlements ↗",
+    "t0058": {
+      "$ref": "pyrocraft"
+    },
+    "t0060": {
+      "$ref": "a_world_worth_coming_back_to"
+    },
+    "t0061": {
+      "$ref": "explore"
+    },
+    "t0062": {
+      "$ref": "join_the_server"
+    },
+    "t0063": {
+      "$ref": "settlements"
+    },
+    "t0064": {
+      "$ref": "faq"
+    },
+    "t0065": {
+      "$ref": "dutch"
+    }
+  },
+  "attributes": {
+    "a0001": "Find PyroCraft server status and ways to get involved with the community.",
+    "a0002": {
+      "$ref": "main_navigation"
+    },
+    "a0003": "Server activity graph. Scroll horizontally to see earlier activity.",
+    "a0004": "A line graph showing server activity over the last 96 hours",
+    "a0005": {
+      "$ref": "theme"
+    },
+    "a0006": {
+      "$ref": "language"
+    }
+  }
+}

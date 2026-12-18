@@ -1,0 +1,150 @@
+{
+  "text": {
+    "t0001": "Vote for PyroCraft | Minecraft Server",
+    "t0002": {
+      "$ref": "pyrocraft"
+    },
+    "t0003": {
+      "$ref": "home"
+    },
+    "t0004": {
+      "$ref": "settlements"
+    },
+    "t0005": {
+      "$ref": "community"
+    },
+    "t0006": {
+      "$ref": "commands"
+    },
+    "t0007": {
+      "$ref": "rules"
+    },
+    "t0008": {
+      "$ref": "faq"
+    },
+    "t0009": {
+      "$ref": "vote"
+    },
+    "t0010": {
+      "$ref": "theme"
+    },
+    "t0011": {
+      "$ref": "system"
+    },
+    "t0012": {
+      "$ref": "dark"
+    },
+    "t0013": {
+      "$ref": "light"
+    },
+    "t0014": {
+      "$ref": "language"
+    },
+    "t0015": {
+      "$ref": "english"
+    },
+    "t0016": "SUPPORT OUR COMMUNITY ",
+    "t0018": " Earn In-Game Loot",
+    "t0019": {
+      "$ref": "vote"
+    },
+    "t0020": " for PyroCraft",
+    "t0021": "\n\t\t\t\t\t\t\t\t\tVoting daily helps our server grow by climbing the public server directories! \n\t\t\t\t\t\t\t\t\tMake sure you type your exact Minecraft username on each link to guarantee your rewards are delivered.\n\t\t\t\t\t\t\t\t",
+    "t0022": "Questions about voting? Visit our FAQ ",
+    "t0024": "Minecraft Username",
+    "t0025": "Copy Username",
+    "t0026": "Minecraft Server List",
+    "t0027": "Vote Link #1 • ",
+    "t0028": "Vote Again:",
+    "t0029": "Midnight CET",
+    "t0030": {
+      "$ref": "vote",
+      "suffix": " "
+    },
+    "t0032": "Planet Minecraft",
+    "t0033": "Vote Link #2 • ",
+    "t0034": "Vote Again:",
+    "t0035": "Midnight ET",
+    "t0036": {
+      "$ref": "vote",
+      "suffix": " "
+    },
+    "t0038": "MinecraftServers.org",
+    "t0039": "Vote Link #3 • ",
+    "t0040": "Vote Again:",
+    "t0041": "Midnight UTC",
+    "t0042": {
+      "$ref": "vote",
+      "suffix": " "
+    },
+    "t0044": "TopG.org",
+    "t0045": "Vote Link #4 • ",
+    "t0046": "Vote Again:",
+    "t0047": " Every 6 hours",
+    "t0048": {
+      "$ref": "vote",
+      "suffix": " "
+    },
+    "t0050": "Minecraft Buzz",
+    "t0051": "Vote Link #5 • ",
+    "t0052": "Vote Again:",
+    "t0053": "Midnight UTC",
+    "t0054": {
+      "$ref": "vote",
+      "suffix": " "
+    },
+    "t0056": "\n\t\t\t\t\t\t\t\t\t\tPer-Vote Rewards\n\t\t\t\t\t\t\t\t\t\t",
+    "t0057": "Guaranteed",
+    "t0058": "What you receive for every vote you submit.",
+    "t0060": "1x Virtual Voting Key",
+    "t0061": "Take your key to spawn and use it to claim an in-game reward.",
+    "t0063": "$250 Server Balance",
+    "t0064": "Deposited immediately into your in-game account balance.",
+    "t0066": "1x Experience Level",
+    "t0067": "Instantly added to advance your survival progression.",
+    "t0068": "\n\t\t\t\t\t\t\t\tMaximize rewards by completing all 5 links daily!\n\t\t\t\t\t\t\t",
+    "t0069": "Missing your rewards?",
+    "t0070": "\n\t\t\t\t\t\t\t\t\tIf you typed your username correctly but haven't received your rewards after 2 minutes, let us know in our Discord reports channel!\n\t\t\t\t\t\t\t\t",
+    "t0072": "\n\t\t\t\t\t\t\t\t\tLet us know on Discord!\n\t\t\t\t\t\t\t\t",
+    "t0073": {
+      "$ref": "pyrocraft"
+    },
+    "t0074": {
+      "$ref": "2026_kevopyro_all_rights_reserved"
+    },
+    "t0075": {
+      "$ref": "links"
+    },
+    "t0076": "Vote for PyroCraft!",
+    "t0077": "Frequently Asked Questions",
+    "t0078": {
+      "$ref": "discord"
+    },
+    "t0079": "YouTube",
+    "t0080": {
+      "$ref": "dutch"
+    }
+  },
+  "attributes": {
+    "a0006": "Vote for the PyroCraft Minecraft server and earn in-game rewards.",
+    "a0001": {
+      "$ref": "pyrocraft_home"
+    },
+    "a0002": {
+      "$ref": "main"
+    },
+    "a0003": "Enter your exact Minecraft username...",
+    "a0004": {
+      "$ref": "theme"
+    },
+    "a0005": {
+      "$ref": "language"
+    }
+  },
+  "messages": {
+    "localTime": "{original} ({time} your time)",
+    "voted": "Voted ✓",
+    "copied": "Copied! ✓",
+    "copyUsername": "Copy Username"
+  }
+}

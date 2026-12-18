@@ -1,0 +1,8 @@
+.story-section { padding: 75px 0; border-top: 1px solid var(--outline); }
+.story-copy { display: grid; gap: 20px; max-width: 850px; margin: 0 auto; }
+.story-copy p { margin: 0; color: var(--subtle); font-size: 14px; line-height: 1.8; }
+.story-copy b { color: var(--text); font-weight: 700; text-decoration: underline; text-decoration-color: var(--orange-accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.story-copy .story-intro { color: var(--text); font: 600 clamp(20px, 2.4vw, 28px)/1.45 "Space Grotesk", sans-serif; letter-spacing: -.025em; }
+.story-quote { margin: 4px 0; padding: 16px 20px; border-left: 3px solid var(--orange-accent); border-radius: 0 10px 10px 0; background: var(--surface); color: var(--text); font: 600 clamp(16px, 1.7vw, 19px)/1.5 "Space Grotesk", sans-serif; }
+
+@media (max-width: 760px) { .story-section { padding: 60px 0; } }

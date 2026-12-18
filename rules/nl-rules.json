@@ -1,0 +1,135 @@
+{
+  "text": {
+    "t0001": "Server Rules | PyroCraft",
+    "t0002": {
+      "$ref": "skip_to_content"
+    },
+    "t0003": {
+      "$ref": "pyrocraft"
+    },
+    "t0005": {
+      "$ref": "home"
+    },
+    "t0006": {
+      "$ref": "settlements"
+    },
+    "t0007": {
+      "$ref": "community"
+    },
+    "t0008": {
+      "$ref": "commands"
+    },
+    "t0009": {
+      "$ref": "rules"
+    },
+    "t0010": {
+      "$ref": "faq"
+    },
+    "t0011": {
+      "$ref": "vote"
+    },
+    "t0012": {
+      "$ref": "theme"
+    },
+    "t0013": {
+      "$ref": "system"
+    },
+    "t0014": {
+      "$ref": "dark"
+    },
+    "t0015": {
+      "$ref": "light"
+    },
+    "t0016": {
+      "$ref": "language"
+    },
+    "t0017": {
+      "$ref": "english"
+    },
+    "t0018": "A BETTER WORLD TOGETHER ",
+    "t0020": {
+      "$ref": "pyrocraft",
+      "suffix": " "
+    },
+    "t0021": "server rules",
+    "t0023": "Help keep PyroCraft a welcoming, fair place to build, explore, and play together.",
+    "t0024": "THE COMMUNITY GUIDE",
+    "t0025": "Play fair. Be kind.",
+    "t0026": "These rules cover both our community spaces and the server.",
+    "t0027": {
+      "$ref": "01_community"
+    },
+    "t0028": "Respect each other",
+    "t0029": "Be respectful.",
+    "t0030": " No bullying, harassment, racism, sexism, or hate speech. Jokes are allowed, but know your limits and don't use them to genuinely hurt or target someone.",
+    "t0031": "No excessive toxicity.",
+    "t0032": " Friendly competition is fine, but don't make the server unpleasant for others.",
+    "t0033": "Keep chat appropriate.",
+    "t0034": " No NSFW, excessively offensive, or inappropriate content.",
+    "t0035": "No spam.",
+    "t0036": " Don't spam messages, mentions, emojis, or commands.",
+    "t0037": "No advertising.",
+    "t0038": " Don't advertise other servers, Discords, or services without permission.",
+    "t0039": "Use the correct channels.",
+    "t0040": " Keep messages and discussions in their appropriate channels.",
+    "t0041": "02 / GAMEPLAY",
+    "t0042": "Protect the world",
+    "t0043": "No griefing.",
+    "t0044": " Don't intentionally destroy or ruin another player's builds.",
+    "t0045": "No stealing.",
+    "t0046": " Respect other players' items, bases, farms, and resources.",
+    "t0047": "No traps.",
+    "t0048": " Don't create or use traps designed to intentionally kill, imprison, or permanently prevent another player from escaping.",
+    "t0049": "Respect claims.",
+    "t0050": " Don't use ",
+    "t0051": "/sethome",
+    "t0052": " around someone else's claim without asking. If reported, the ",
+    "t0053": "/home",
+    "t0054": " will be deleted.",
+    "t0055": "No cheating.",
+    "t0056": " Hacks, exploits, dupes, x-ray, and unfair advantages are not allowed.",
+    "t0057": "No scams.",
+    "t0058": " Don't intentionally trick players out of their items or currency.",
+    "t0059": "03 / COMMUNITY CARE",
+    "t0060": "Keep it welcoming",
+    "t0061": "Listen to staff.",
+    "t0062": " Follow moderator instructions and don't argue with staff decisions publicly.",
+    "t0063": "Have fun!",
+    "t0064": " Build, explore, and enjoy the server.",
+    "t0065": "Consequences",
+    "t0066": "Breaking the rules may result in a warning, mute, kick, or ban depending on the situation. Three warnings result in a ban.",
+    "t0067": {
+      "$ref": "pyrocraft"
+    },
+    "t0069": {
+      "$ref": "a_world_worth_coming_back_to"
+    },
+    "t0070": {
+      "$ref": "explore"
+    },
+    "t0071": {
+      "$ref": "join_the_server"
+    },
+    "t0072": {
+      "$ref": "commands"
+    },
+    "t0073": {
+      "$ref": "faq"
+    },
+    "t0074": {
+      "$ref": "dutch"
+    }
+  },
+  "attributes": {
+    "a0001": "Read the PyroCraft server rules and help keep the community welcoming and fair.",
+    "a0002": {
+      "$ref": "main_navigation"
+    },
+    "a0003": {
+      "$ref": "theme"
+    },
+    "a0004": {
+      "$ref": "language"
+    }
+  }
+}

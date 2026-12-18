@@ -1,4 +1,5 @@
 .command-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.command-directory[aria-busy="true"] { min-height: 100vh; }
 .command-tools { display: grid; grid-template-columns: minmax(220px, .7fr) 1.3fr; align-items: center; gap: 10px 20px; margin: 24px 0 12px; }
 .command-tools > label { grid-column: 1; grid-row: 1; color: var(--text); font-size: 13px; font-weight: 700; }
 .command-tools > input { grid-column: 1; grid-row: 2; width: 100%; padding: 12px 14px; border: 1px solid var(--outline); border-radius: 8px; background: var(--surface); color: var(--text); font: inherit; }
@@ -15,12 +16,6 @@
 .command-directory .command-list { gap: 12px; }
 .command-directory .command-list > .command-entry { gap: 8px; padding-top: 12px; border-color: var(--outline); }
 .command-directory .command-list .command-syntax code { color: var(--blue-accent); font-size: 13px; }
-.command-entry-details { color: var(--subtle); font-size: 12px; line-height: 1.5; }
-.command-entry-details summary { width: fit-content; color: var(--text); font-size: 11px; font-weight: 600; cursor: pointer; }
-.command-entry-details summary:hover { text-decoration: underline; }
-.command-entry-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.command-entry-details > p { margin: 8px 0 0; }
-.command-entry-details .command-example { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; margin-top: 7px; color: var(--subtle); font-size: 11px; }
 .command-example span { font-weight: 700; }
 .command-example code { color: var(--text); font-size: 11px; overflow-wrap: anywhere; }
 @media (max-width: 760px) {

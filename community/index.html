@@ -3,50 +3,52 @@
 <head>
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<meta name="description" content="Find PyroCraft server status and ways to get involved with the community." />
-	<title>Community | PyroCraft</title>
+	<meta name="description" content="Find PyroCraft server status and ways to get involved with the community."  data-i18n-attrs="{&quot;content&quot;: &quot;a0001&quot;}"/>
+	<title data-i18n-text="t0001">Community | PyroCraft</title>
 	<link rel="icon" href="../assets/logo.png" />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+	<script src="../language.js" data-page-text="community/en-community.json"></script>
 	<script src="../theme.js"></script>
 	<script src="../animations.js" defer></script>
 	<script src="../external-links.js" defer></script>
-	<link rel="stylesheet" href="../style.css?v=11" /><link rel="stylesheet" href="../redesign.css?v=11" /><link rel="stylesheet" href="../theme-switch.css" />
+	<link rel="stylesheet" href="../universal.css" />
+	<link rel="stylesheet" href="community.css" />
 </head>
 <body>
-	<a class="skip-link" href="#main">Skip to content</a>
+	<a class="skip-link" href="#main"><!--i18n:t0002-->Skip to content</a>
 	<header class="topbar">
-		<a class="brand" href="../"><img class="brand-mark" src="../assets/logo.png" alt="" /><span>PyroCraft<span class="brand-dot">.</span></span></a>
-		<nav class="site-nav" aria-label="Main navigation"><a href="../">Home</a><a href="../settlements/">Settlements</a><a href="./" aria-current="page">Community</a><a href="../commands/">Commands</a><a href="../rules/">Rules</a><a href="../faq/">FAQ</a><a href="../vote/">Vote</a></nav>
-		<div class="topbar-actions"><fieldset class="theme-switch"><legend>Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span>System</span></label><label><input type="radio" name="theme" value="dark" /><span>Dark</span></label><label><input type="radio" name="theme" value="light" /><span>Light</span></label></div></fieldset></div>
+		<a class="brand" href="../"><img class="brand-mark" src="../assets/logo.png" alt="" /><span><!--i18n:t0003-->PyroCraft<span class="brand-dot">.</span></span></a>
+		<nav class="site-nav" aria-label="Main navigation" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0002&quot;}"><a href="../"><!--i18n:t0005-->Home</a><a href="../settlements/"><!--i18n:t0006-->Settlements</a><a href="./" aria-current="page"><!--i18n:t0007-->Community</a><a href="../commands/"><!--i18n:t0008-->Commands</a><a href="../rules/"><!--i18n:t0009-->Rules</a><a href="../faq/"><!--i18n:t0010-->FAQ</a><a href="../vote/"><!--i18n:t0011-->Vote</a></nav>
+		<div class="topbar-actions"><details class="switcher-menu theme-menu"><summary aria-label="Theme" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0005&quot;}"></summary><fieldset class="theme-switch"><legend><!--i18n:t0012-->Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span><!--i18n:t0013-->System</span></label><label><input type="radio" name="theme" value="dark" /><span><!--i18n:t0014-->Dark</span></label><label><input type="radio" name="theme" value="light" /><span><!--i18n:t0015-->Light</span></label></div></fieldset></details><details class="switcher-menu language-menu"><summary aria-label="Language" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0006&quot;}"></summary><fieldset class="language-switch"><legend><!--i18n:t0016-->Language</legend><div class="language-options"><label><input type="radio" name="language" value="en" checked /><span><!--i18n:t0017-->English</span></label><label><input type="radio" name="language" value="nl" /><span><!--i18n:t0065-->Dutch</span></label></div></fieldset></details></div>
 	</header>
 	<main id="main">
-		<section class="section-wrap subpage-hero"><p class="eyebrow">THE PEOPLE BEHIND THE BUILDS <span>✦</span></p><h1>Better <em>together</em>.</h1><p>Get to know the community, check the server, and find a little help for your next adventure.</p></section>
-		<section class="section-wrap subpage-section"><div class="section-intro"><div><p class="eyebrow">PYROCRAFT RIGHT NOW</p><h2>What's happening?</h2></div><p>Player data is checked live when available; the last saved check is shown if it isn't.</p></div>
+		<section class="section-wrap subpage-hero"><p class="eyebrow"><!--i18n:t0018-->THE PEOPLE BEHIND THE BUILDS <span>✦</span></p><h1><!--i18n:t0020-->Better <em><!--i18n:t0021-->together</em>.</h1><p><!--i18n:t0023-->Get to know the community, check the server, and find a little help for your next adventure.</p></section>
+		<section class="section-wrap subpage-section"><div class="section-intro"><div><p class="eyebrow"><!--i18n:t0024-->PYROCRAFT RIGHT NOW</p><h2><!--i18n:t0025-->What's happening?</h2></div><p><!--i18n:t0026-->Player data is checked live when available; the last saved check is shown if it isn't.</p></div>
 			<div class="detail-grid">
-			<article class="detail-card panel chart-panel community-chart-card"><div class="panel-heading"><div><p class="card-index">THE WORLD RIGHT NOW</p><h3>Server activity</h3><p>Players online over the last 96 hours. Scroll left to see earlier activity.</p><p id="history-freshness">Loading activity history...</p></div><strong id="chart-latest">-- online</strong></div>
-				<div class="chart-wrap"><svg class="chart-axis" viewBox="0 0 36 220" aria-hidden="true"><g id="chart-y-labels" class="chart-y-labels"></g></svg><div id="chart-scroll" class="chart-scroll" role="region" aria-label="Server activity graph. Scroll horizontally to see earlier activity." tabindex="0"><div class="chart-scroll-content"><svg id="chart-svg" viewBox="0 0 720 220" role="img" aria-label="A line graph showing server activity over the last 96 hours"><defs><linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9C91D1" stop-opacity=".34"/><stop offset="1" stop-color="#9C91D1" stop-opacity="0"/></linearGradient></defs><g class="chart-grid"><line x1="0" y1="30" x2="100%" y2="30"/><line x1="0" y1="115" x2="100%" y2="115"/><line x1="0" y1="200" x2="100%" y2="200"/></g><path id="chart-area" class="chart-area"/><path id="chart-line" class="chart-line" pathLength="1"/><g id="chart-points" class="chart-points"></g><g id="chart-labels" class="chart-labels"></g></svg></div></div><div id="chart-empty" class="chart-empty">Collecting activity data</div></div><div id="chart-stats" class="chart-stats"></div>
+			<article class="detail-card panel chart-panel community-chart-card"><div class="panel-heading"><div><p class="card-index"><!--i18n:t0027-->THE WORLD RIGHT NOW</p><h3><!--i18n:t0028-->Server activity</h3><p><!--i18n:t0029-->Players online over the last 96 hours. Scroll left to see earlier activity.</p><p id="history-freshness"><!--i18n:t0030-->Loading activity history...</p></div><strong id="chart-latest"><!--i18n:t0031-->-- online</strong></div>
+				<div class="chart-wrap"><svg class="chart-axis" viewBox="0 0 36 220" aria-hidden="true"><g id="chart-y-labels" class="chart-y-labels"></g></svg><div id="chart-scroll" class="chart-scroll" role="region" aria-label="Server activity graph. Scroll horizontally to see earlier activity." tabindex="0" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0003&quot;}"><div class="chart-scroll-content"><svg id="chart-svg" viewBox="0 0 720 220" role="img" aria-label="A line graph showing server activity over the last 96 hours" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0004&quot;}"><defs><linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9C91D1" stop-opacity=".34"/><stop offset="1" stop-color="#9C91D1" stop-opacity="0"/></linearGradient></defs><g class="chart-grid"><line x1="0" y1="30" x2="100%" y2="30"/><line x1="0" y1="115" x2="100%" y2="115"/><line x1="0" y1="200" x2="100%" y2="200"/></g><path id="chart-area" class="chart-area"/><path id="chart-line" class="chart-line" pathLength="1"/><g id="chart-points" class="chart-points"></g><g id="chart-labels" class="chart-labels"></g></svg></div></div><div id="chart-empty" class="chart-empty"><!--i18n:t0032-->Collecting activity data</div></div><div id="chart-stats" class="chart-stats"></div>
 			</article>
 				<article class="detail-card community-status-card">
-					<span class="card-index">PLAYERS</span>
+					<span class="card-index"><!--i18n:t0033-->PLAYERS</span>
 					<div class="community-players">
-						<h3 class="community-players-heading"><span id="players-label">Online now</span><span id="online-count" class="count-badge">Unavailable</span></h3>
-						<div id="player-list" class="activity-list"><div class="empty-state">Checking player data</div></div>
+						<h3 class="community-players-heading"><span id="players-label"><!--i18n:t0034-->Online now</span><span id="online-count" class="count-badge"><!--i18n:t0035-->Unavailable</span></h3>
+						<div id="player-list" class="activity-list"><div class="empty-state"><!--i18n:t0036-->Checking player data</div></div>
 					</div>
-					<p class="community-status-freshness" id="stats-freshness">Checking server data…</p>
+					<p class="community-status-freshness" id="stats-freshness"><!--i18n:t0037-->Checking server data…</p>
 				</article>
-				<article class="detail-card"><span class="card-index">SERVER RELIABILITY</span><h3>Uptime</h3><strong class="stat-value"><span id="uptime-value">Collecting data</span></strong><p id="uptime-detail">Waiting for history</p><div class="progress-track"><span id="uptime-progress" style="width: 0%"></span></div><p id="uptime-period">--</p></article>
-				<article class="detail-card"><span class="card-index">COMING UP</span><h3>Events &amp; gatherings</h3><p>No event schedule is published here yet. Check Discord for community announcements.</p><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer">Visit Discord ↗</a></article>
+				<article class="detail-card"><span class="card-index"><!--i18n:t0038-->SERVER RELIABILITY</span><h3><!--i18n:t0039-->Uptime</h3><strong class="stat-value"><span id="uptime-value"><!--i18n:t0040-->Collecting data</span></strong><p id="uptime-detail"><!--i18n:t0041-->Waiting for history</p><div class="progress-track"><span id="uptime-progress" style="width: 0%"></span></div><p id="uptime-period">--</p></article>
+				<article class="detail-card"><span class="card-index"><!--i18n:t0043-->COMING UP</span><h3><!--i18n:t0044-->Events &amp; gatherings</h3><p><!--i18n:t0045-->No event schedule is published here yet. Check Discord for community announcements.</p><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer"><!--i18n:t0046-->Visit Discord ↗</a></article>
 			</div>
 		</section>
-		<section class="section-wrap subpage-section"><p class="eyebrow">GET INVOLVED</p><h2>There's room for you here.</h2><div class="detail-grid">
-			<article class="detail-card"><h3>Meet the community</h3><p>Ask questions, suggest features, and reach staff through Discord.</p><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer">Join Discord ↗</a></article>
-			<article class="detail-card"><h3>Support the server</h3><p>Vote on server lists for a key, server balance, and experience.</p><a href="../vote/">See voting and rewards ↗</a></article>
-			<article class="detail-card"><h3>Explore settlements</h3><p>See player-created places and learn how to start a claim of your own.</p><a href="../settlements/">Visit settlements ↗</a></article>
+		<section class="section-wrap subpage-section"><p class="eyebrow"><!--i18n:t0047-->GET INVOLVED</p><h2><!--i18n:t0048-->There's room for you here.</h2><div class="detail-grid">
+			<article class="detail-card"><h3><!--i18n:t0049-->Meet the community</h3><p><!--i18n:t0050-->Ask questions, suggest features, and reach staff through Discord.</p><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer"><!--i18n:t0051-->Join Discord ↗</a></article>
+			<article class="detail-card"><h3><!--i18n:t0052-->Support the server</h3><p><!--i18n:t0053-->Vote on server lists for a key, server balance, and experience.</p><a href="../vote/"><!--i18n:t0054-->See voting and rewards ↗</a></article>
+			<article class="detail-card"><h3><!--i18n:t0055-->Explore settlements</h3><p><!--i18n:t0056-->See player-created places and learn how to start a claim of your own.</p><a href="../settlements/"><!--i18n:t0057-->Visit settlements ↗</a></article>
 		</div></section>
 	</main>
-	<footer class="main-footer"><div class="footer-brand"><div class="footer-name"><img src="../assets/logo.png" class="footer-logo" alt="" /><div><strong>PyroCraft<span class="brand-dot">.</span></strong><small>A world worth coming back to.</small></div></div></div><div class="footer-links"><h2>EXPLORE</h2><ul><li><a href="../#join">Join the server</a></li><li><a href="../settlements/">Settlements</a></li><li><a href="../faq/">FAQ</a></li></ul></div></footer>
+	<footer class="main-footer"><div class="footer-brand"><div class="footer-name"><img src="../assets/logo.png" class="footer-logo" alt="" /><div><strong><!--i18n:t0058-->PyroCraft<span class="brand-dot">.</span></strong><small><!--i18n:t0060-->A world worth coming back to.</small></div></div></div><div class="footer-links"><h2><!--i18n:t0061-->EXPLORE</h2><ul><li><a href="../#join"><!--i18n:t0062-->Join the server</a></li><li><a href="../settlements/"><!--i18n:t0063-->Settlements</a></li><li><a href="../faq/"><!--i18n:t0064-->FAQ</a></li></ul></div></footer>
 	<script src="../script.js?v=11"></script>
 </body>
 </html>

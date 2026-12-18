@@ -1,41 +1,32 @@
 
 const commandsUrl = new URL("../data/commands.json", document.currentScript.src);
+window.pyroTextReady.then(({ shared, format }) => {
+const text = shared.commands;
 const directory = document.querySelector("#command-directory");
 const searchInput = document.querySelector("#command-search");
 const commandStatus = document.querySelector("#command-status");
 const filterButtons = [...document.querySelectorAll("[data-command-filter]")];
 const quickStart = document.querySelector("#quick-start-commands");
 
-const categoryLabels = {
-	explore: "Getting around",
-	players: "Players",
-	claims: "World & claims",
-	participate: "Jobs & voting",
-};
-
-const categoryDescriptions = {
-	explore: "Find your way home.",
-	players: "Connect with the community.",
-	claims: "Protect and manage your space.",
-	participate: "Take part in the server.",
-};
+const categoryLabels = text.categories;
+const categoryDescriptions = text.descriptions;
 
 function createCopyButton(syntax) {
 	const button = document.createElement("button");
 	button.className = "command-copy";
 	button.type = "button";
-	button.textContent = "Copy";
-	button.setAttribute("aria-label", `Copy ${syntax}`);
+	button.textContent = text.copy;
+	button.setAttribute("aria-label", format(text.copyLabel, { syntax }));
 
 	button.addEventListener("click", async () => {
 		try {
 			await navigator.clipboard.writeText(syntax);
-			button.textContent = "Copied";
-			button.setAttribute("aria-label", `Copied ${syntax}`);
+			button.textContent = text.copied;
+			button.setAttribute("aria-label", format(text.copiedLabel, { syntax }));
 		} catch (error) {
 			console.error("Could not copy command to clipboard.", error);
-			button.textContent = "Copy failed";
-			button.setAttribute("aria-label", `Could not copy ${syntax}`);
+			button.textContent = text.copyFailed;
+			button.setAttribute("aria-label", format(text.copyFailedLabel, { syntax }));
 		}
 	});
 
@@ -70,8 +61,8 @@ function createCommandEntry(command, includeExample = true) {
 		cooldown.className = "command-cooldown";
 
 		cooldown.textContent = command.cooldownSeconds === 0
-			? "Cooldown: none"
-			: `Cooldown: ${command.cooldownSeconds} seconds`;
+			? text.cooldownNone
+			: format(text.cooldownSeconds, { seconds: command.cooldownSeconds });
 
 		entry.append(cooldown);
 	}
@@ -82,7 +73,7 @@ function createCommandEntry(command, includeExample = true) {
 		example.className = "command-example";
 
 		const label = document.createElement("span");
-		label.textContent = "Example";
+		label.textContent = text.example;
 
 		const exampleCode = document.createElement("code");
 		exampleCode.textContent = command.example;
@@ -104,8 +95,8 @@ function renderDirectory(commands, selectedCategory, searchTerm) {
 			Number.isInteger(command.cooldownSeconds) &&
 			command.cooldownSeconds >= 0
 				? command.cooldownSeconds === 0
-					? "no cooldown"
-					: `${command.cooldownSeconds} seconds cooldown`
+					? text.searchCooldownNone
+					: format(text.searchCooldownSeconds, { seconds: command.cooldownSeconds })
 				: "";
 
 		const searchable = `
@@ -142,7 +133,7 @@ function renderDirectory(commands, selectedCategory, searchTerm) {
 
 		const list = document.createElement("div");
 		list.className = "command-list";
-		list.setAttribute("aria-label", `${categoryLabels[category]} commands`);
+		list.setAttribute("aria-label", format(text.listLabel, { category: categoryLabels[category] }));
 
 		for (const command of categoryCommands) {
 			list.append(createCommandEntry(command));
@@ -153,8 +144,8 @@ function renderDirectory(commands, selectedCategory, searchTerm) {
 	}
 
 	commandStatus.textContent = matchingCommands.length
-		? `Showing ${matchingCommands.length} of ${commands.length} commands.`
-		: "No commands match your search. Try another word or category.";
+		? format(text.showing, { matching: matchingCommands.length, total: commands.length })
+		: text.noMatches;
 }
 
 function renderQuickStart(commands) {
@@ -263,16 +254,22 @@ async function loadCommands() {
 
 		if (commandStatus) {
 			commandStatus.textContent =
-				"Commands could not be loaded. Please try again later or ask for help on Discord.";
+				text.directoryError;
 		}
 
 		if (quickStart) {
 			quickStart.textContent =
-				"Commands could not be loaded. Visit the commands page or ask for help on Discord.";
+				text.quickStartError;
 		}
+	} finally {
+		directory?.removeAttribute("aria-busy");
 	}
 }
 
 if (directory || quickStart) {
 	loadCommands();
 }
+}).catch((error) => {
+	document.querySelector("#command-directory")?.removeAttribute("aria-busy");
+	console.error("Could not initialize command text.", error);
+});

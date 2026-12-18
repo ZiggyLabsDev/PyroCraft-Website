@@ -1,0 +1,57 @@
+.main-column,
+.latest-updates {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.update-preview > div {
+    min-width: 0;
+}
+
+.ign-copy-bar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.ign-copy-bar input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    color: inherit;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+}
+
+.ign-copy-bar input:focus {
+    outline: none;
+    border-color: #69d99c;
+}
+
+.ign-copy-bar button {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background: #173528;
+    color: #69d99c;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: opacity 0.15s ease;
+}
+
+.ign-copy-bar button:hover {
+    opacity: 0.9;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}

@@ -35,8 +35,10 @@
 			const message = document.createElement("p");
 			message.className = "external-links-error";
 			message.setAttribute("role", "alert");
-			message.textContent = "External links could not be loaded. Please reload the page or try again later.";
-			document.body.prepend(message);
+			window.pyroTextReady.then(({ shared }) => {
+				message.textContent = shared.general.externalLinksError;
+				document.body.prepend(message);
+			}).catch(() => {});
 		}
 	}
 

@@ -4,99 +4,99 @@
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<meta name="theme-color" content="#11111f" />
-	<meta name="description" content="Explore, build, and make your mark on PyroCraft, a friendly Vanilla+ Minecraft Java server." />
+	<meta name="description" content="Explore, build, and make your mark on PyroCraft, a friendly Vanilla+ Minecraft Java server."  data-i18n-attrs="{&quot;content&quot;: &quot;a0001&quot;}"/>
 	<link rel="icon" type="image/png" href="assets/logo.png" />
-	<title>PyroCraft | Your world, your story</title>
+	<title data-i18n-text="t0001">PyroCraft | Your world, your story</title>
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=optional" rel="stylesheet" />
+	<script src="language.js" data-page-text="en-home.json"></script>
 	<script src="theme.js"></script>
 	<script src="animations.js" defer></script>
 	<script src="external-links.js" defer></script>
-	<link rel="stylesheet" href="style.css" />
-	<link rel="stylesheet" href="redesign.css?v=10" />
-	<link rel="stylesheet" href="theme-switch.css" />
+	<link rel="stylesheet" href="universal.css" />
+	<link rel="stylesheet" href="home.css" />
 </head>
 <body class="home-page">
-	<a class="skip-link" href="#main">Skip to content</a>
+	<a class="skip-link" href="#main"><!--i18n:t0002-->Skip to content</a>
 	<header class="topbar">
-		<a class="brand" id="brand-logo" href="./" aria-label="PyroCraft home"><img class="brand-mark" src="assets/logo.png" alt="" /><span>PyroCraft<span class="brand-dot">.</span></span></a>
-		<nav class="site-nav" aria-label="Main navigation">
-			<a href="/" aria-current="page">Home</a><a href="settlements/">Settlements</a><a href="community/">Community</a><a href="commands/">Commands</a><a href="rules/">Rules</a><a href="faq/">FAQ</a><a href="vote/">Vote</a>
+		<a class="brand" id="brand-logo" href="./" aria-label="PyroCraft home" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0002&quot;}"><img class="brand-mark" src="assets/logo.png" alt="" /><span><!--i18n:t0003-->PyroCraft<span class="brand-dot">.</span></span></a>
+		<nav class="site-nav" aria-label="Main navigation" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0003&quot;}">
+			<a href="/" aria-current="page"><!--i18n:t0005-->Home</a><a href="settlements/"><!--i18n:t0006-->Settlements</a><a href="community/"><!--i18n:t0007-->Community</a><a href="commands/"><!--i18n:t0008-->Commands</a><a href="rules/"><!--i18n:t0009-->Rules</a><a href="faq/"><!--i18n:t0010-->FAQ</a><a href="vote/"><!--i18n:t0011-->Vote</a>
 		</nav>
 		<div class="topbar-actions">
-			<fieldset class="theme-switch"><legend>Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span>System</span></label><label><input type="radio" name="theme" value="dark" /><span>Dark</span></label><label><input type="radio" name="theme" value="light" /><span>Light</span></label></div></fieldset>
+			<details class="switcher-menu theme-menu"><summary aria-label="Theme" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0012&quot;}"></summary><fieldset class="theme-switch"><legend><!--i18n:t0012-->Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span><!--i18n:t0013-->System</span></label><label><input type="radio" name="theme" value="dark" /><span><!--i18n:t0014-->Dark</span></label><label><input type="radio" name="theme" value="light" /><span><!--i18n:t0015-->Light</span></label></div></fieldset></details><details class="switcher-menu language-menu"><summary aria-label="Language" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0013&quot;}"></summary><fieldset class="language-switch"><legend><!--i18n:t0016-->Language</legend><div class="language-options"><label><input type="radio" name="language" value="en" checked /><span><!--i18n:t0017-->English</span></label><label><input type="radio" name="language" value="nl" /><span><!--i18n:t0151-->Dutch</span></label></div></fieldset></details>
 		</div>
 	</header>
 	<main id="main">
 		<section class="hero section-wrap" aria-labelledby="hero-title">
 			<div class="hero-copy">
-				<p class="eyebrow"><span class="eyebrow-dot"></span> A MINECRAFT JAVA COMMUNITY</p>
-				<h1 id="hero-title">Welcome to a community <em>without competition.</em></h1>
-				<p class="hero-description">Find your place in a friendly Vanilla+ world. Build something brilliant, explore custom terrain, and make stories worth coming back for.</p>
-				<div class="hero-actions"><a class="button button-primary" href="#join">Start your adventure <span aria-hidden="true">↗</span></a><a class="button button-quiet" href="#discover">Explore PyroCraft <span aria-hidden="true">↓</span></a></div>
-				<div class="hero-status"><span class="server-pill"><i id="server-status-dot" class="status-unknown"></i><span id="server-status">Checking status</span></span><span class="status-divider"></span><span id="server-version">JAVA EDITION 26.3</span></div>
+				<p class="eyebrow"><span class="eyebrow-dot"></span><!--i18n:t0018--> A MINECRAFT JAVA COMMUNITY</p>
+				<h1 id="hero-title"><!--i18n:t0019-->Welcome to a community <em><!--i18n:t0020-->without competition.</em></h1>
+				<p class="hero-description"><!--i18n:t0021-->Find your place in a friendly Vanilla+ world. Build something brilliant, explore custom terrain, and make stories worth coming back for.</p>
+				<div class="hero-actions"><a class="button button-primary" href="#join"><!--i18n:t0022-->Start your adventure <span aria-hidden="true">↗</span></a><a class="button button-quiet" href="#discover"><!--i18n:t0024-->Explore PyroCraft <span aria-hidden="true">↓</span></a></div>
+				<div class="hero-status"><span class="server-pill"><i id="server-status-dot" class="status-unknown"></i><span id="server-status"><!--i18n:t0026-->Checking status</span></span><span class="status-divider"></span><span id="server-version"><!--i18n:t0027-->JAVA EDITION 26.3</span></div>
 			</div>
 			<div class="hero-art">
-				<img src="assets/spawn.png" alt="The PyroCraft spawn area, with buildings and colorful banners" />
-				<div class="art-caption"><span>YOUR NEXT ADVENTURE AWAITS</span><strong>Made for exploring<span> ✦</span></strong><small>PyroCraft spawn</small></div>
-				<span class="art-number" aria-hidden="true">PC / 01</span>
+				<picture class="optimized-image"><source media="(max-width: 760px)" type="image/webp" srcset="assets/spawn-960.webp 960w, assets/spawn-1440.webp 1440w, assets/spawn.webp 1920w" sizes="154.8vw" /><source type="image/webp" srcset="assets/spawn-1080.webp 1080w, assets/spawn-1440.webp 1440w, assets/spawn.webp 1920w" sizes="min(1078px, 73.53vw)" /><img src="assets/spawn.png" width="1920" height="1008" fetchpriority="high" alt="The PyroCraft spawn area, with buildings and colorful banners"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0004&quot;}"/></picture>
+				<div class="art-caption"><span><!--i18n:t0028-->YOUR NEXT ADVENTURE AWAITS</span><strong><!--i18n:t0029-->Made for exploring<span> ✦</span></strong><small><!--i18n:t0031-->PyroCraft spawn</small></div>
+				<span class="art-number" aria-hidden="true"><!--i18n:t0032-->PC / 01</span>
 			</div>
 		</section>
 
 		<section class="section-wrap discover-section" id="discover">
-			<div class="section-intro"><div><p class="eyebrow">THE PYROCRAFT EXPERIENCE <span>✦</span></p><h2>Familiar game.<br /><em>Fresh possibilities.</em></h2></div><p>All the survival you love, with thoughtful extras that make this world your own.</p></div>
+			<div class="section-intro"><div><p class="eyebrow"><!--i18n:t0033-->THE PYROCRAFT EXPERIENCE <span>✦</span></p><h2><!--i18n:t0035-->Familiar game.<br /><em><!--i18n:t0036-->Fresh possibilities.</em></h2></div><p><!--i18n:t0037-->All the survival you love, with thoughtful extras that make this world your own.</p></div>
 			<div class="feature-grid">
-				<article class="feature-card"><span class="card-index">01 / EXPLORE</span><h3>Go beyond the familiar.</h3><p>Discover custom terrain and find a new favorite place to call home.</p></article>
-				<article class="feature-card"><span class="card-index">02 / BUILD</span><h3>Claim your corner.</h3><p>Protect your builds, team up with friends, and create a town or kingdom with Lands.</p></article>
-				<article class="feature-card"><span class="card-index">03 / PLAY YOUR WAY</span><h3>Make your own path.</h3><p>Earn with jobs, meet other players, and opt into PvP when you're ready.</p></article>
+				<article class="feature-card"><span class="card-index"><!--i18n:t0038-->01 / EXPLORE</span><h3><!--i18n:t0039-->Go beyond the familiar.</h3><p><!--i18n:t0040-->Discover custom terrain and find a new favorite place to call home.</p></article>
+				<article class="feature-card"><span class="card-index"><!--i18n:t0041-->02 / BUILD</span><h3><!--i18n:t0042-->Claim your corner.</h3><p><!--i18n:t0043-->Protect your builds, team up with friends, and create a town or kingdom with Lands.</p></article>
+				<article class="feature-card"><span class="card-index"><!--i18n:t0044-->03 / PLAY YOUR WAY</span><h3><!--i18n:t0045-->Make your own path.</h3><p><!--i18n:t0046-->Earn with jobs, meet other players, and opt into PvP when you're ready.</p></article>
 			</div>
 		</section>
 
-		<section class="section-wrap story-section" aria-label="What makes PyroCraft different">
+		<section class="section-wrap story-section" aria-label="What makes PyroCraft different" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0005&quot;}">
 			<div class="story-copy">
-				<p class="story-intro">Pyrocraft. A small survival Minecraft server. But what makes it special? What sets it apart from other Minecraft servers?</p>
-				<p>To be honest, PyroCraft isn't "special." Not special in the way most would call special, and certainly not in ways you can see. It's special in a different way.</p>
-				<p>Many could look at PyroCraft and say, "Oh, custom terrain great for building and exploring? Rewards that you get for doing certain things and participating in certain events? A small player base? Yeah, sounds like the typical small Minecraft server."</p>
-				<p>But, none of those features is what makes PyroCraft special. What sets it apart from other servers is the goal the owner, Kevo, had in mind while creating PyroCraft:</p>
-				<blockquote class="story-quote">"Create a friendly, non-toxic place for people to make friends, without competition."</blockquote>
-				<p>Kevo wanted to make a server <b>where the goal wasn't to be the richest, be the biggest, be the strongest, or anything like that.</b> All he wanted was a place for people from all around the world to come and play together, as friends but strangers. A place without competition. A place where it isn't about winning or losing. Kevo wanted a place where you can just have fun and make friends.</p>
-				<p>And that place is PyroCraft.</p>
+				<p class="story-intro"><!--i18n:t0047-->Pyrocraft. A small survival Minecraft server. But what makes it special? What sets it apart from other Minecraft servers?</p>
+				<p><!--i18n:t0048-->To be honest, PyroCraft isn't "special." Not special in the way most would call special, and certainly not in ways you can see. It's special in a different way.</p>
+				<p><!--i18n:t0049-->Many could look at PyroCraft and say, "Oh, custom terrain great for building and exploring? Rewards that you get for doing certain things and participating in certain events? A small player base? Yeah, sounds like the typical small Minecraft server."</p>
+				<p><!--i18n:t0050-->But, none of those features is what makes PyroCraft special. What sets it apart from other servers is the goal the owner, Kevo, had in mind while creating PyroCraft:</p>
+				<blockquote class="story-quote"><!--i18n:t0051-->"Create a friendly, non-toxic place for people to make friends, without competition."</blockquote>
+				<p><!--i18n:t0052-->Kevo wanted to make a server <b><!--i18n:t0053-->where the goal wasn't to be the richest, be the biggest, be the strongest, or anything like that.</b><!--i18n:t0054--> All he wanted was a place for people from all around the world to come and play together, as friends but strangers. A place without competition. A place where it isn't about winning or losing. Kevo wanted a place where you can just have fun and make friends.</p>
+				<p><!--i18n:t0055-->And that place is PyroCraft.</p>
 			</div>
 		</section>
 
 		<section class="section-wrap kingdoms-section" id="kingdoms">
-			<div class="section-intro"><div><p class="eyebrow">BUILT BY THE COMMUNITY <span>✦</span></p><h2>Every settlement has<br /><em>a story.</em></h2></div><p>Big plans, shared adventures, and places made by players. <a class="inline-link" href="settlements/">Explore all settlements ↗</a></p></div>
+			<div class="section-intro"><div><p class="eyebrow"><!--i18n:t0056-->BUILT BY THE COMMUNITY <span>✦</span></p><h2><!--i18n:t0058-->Every settlement has<br /><em><!--i18n:t0059-->a story.</em></h2></div><p><!--i18n:t0060-->Big plans, shared adventures, and places made by players. <a class="inline-link" href="settlements/"><!--i18n:t0061-->Explore all settlements ↗</a></p></div>
 			<div class="kingdom-grid">
-				<article class="kingdom-card kingdom-featured"><img class="settlement-image" src="assets/ziggy_empire.png" alt="A view of the Ziggy Empire settlement" /><span class="card-index">FEATURED SETTLEMENT / 01</span><h3>The Ziggy Empire</h3><p>A player-created empire with a constitution and a community of its own.</p><a href="settlements/ziggy-empire/">Explore the empire <span aria-hidden="true">↗</span></a></article>
-				<article class="kingdom-card"><img class="settlement-image" src="assets/shire.png" alt="A view of the Shire settlement" /><span class="card-index">SETTLEMENT / 02</span><h3>Shire</h3><p>A player-created settlement on PyroCraft. More details coming soon.</p></article>
-				<article class="kingdom-card"><img class="settlement-image" src="assets/yappy.png" alt="A view of the Yappy settlement" /><span class="card-index">SETTLEMENT / 03</span><h3>Yappy</h3><p>The server owner's settlement on PyroCraft. More details coming soon.</p></article>
+				<article class="kingdom-card kingdom-featured"><picture class="optimized-image"><source type="image/webp" srcset="assets/ziggy_empire-600.webp 600w, assets/ziggy_empire-1200.webp 1200w, assets/ziggy_empire.webp 1920w" sizes="(max-width: 760px) 90vw, (min-width: 1467px) 520px, calc(36.27vw - 13px)" /><img loading="lazy" decoding="async" class="settlement-image" src="assets/ziggy_empire.png" width="1920" height="1008" alt="A view of the Ziggy Empire settlement"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0006&quot;}"/></picture><span class="card-index"><!--i18n:t0062-->FEATURED SETTLEMENT / 01</span><h3><!--i18n:t0063-->The Ziggy Empire</h3><p><!--i18n:t0064-->A player-created empire with a constitution and a community of its own.</p><a href="settlements/ziggy-empire/"><!--i18n:t0065-->Explore the empire <span aria-hidden="true">↗</span></a></article>
+				<article class="kingdom-card"><picture class="optimized-image"><source type="image/webp" srcset="assets/shire-600.webp 600w, assets/shire-1200.webp 1200w, assets/shire.webp 1920w" sizes="(max-width: 760px) 90vw, (min-width: 1467px) 385px, calc(26.87vw - 10px)" /><img loading="lazy" decoding="async" class="settlement-image" src="assets/shire.png" width="1920" height="1008" alt="A view of the Shire settlement"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0007&quot;}"/></picture><span class="card-index"><!--i18n:t0067-->SETTLEMENT / 02</span><h3><!--i18n:t0068-->Shire</h3><p><!--i18n:t0069-->A player-created settlement on PyroCraft. More details coming soon.</p></article>
+				<article class="kingdom-card"><picture class="optimized-image"><source type="image/webp" srcset="assets/yappy-600.webp 600w, assets/yappy-1200.webp 1200w, assets/yappy.webp 1920w" sizes="(max-width: 760px) 90vw, (min-width: 1467px) 385px, calc(26.87vw - 10px)" /><img loading="lazy" decoding="async" class="settlement-image" src="assets/yappy.png" width="1920" height="1008" alt="A view of the Yappy settlement"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0008&quot;}"/></picture><span class="card-index"><!--i18n:t0070-->SETTLEMENT / 03</span><h3><!--i18n:t0071-->Yappy</h3><p><!--i18n:t0072-->The server owner's settlement on PyroCraft. More details coming soon.</p></article>
 			</div>
 		</section>
 
 		<section class="section-wrap community-section" id="community">
-			<div class="section-intro"><div><p class="eyebrow">YOUR COMMUNITY HUB <span>✦</span></p><h2>Stay in the <em>loop.</em></h2></div><p>Check the server or find your people. <a class="inline-link" href="community/">Visit the community page ↗</a></p></div>
-			<div class="hub-toolbar"><span>YOUR SERVER AT A GLANCE</span></div>
+			<div class="section-intro"><div><p class="eyebrow"><!--i18n:t0073-->YOUR COMMUNITY HUB <span>✦</span></p><h2><!--i18n:t0075-->Stay in the <em><!--i18n:t0076-->loop.</em></h2></div><p><!--i18n:t0077-->Check the server or find your people. <a class="inline-link" href="community/"><!--i18n:t0078-->Visit the community page ↗</a></p></div>
+			<div class="hub-toolbar"><span><!--i18n:t0079-->YOUR SERVER AT A GLANCE</span></div>
 			<div class="hub-grid" id="dashboard">
-				<article class="panel activity-panel"><div class="panel-heading"><div><p class="card-index">SAY HELLO</p><h2><span id="players-label">Online now</span> <span id="online-count" class="count-badge">Unavailable</span></h2><p id="stats-freshness">Checking server data…</p></div></div><div class="activity-list" id="player-list"><div class="empty-state">Checking player data</div></div></article>
-				<article class="panel hub-links"><p class="card-index">GOOD TO HAVE YOU HERE</p><h2>Better together.</h2><p>Find friends, get help, and support the server.</p><div class="hub-link-list"><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer">Join our Discord <span>↗</span></a><a data-external-link="youtube" href="https://youtube.com/@kevopyro" target="_blank" rel="noopener noreferrer">Watch on YouTube <span>↗</span></a><a href="vote/">Vote &amp; earn rewards <span>↗</span></a><a href="faq/">Browse the FAQ <span>↗</span></a></div></article>
-				<article class="stat-card"><div class="stat-header"><span>Server uptime</span><span class="stat-icon green">◷</span></div><strong class="stat-value"><span id="uptime-value">Collecting data</span></strong><p class="stat-change"><span id="uptime-detail">Waiting for history</span></p><div class="progress-track"><span id="uptime-progress" style="width: 0%"></span></div><p class="progress-label"><span>Uptime history</span><b id="uptime-period">--</b></p></article>
-				<article class="stat-card location-card"><div class="stat-header"><span>Server location</span><span class="stat-icon blue">⌖</span></div><strong class="location-name">Amsterdam</strong><p class="location-detail">Netherlands</p><p class="restart-detail"><span>Daily restart</span><strong id="restart-time">Restart Time Unavalible</strong></p><p class="restart-detail"><span>Next Restart</span><strong id="restart-countdown"></strong></p></article>
+				<article class="panel activity-panel"><div class="panel-heading"><div><p class="card-index"><!--i18n:t0080-->SAY HELLO</p><h2><span id="players-label"><!--i18n:t0081-->Online now</span> <span id="online-count" class="count-badge"><!--i18n:t0082-->Unavailable</span></h2><p id="stats-freshness"><!--i18n:t0083-->Checking server data…</p></div></div><div class="activity-list" id="player-list"><div class="empty-state"><!--i18n:t0084-->Checking player data</div></div></article>
+				<article class="panel hub-links"><p class="card-index"><!--i18n:t0085-->GOOD TO HAVE YOU HERE</p><h2><!--i18n:t0086-->Better together.</h2><p><!--i18n:t0087-->Find friends, get help, and support the server.</p><div class="hub-link-list"><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer"><!--i18n:t0088-->Join our Discord <span>↗</span></a><a data-external-link="youtube" href="https://youtube.com/@kevopyro" target="_blank" rel="noopener noreferrer"><!--i18n:t0090-->Watch on YouTube <span>↗</span></a><a href="vote/"><!--i18n:t0092-->Vote &amp; earn rewards <span>↗</span></a><a href="faq/"><!--i18n:t0094-->Browse the FAQ <span>↗</span></a></div></article>
+				<article class="stat-card"><div class="stat-header"><span><!--i18n:t0096-->Server uptime</span><span class="stat-icon green">◷</span></div><strong class="stat-value"><span id="uptime-value"><!--i18n:t0098-->Collecting data</span></strong><p class="stat-change"><span id="uptime-detail"><!--i18n:t0099-->Waiting for history</span></p><div class="progress-track"><span id="uptime-progress" style="width: 0%"></span></div><p class="progress-label"><span><!--i18n:t0100-->Uptime history</span><b id="uptime-period">--</b></p></article>
+				<article class="stat-card location-card"><div class="stat-header"><span><!--i18n:t0102-->Server location</span><span class="stat-icon blue">⌖</span></div><strong class="location-name"><!--i18n:t0104-->Amsterdam</strong><p class="location-detail"><!--i18n:t0105-->Netherlands</p><p class="restart-detail"><span><!--i18n:t0106-->Daily restart</span><strong id="restart-time"><!--i18n:t0107-->Restart Time Unavalible</strong></p><p class="restart-detail"><span><!--i18n:t0108-->Next Restart</span><strong id="restart-countdown"></strong></p></article>
 			</div>
 		</section>
-		<section class="section-wrap join-section bottom-join-section" id="join" aria-label="Join PyroCraft">
-			<div class="join-heading"><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE <span>✦</span></p><h2>Come on in.<br /><em>We'll save you a spot.</em></h2><p>Getting started only takes a moment. Bring your curiosity; the rest is up to you.</p>
-				<div class="server-address" id="connect-bottom"><span>MINECRAFT JAVA SERVER ADDRESS</span><strong id="server-address-bottom">play.pyrocraft.world</strong><button class="copy-address" id="copy-address-bottom" type="button" aria-label="Copy server address">Copy address ↗</button></div><p class="copy-feedback" id="copy-feedback-bottom" role="status"></p>
+		<section class="section-wrap join-section bottom-join-section" id="join" aria-label="Join PyroCraft" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0009&quot;}">
+			<div class="join-heading"><p class="eyebrow"><!--i18n:t0109-->YOUR NEXT CHAPTER STARTS HERE <span>✦</span></p><h2><!--i18n:t0111-->Come on in.<br /><em><!--i18n:t0112-->We'll save you a spot.</em></h2><p><!--i18n:t0113-->Getting started only takes a moment. Bring your curiosity; the rest is up to you.</p>
+				<div class="server-address" id="connect-bottom"><span><!--i18n:t0114-->MINECRAFT JAVA SERVER ADDRESS</span><strong id="server-address-bottom"><!--i18n:t0115-->play.pyrocraft.world</strong><button class="copy-address" id="copy-address-bottom" type="button" aria-label="Copy server address" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0010&quot;}"><!--i18n:t0116-->Copy address ↗</button></div><p class="copy-feedback" id="copy-feedback-bottom" role="status"></p>
 			</div>
-			<div class="join-steps"><div><span>01</span><p><strong>Open Minecraft Java</strong><small class="join-version" id="join-version-bottom">Use Java Edition 26.3 to play.</small></p></div><div><span>02</span><p><strong>Add the server</strong><small>Choose Multiplayer, then Add Server, and paste the address.</small></p></div><div><span>03</span><p><strong>Join the world</strong><small>Select PyroCraft, hop in, and start exploring.</small></p></div>
-				<button class="guide-link open-info" id="open-info-bottom" type="button" aria-haspopup="dialog" aria-controls="info-modal">Explore the quick-start commands <span>↗</span></button>
+			<div class="join-steps"><div><span>01</span><p><strong><!--i18n:t0118-->Open Minecraft Java</strong><small class="join-version" id="join-version-bottom"><!--i18n:t0119-->Use Java Edition 26.3 to play.</small></p></div><div><span>02</span><p><strong><!--i18n:t0121-->Add the server</strong><small><!--i18n:t0122-->Choose Multiplayer, then Add Server, and paste the address.</small></p></div><div><span>03</span><p><strong><!--i18n:t0124-->Join the world</strong><small><!--i18n:t0125-->Select PyroCraft, hop in, and start exploring.</small></p></div>
+				<button class="guide-link open-info" id="open-info-bottom" type="button" aria-haspopup="dialog" aria-controls="info-modal"><!--i18n:t0126-->Explore the quick-start commands <span>↗</span></button>
 			</div>
 		</section>
 	</main>
-	<footer class="main-footer"><div class="footer-brand"><div class="footer-name"><img src="assets/logo.png" class="footer-logo" alt="" /><div><strong>PyroCraft<span class="brand-dot">.</span></strong><small>A world worth coming back to.</small></div></div><p>© 2026 KevoPyro. All rights reserved.</p></div><div class="footer-links"><h2>EXPLORE</h2><ul><li><a href="#join">Join the server</a></li><li><a href="faq/">FAQ</a></li><li><a href="vote/">Vote</a></li></ul></div><div class="footer-links"><h2>COMMUNITY</h2><ul><li><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer">Discord ↗</a></li><li><a data-external-link="youtube" href="https://youtube.com/@kevopyro" target="_blank" rel="noopener noreferrer">YouTube ↗</a></li><li><a href="settlements/">Settlements</a></li><li><a href="community/">Community</a></li></ul></div></footer>
+	<footer class="main-footer"><div class="footer-brand"><div class="footer-name"><img src="assets/logo.png" class="footer-logo" alt="" /><div><strong><!--i18n:t0128-->PyroCraft<span class="brand-dot">.</span></strong><small><!--i18n:t0130-->A world worth coming back to.</small></div></div><p><!--i18n:t0131-->© 2026 KevoPyro. All rights reserved.</p></div><div class="footer-links"><h2><!--i18n:t0132-->EXPLORE</h2><ul><li><a href="#join"><!--i18n:t0133-->Join the server</a></li><li><a href="faq/"><!--i18n:t0134-->FAQ</a></li><li><a href="vote/"><!--i18n:t0135-->Vote</a></li></ul></div><div class="footer-links"><h2><!--i18n:t0136-->COMMUNITY</h2><ul><li><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer"><!--i18n:t0137-->Discord ↗</a></li><li><a data-external-link="youtube" href="https://youtube.com/@kevopyro" target="_blank" rel="noopener noreferrer"><!--i18n:t0138-->YouTube ↗</a></li><li><a href="settlements/"><!--i18n:t0139-->Settlements</a></li><li><a href="community/"><!--i18n:t0140-->Community</a></li></ul></div></footer>
 	<div class="easter-egg" id="easter-egg" role="status" aria-live="polite" hidden></div>
-	<section class="info-modal" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-title" hidden><div class="info-modal-backdrop" data-close-info></div><div class="info-modal-panel"><header class="info-modal-header"><div><p class="eyebrow">PYROCRAFT <span>•</span> SERVER GUIDE</p><h2 id="info-title">Your first steps.</h2><p>Copy a command and replace placeholders such as &lt;player&gt; before sending.</p></div><button class="modal-close" id="close-info" type="button" aria-label="Close server information">×</button></header>
-		<div class="command-layout" id="quick-start-commands"></div><footer class="info-modal-footer"><span>Be kind. Griefing is not allowed.</span><a href="commands/">View all listed commands ↗</a><a href="faq/">Read the FAQ ↗</a><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer">Ask on Discord ↗</a></footer></div></section>
+	<section class="info-modal" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-title" hidden><div class="info-modal-backdrop" data-close-info></div><div class="info-modal-panel"><header class="info-modal-header"><div><p class="eyebrow"><!--i18n:t0141-->PYROCRAFT <span>•</span><!--i18n:t0143--> SERVER GUIDE</p><h2 id="info-title"><!--i18n:t0144-->Your first steps.</h2><p><!--i18n:t0145-->Copy a command and replace placeholders such as &lt;player&gt; before sending.</p></div><button class="modal-close" id="close-info" type="button" aria-label="Close server information" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0011&quot;}">×</button></header>
+		<div class="command-layout" id="quick-start-commands"></div><footer class="info-modal-footer"><span><!--i18n:t0147-->Be kind. Griefing is not allowed.</span><a href="commands/"><!--i18n:t0148-->View all listed commands ↗</a><a href="faq/"><!--i18n:t0149-->Read the FAQ ↗</a><a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer"><!--i18n:t0150-->Ask on Discord ↗</a></footer></div></section>
 	<script src="commands/commands.js"></script>
 	<script src="script.js?v=10"></script>
 </body>

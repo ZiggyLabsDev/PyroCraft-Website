@@ -1,0 +1,173 @@
+{
+  "common": {
+    "online": "-- online",
+    "01_community": "01 / COMMUNITY",
+    "a_player_created_empire_with_a_constitution_and_a_community_of_it": "A player-created empire with a constitution and a community of its own.",
+    "a_player_created_settlement_on_pyrocraft_more_details_coming_soon": "A player-created settlement on PyroCraft. More details coming soon.",
+    "a_view_of_the_shire_settlement": "A view of the Shire settlement",
+    "a_view_of_the_yappy_settlement": "A view of the Yappy settlement",
+    "a_view_of_the_ziggy_empire_settlement": "A view of the Ziggy Empire settlement",
+    "a_world_worth_coming_back_to": "A world worth coming back to.",
+    "checking_player_data": "Checking player data",
+    "checking_server_data": "Checking server data…",
+    "collecting_data": "Collecting data",
+    "commands": "Commands",
+    "community": "Community",
+    "constitution": "Constitution",
+    "copy_address": "Copy address ↗",
+    "copy_server_address": "Copy server address",
+    "dark": "Dark",
+    "discord": "Discord",
+    "dutch": "Dutch",
+    "explore": "EXPLORE",
+    "english": "English",
+    "explore_settlements": "Explore settlements",
+    "explore_build_and_make_your_mark_on_pyrocraft_a_friendly_vanilla": "Explore, build, and make your mark on PyroCraft, a friendly Vanilla+ Minecraft Java server.",
+    "faq": "FAQ",
+    "featured_settlement_01": "FEATURED SETTLEMENT / 01",
+    "getting_around": "Getting around",
+    "home": "Home",
+    "jobs_voting": "Jobs & voting",
+    "join_the_server": "Join the server",
+    "language": "Language",
+    "light": "Light",
+    "links": "Links:",
+    "main": "Main",
+    "main_navigation": "Main navigation",
+    "online_now": "Online now",
+    "players": "Players",
+    "pyrocraft": "PyroCraft",
+    "pyrocraft_home": "PyroCraft home",
+    "rules": "Rules",
+    "settlement_02": "SETTLEMENT / 02",
+    "settlement_03": "SETTLEMENT / 03",
+    "server_address_copied": "Server address copied",
+    "settlements": "Settlements",
+    "shire": "Shire",
+    "skip_to_content": "Skip to content",
+    "system": "System",
+    "the_ziggy_empire": "The Ziggy Empire",
+    "the_server_owner_s_settlement_on_pyrocraft_more_details_coming_so": "The server owner's settlement on PyroCraft. More details coming soon.",
+    "theme": "Theme",
+    "unavailable": "Unavailable",
+    "vote": "Vote",
+    "waiting_for_history": "Waiting for history",
+    "welcome_to_a_community": "Welcome to a community",
+    "world_claims": "World & claims",
+    "yappy": "Yappy",
+    "play_pyrocraft_world": "play.pyrocraft.world",
+    "without_competition": "without competition.",
+    "2026_kevopyro_all_rights_reserved": "© 2026 KevoPyro. All rights reserved."
+  },
+  "general": {
+    "preferenceError": "Display preferences could not be saved in this browser.",
+    "externalLinksError": "External links could not be loaded. Please reload the page or try again later."
+  },
+  "commands": {
+    "categories": {
+      "explore": {
+        "$ref": "getting_around"
+      },
+      "players": {
+        "$ref": "players"
+      },
+      "claims": {
+        "$ref": "world_claims"
+      },
+      "participate": {
+        "$ref": "jobs_voting"
+      }
+    },
+    "descriptions": {
+      "explore": "Find your way home.",
+      "players": "Connect with the community.",
+      "claims": "Protect and manage your space.",
+      "participate": "Take part in the server."
+    },
+    "copy": "Copy",
+    "copyLabel": "Copy {syntax}",
+    "copied": "Copied",
+    "copiedLabel": "Copied {syntax}",
+    "copyFailed": "Copy failed",
+    "copyFailedLabel": "Could not copy {syntax}",
+    "cooldownNone": "Cooldown: none",
+    "cooldownSeconds": "Cooldown: {seconds} seconds",
+    "searchCooldownNone": "no cooldown",
+    "searchCooldownSeconds": "{seconds} seconds cooldown",
+    "example": "Example",
+    "listLabel": "{category} commands",
+    "showing": "Showing {matching} of {total} commands.",
+    "noMatches": "No commands match your search. Try another word or category.",
+    "directoryError": "Commands could not be loaded. Please try again later or ask for help on Discord.",
+    "quickStartError": "Commands could not be loaded. Visit the commands page or ask for help on Discord."
+  },
+  "dashboard": {
+    "localTime": "{time} local",
+    "countdown": "{hours}h {minutes}m",
+    "player": "{count} player",
+    "players": "{count} players",
+    "serverOffline": "Server offline",
+    "noOnline": {
+      "$ref": "online"
+    },
+    "noActivity": "No activity data from the last 96 hours",
+    "lastSample": "{count} at last sample",
+    "peak": "Peak",
+    "average": "Average",
+    "low": "Low",
+    "noPlayers": "No players online at the last check. Your adventure awaits!",
+    "namesUnavailable": "Player names unavailable.",
+    "exploring": "Exploring the world",
+    "morePlayers": "+{count} more",
+    "oneCheck": "Based on {count} check",
+    "checks": "Based on {count} checks",
+    "lastChecks": "Last {count} checks",
+    "onlineNow": {
+      "$ref": "online_now"
+    },
+    "timeUnavailable": "time unavailable",
+    "savedSnapshot": "Saved activity snapshot",
+    "historyUpdated": "Activity history updated",
+    "historyTime": "{description}: {time}.",
+    "serverOnline": "Server online",
+    "lastOnline": "Last check: online",
+    "lastOffline": "Last check: offline",
+    "statusUnavailable": "Status unavailable",
+    "lastPlayers": "Players at last check",
+    "javaVersion": "JAVA EDITION · {version}",
+    "javaEdition": "JAVA EDITION",
+    "joinVersion": "Use Java Edition {version} to play.",
+    "lastChecked": "Last checked {time}. Player names may be unavailable.",
+    "lastCheckUnavailable": "Last check time unavailable.",
+    "snapshotSuffix": " Activity history is from a saved snapshot.",
+    "unavailable": {
+      "$ref": "unavailable"
+    },
+    "uptimeHistory": "Calculated from history",
+    "collecting": {
+      "$ref": "collecting_data"
+    },
+    "waiting": {
+      "$ref": "waiting_for_history"
+    },
+    "serverDataError": "Server data unavailable. Please try again later.",
+    "playerDataError": "Player data unavailable.",
+    "activityDataError": "Activity data unavailable.",
+    "historyError": "Activity history unavailable.",
+    "loadingAddress": "Loading address",
+    "addressUnavailable": "Address unavailable",
+    "addressCopied": "Address copied",
+    "addressCopiedLabel": {
+      "$ref": "server_address_copied"
+    },
+    "copySuccess": "Address copied. See you in game!",
+    "copyError": "Could not copy automatically. Select and copy the address above.",
+    "copyAddress": {
+      "$ref": "copy_address"
+    },
+    "copyAddressLabel": {
+      "$ref": "copy_server_address"
+    },
+    "easterEgg": "Yo were calculating the route....we think its 1.0326794E15, but were not sure thats what Yap told us"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "text": {
+    "t0001": "Settlements | PyroCraft",
+    "t0002": {
+      "$ref": "skip_to_content"
+    },
+    "t0003": {
+      "$ref": "pyrocraft"
+    },
+    "t0005": {
+      "$ref": "home"
+    },
+    "t0006": {
+      "$ref": "settlements"
+    },
+    "t0007": {
+      "$ref": "community"
+    },
+    "t0008": {
+      "$ref": "commands"
+    },
+    "t0009": {
+      "$ref": "rules"
+    },
+    "t0010": {
+      "$ref": "faq"
+    },
+    "t0011": {
+      "$ref": "vote"
+    },
+    "t0012": {
+      "$ref": "theme"
+    },
+    "t0013": {
+      "$ref": "system"
+    },
+    "t0014": {
+      "$ref": "dark"
+    },
+    "t0015": {
+      "$ref": "light"
+    },
+    "t0016": {
+      "$ref": "language"
+    },
+    "t0017": {
+      "$ref": "english"
+    },
+    "t0018": "MADE BY PLAYERS ",
+    "t0020": "Find your ",
+    "t0021": "place in the world",
+    "t0023": "From shared builds to growing kingdoms, settlements are where players make PyroCraft their own. Explore the featured community below or start building something new.",
+    "t0024": "THE SETTLEMENT DIRECTORY",
+    "t0025": "Places with a story.",
+    "t0026": "Discover settlements built by the PyroCraft community.",
+    "t0027": {
+      "$ref": "featured_settlement_01"
+    },
+    "t0028": {
+      "$ref": "the_ziggy_empire"
+    },
+    "t0029": {
+      "$ref": "a_player_created_empire_with_a_constitution_and_a_community_of_it"
+    },
+    "t0030": "Explore the empire ↗",
+    "t0031": {
+      "$ref": "settlement_02"
+    },
+    "t0032": {
+      "$ref": "shire"
+    },
+    "t0033": {
+      "$ref": "a_player_created_settlement_on_pyrocraft_more_details_coming_soon"
+    },
+    "t0034": {
+      "$ref": "settlement_03"
+    },
+    "t0035": {
+      "$ref": "yappy"
+    },
+    "t0036": {
+      "$ref": "the_server_owner_s_settlement_on_pyrocraft_more_details_coming_so"
+    },
+    "t0037": "MAKE IT YOURS",
+    "t0038": "Build together, protect your space.",
+    "t0039": "Start a claim",
+    "t0040": "Use ",
+    "t0041": "/lands create <name>",
+    "t0042": " to start or manage a land claim. Use ",
+    "t0043": "/lands map",
+    "t0044": " to view and buy claims.",
+    "t0045": "Invite collaborators",
+    "t0046": "Use ",
+    "t0047": "/lands trust <player>",
+    "t0048": " to give someone access. Make sure everyone agrees on plans and permissions.",
+    "t0049": "Need a hand?",
+    "t0050": "Read the FAQ or ask the community for help with settlements and claims.",
+    "t0051": "Explore the FAQ ↗",
+    "t0052": {
+      "$ref": "pyrocraft"
+    },
+    "t0054": {
+      "$ref": "a_world_worth_coming_back_to"
+    },
+    "t0055": {
+      "$ref": "explore"
+    },
+    "t0056": {
+      "$ref": "join_the_server"
+    },
+    "t0057": {
+      "$ref": "community"
+    },
+    "t0058": {
+      "$ref": "faq"
+    },
+    "t0059": {
+      "$ref": "dutch"
+    }
+  },
+  "attributes": {
+    "a0001": "Discover player-created settlements on PyroCraft.",
+    "a0002": {
+      "$ref": "main_navigation"
+    },
+    "a0003": {
+      "$ref": "a_view_of_the_ziggy_empire_settlement"
+    },
+    "a0004": {
+      "$ref": "a_view_of_the_shire_settlement"
+    },
+    "a0005": {
+      "$ref": "a_view_of_the_yappy_settlement"
+    },
+    "a0006": {
+      "$ref": "theme"
+    },
+    "a0007": {
+      "$ref": "language"
+    }
+  }
+}

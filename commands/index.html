@@ -3,53 +3,52 @@
 <head>
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<meta name="description" content="Browse useful commands for exploring, playing, and building on PyroCraft." />
-	<title>Commands | PyroCraft</title>
+	<meta name="description" content="Browse useful commands for exploring, playing, and building on PyroCraft."  data-i18n-attrs="{&quot;content&quot;: &quot;a0001&quot;}"/>
+	<title data-i18n-text="t0001">Commands | PyroCraft</title>
 	<link rel="icon" href="../assets/logo.png" />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=optional" rel="stylesheet" />
+	<script src="../language.js" data-page-text="commands/en-commands.json"></script>
 	<script src="../theme.js"></script>
 	<script src="../animations.js" defer></script>
 	<script src="../external-links.js" defer></script>
-	<link rel="stylesheet" href="../style.css" />
-	<link rel="stylesheet" href="../redesign.css?v=10" />
-	<link rel="stylesheet" href="../theme-switch.css" />
+	<link rel="stylesheet" href="../universal.css" />
 	<link rel="stylesheet" href="commands.css" />
 </head>
 <body>
-	<a class="skip-link" href="#main">Skip to content</a>
+	<a class="skip-link" href="#main"><!--i18n:t0002-->Skip to content</a>
 	<header class="topbar">
-		<a class="brand" href="../"><img class="brand-mark" src="../assets/logo.png" alt="" /><span>PyroCraft<span class="brand-dot">.</span></span></a>
-		<nav class="site-nav" aria-label="Main navigation"><a href="../">Home</a><a href="../settlements/">Settlements</a><a href="../community/">Community</a><a href="./" aria-current="page">Commands</a><a href="../rules/">Rules</a><a href="../faq/">FAQ</a><a href="../vote/">Vote</a></nav>
-		<div class="topbar-actions"><fieldset class="theme-switch"><legend>Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span>System</span></label><label><input type="radio" name="theme" value="dark" /><span>Dark</span></label><label><input type="radio" name="theme" value="light" /><span>Light</span></label></div></fieldset></div>
+		<a class="brand" href="../"><img class="brand-mark" src="../assets/logo.png" alt="" /><span><!--i18n:t0003-->PyroCraft<span class="brand-dot">.</span></span></a>
+		<nav class="site-nav" aria-label="Main navigation" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0002&quot;}"><a href="../"><!--i18n:t0005-->Home</a><a href="../settlements/"><!--i18n:t0006-->Settlements</a><a href="../community/"><!--i18n:t0007-->Community</a><a href="./" aria-current="page"><!--i18n:t0008-->Commands</a><a href="../rules/"><!--i18n:t0009-->Rules</a><a href="../faq/"><!--i18n:t0010-->FAQ</a><a href="../vote/"><!--i18n:t0011-->Vote</a></nav>
+		<div class="topbar-actions"><details class="switcher-menu theme-menu"><summary aria-label="Theme" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0005&quot;}"></summary><fieldset class="theme-switch"><legend><!--i18n:t0012-->Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span><!--i18n:t0013-->System</span></label><label><input type="radio" name="theme" value="dark" /><span><!--i18n:t0014-->Dark</span></label><label><input type="radio" name="theme" value="light" /><span><!--i18n:t0015-->Light</span></label></div></fieldset></details><details class="switcher-menu language-menu"><summary aria-label="Language" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0006&quot;}"></summary><fieldset class="language-switch"><legend><!--i18n:t0016-->Language</legend><div class="language-options"><label><input type="radio" name="language" value="en" checked /><span><!--i18n:t0017-->English</span></label><label><input type="radio" name="language" value="nl" /><span><!--i18n:t0046-->Dutch</span></label></div></fieldset></details></div>
 	</header>
 	<main id="main">
 		<section class="section-wrap subpage-hero">
-			<p class="eyebrow">YOUR SERVER GUIDE <span>✦</span></p>
-			<h1>Commands for your <em>adventure</em>.</h1>
-			<p>Search the directory, copy a command, and replace anything in angle brackets with your own details before sending it in chat.</p>
+			<p class="eyebrow"><!--i18n:t0018-->YOUR SERVER GUIDE <span>✦</span></p>
+			<h1><!--i18n:t0020-->Commands for your <em><!--i18n:t0021-->adventure</em>.</h1>
+			<p><!--i18n:t0023-->Search the directory, copy a command, and replace anything in angle brackets with your own details before sending it in chat.</p>
 		</section>
 		<section class="section-wrap subpage-section">
-			<div class="section-intro"><div><p class="eyebrow">COMMAND DIRECTORY</p><h2>Find your next move.</h2></div><p>Need help with a command? <a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer">Ask the community on Discord ↗</a></p></div>
+			<div class="section-intro"><div><p class="eyebrow"><!--i18n:t0024-->COMMAND DIRECTORY</p><h2><!--i18n:t0025-->Find your next move.</h2></div><p><!--i18n:t0026-->Need help with a command? <a data-external-link="discord" href="https://dc.gg/pyrocraft" target="_blank" rel="noopener noreferrer"><!--i18n:t0027-->Ask the community on Discord ↗</a></p></div>
 			<div class="command-tools">
-				<label for="command-search">Search commands</label>
-				<input id="command-search" type="search" placeholder="Try /home, claims, or teleport" autocomplete="off" />
-				<div class="command-filters" role="group" aria-label="Filter commands by category">
-					<button type="button" data-command-filter="all" aria-pressed="true">All</button>
-					<button type="button" data-command-filter="explore" aria-pressed="false">Getting around</button>
-					<button type="button" data-command-filter="players" aria-pressed="false">Players</button>
-					<button type="button" data-command-filter="claims" aria-pressed="false">World &amp; claims</button>
-					<button type="button" data-command-filter="participate" aria-pressed="false">Jobs &amp; voting</button>
+				<label for="command-search"><!--i18n:t0028-->Search commands</label>
+				<input id="command-search" type="search" placeholder="Try /home, claims, or teleport" autocomplete="off"  data-i18n-attrs="{&quot;placeholder&quot;: &quot;a0003&quot;}"/>
+				<div class="command-filters" role="group" aria-label="Filter commands by category" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0004&quot;}">
+					<button type="button" data-command-filter="all" aria-pressed="true"><!--i18n:t0029-->All</button>
+					<button type="button" data-command-filter="explore" aria-pressed="false"><!--i18n:t0030-->Getting around</button>
+					<button type="button" data-command-filter="players" aria-pressed="false"><!--i18n:t0031-->Players</button>
+					<button type="button" data-command-filter="claims" aria-pressed="false"><!--i18n:t0032-->World &amp; claims</button>
+					<button type="button" data-command-filter="participate" aria-pressed="false"><!--i18n:t0033-->Jobs &amp; voting</button>
 				</div>
 			</div>
-			<p class="command-help">Examples are illustrative. Copying keeps placeholders such as <code>&lt;player&gt;</code> intact; replace them with real names and values before sending.</p>
-			<p class="command-help">Cooldowns are shown where confirmed. Permissions and limits have not been verified against the live server configuration.</p>
-			<p id="command-status" class="command-status" role="status" aria-live="polite">Loading commands...</p>
-			<div class="detail-grid command-directory" id="command-directory" aria-live="polite"></div>
+			<p class="command-help"><!--i18n:t0034-->Examples are illustrative. Copying keeps placeholders such as <code><!--i18n:t0035-->&lt;player&gt;</code><!--i18n:t0036--> intact; replace them with real names and values before sending.</p>
+			<p class="command-help"><!--i18n:t0037-->Cooldowns are shown where confirmed. Permissions and limits have not been verified against the live server configuration.</p>
+			<p id="command-status" class="command-status" role="status" aria-live="polite"><!--i18n:t0038-->Loading commands...</p>
+			<div class="detail-grid command-directory" id="command-directory" aria-live="polite" aria-busy="true"></div>
 		</section>
 	</main>
-	<footer class="main-footer"><div class="footer-brand"><div class="footer-name"><img src="../assets/logo.png" class="footer-logo" alt="" /><div><strong>PyroCraft<span class="brand-dot">.</span></strong><small>A world worth coming back to.</small></div></div></div><div class="footer-links"><h2>EXPLORE</h2><ul><li><a href="../#join">Join the server</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../community/">Community</a></li></ul></div></footer>
+	<footer class="main-footer"><div class="footer-brand"><div class="footer-name"><img src="../assets/logo.png" class="footer-logo" alt="" /><div><strong><!--i18n:t0039-->PyroCraft<span class="brand-dot">.</span></strong><small><!--i18n:t0041-->A world worth coming back to.</small></div></div></div><div class="footer-links"><h2><!--i18n:t0042-->EXPLORE</h2><ul><li><a href="../#join"><!--i18n:t0043-->Join the server</a></li><li><a href="../faq/"><!--i18n:t0044-->FAQ</a></li><li><a href="../community/"><!--i18n:t0045-->Community</a></li></ul></div></footer>
 	<script src="commands.js"></script>
 </body>
 </html>

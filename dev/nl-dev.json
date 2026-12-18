@@ -1,0 +1,36 @@
+{
+  "text": {
+    "t0001": "PyroCraft | A world for the community",
+    "t0002": "\n                0 Online - Server status: Online - Ping: 128ms - Java(Paper) 26.3\n            ",
+    "t0003": " A community. Not a competition.",
+    "t0004": {
+      "$ref": "welcome_to_a_community",
+      "suffix": " "
+    },
+    "t0005": {
+      "$ref": "without_competition"
+    },
+    "t0006": "Pyrocraft started with a goal. To create a place to make freinds and have fun. All without competition.",
+    "t0007": {
+      "$ref": "home"
+    },
+    "t0008": {
+      "$ref": "community"
+    },
+    "t0009": {
+      "$ref": "commands"
+    },
+    "t0010": {
+      "$ref": "rules"
+    },
+    "t0011": "FRQ",
+    "t0012": {
+      "$ref": "vote"
+    }
+  },
+  "attributes": {
+    "a0001": {
+      "$ref": "explore_build_and_make_your_mark_on_pyrocraft_a_friendly_vanilla"
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "text": {
+    "t0001": "Frequently Asked Questions | PyroCraft",
+    "t0002": {
+      "$ref": "pyrocraft"
+    },
+    "t0003": {
+      "$ref": "home"
+    },
+    "t0004": {
+      "$ref": "settlements"
+    },
+    "t0005": {
+      "$ref": "community"
+    },
+    "t0006": {
+      "$ref": "commands"
+    },
+    "t0007": {
+      "$ref": "rules"
+    },
+    "t0008": {
+      "$ref": "faq"
+    },
+    "t0009": {
+      "$ref": "vote"
+    },
+    "t0010": {
+      "$ref": "theme"
+    },
+    "t0011": {
+      "$ref": "system"
+    },
+    "t0012": {
+      "$ref": "dark"
+    },
+    "t0013": {
+      "$ref": "light"
+    },
+    "t0014": {
+      "$ref": "language"
+    },
+    "t0015": {
+      "$ref": "english"
+    },
+    "t0016": "ABOUT OUR SERVER ",
+    "t0018": " Learn more about our server",
+    "t0019": "Frequently Asked ",
+    "t0020": "Questions",
+    "t0021": "Search questions",
+    "t0022": "How can I join Pyrocraft?",
+    "t0023": "\n                                            To join PyroCraft, open Minecraft Java 26.3, click \"Multiplayer\", then \"Add Server\", and paste the server address below into the second box. Then, click \"Done\" and select the server from your list to join.\n                                        ",
+    "t0024": "Server address",
+    "t0025": {
+      "$ref": "play_pyrocraft_world"
+    },
+    "t0026": "\n                                                Copy link\n                                            ",
+    "t0027": "What is Pyrocraft?",
+    "t0028": "\n                                            PyroCraft is a vanilla+ Minecraft server that keeps the vanilla feel of the game while adding unique features and enhancements to improve the overall gameplay experience. PyroCraft features custom terrain, making exploration and building more engaging and dynamic.\n                                        ",
+    "t0029": "What can I expect when playing on Pyrocraft?",
+    "t0030": "\n                                            When playing on PyroCraft, you can expect a vanilla+ Minecraft experience that maintains the classic feel of the game while introducing unique features and enhancements. You will encounter custom terrain that makes exploration and building more engaging and dynamic. Additionally, our friendly community is always ready to help new players get started and enjoy their time on the server.\n                                        ",
+    "t0031": "What makes Pyrocraft unique?",
+    "t0032": "\n                                            PyroCraft stands out due to its vanilla+ approach, which enhances the classic Minecraft experience with unique features and custom terrain. This combination makes exploration and building more engaging and dynamic.\n                                        ",
+    "t0033": "Is PvP allowed on PyroCraft?",
+    "t0034": "\n                                           Yes, PvP is allowed on PyroCraft, however, it is toggled off by default and can be enabled by typing this command in chat: \"",
+    "t0035": "/pvptoggle",
+    "t0037": "How do I earn money in PyroCraft?",
+    "t0038": "\n                                            There are multiple ways to earn money in PyroCraft. Here are a few methods:\n                                        ",
+    "t0039": "Type \"",
+    "t0040": "/jobs browse",
+    "t0041": "\" in chat to view and join jobs.",
+    "t0042": "Type \"",
+    "t0043": "/vote all",
+    "t0044": "\" in chat and follow the links to vote for our server.",
+    "t0045": "What do I get for voting?",
+    "t0046": "Each vote earns you a Voting Key, $250 in server balance, and one experience level. Take your key to spawn to claim an in-game reward. Voting also helps new players discover PyroCraft on public server lists.",
+    "t0047": "How do I vote for PyroCraft?",
+    "t0048": "Join the server and type ",
+    "t0049": "/vote all",
+    "t0050": " in chat, then follow the voting links. Enter your exact Minecraft username on each site, stay logged into the server, and leave at least one open inventory slot for your rewards.",
+    "t0051": "Where do I use my Voting Key?",
+    "t0052": "Take your Voting Key to spawn and use it there to claim an in-game reward.",
+    "t0053": "What should I do if I don't receive my vote rewards?",
+    "t0054": "Double-check that you entered your exact Minecraft username and wait up to two minutes. If your rewards still haven't arrived, report the issue in the PyroCraft Discord reports channel.",
+    "t0055": "How often can I vote?",
+    "t0056": "Each voting site has its own reset schedule. Check the note beside each link on the voting page to see when you can vote there again.",
+    "t0057": "What Minecraft version does PyroCraft support?",
+    "t0058": "The server currently lists Minecraft Java Edition 26.3 as its version.",
+    "t0059": "Are farms and redstone machines allowed?",
+    "t0060": "\n                                            Farms and redstone machines can be useful for gathering\n                                            resources and automating tasks, so we generally allow it\n                                            as long as it creates no server lag.\n                                        ",
+    "t0061": "Can I build with other players?",
+    "t0062": "\n                                            You can work with other players on shared building\n                                            projects. Make sure everyone involved agrees on the\n                                            plans and has permission to build in the area.\n                                        ",
+    "t0063": "Can I create my own town or kingdom?",
+    "t0064": "\n                                            Yes! Our server has a built-in lands plugin, allowing you to create a kingdom!\n                                        ",
+    "t0065": "Is griefing allowed?",
+    "t0066": "\n                                            No. \n                                        ",
+    "t0067": "What happens if another player steals my items?",
+    "t0068": "\n                                            If you believe another player has stolen your items,\n                                            report the incident to the staff team through the\n                                            appropriate Discord reports channel. Include as much\n                                            information as possible to help them investigate.\n                                        ",
+    "t0069": "Can I teleport to other players?",
+    "t0070": "\n                                            Yes! Just type ",
+    "t0071": "/tpa [player_name]",
+    "t0072": "\n                                            in chat, and from there they can accept your\n                                            request by just typing ",
+    "t0073": "/tpaccept",
+    "t0074": "\n                                            Or, if you want them to teleport to you, \n                                            just type ",
+    "t0075": "/tpahere [player_name]",
+    "t0076": "What happens when I die?",
+    "t0077": "\n                                            Just type ",
+    "t0078": "/back",
+    "t0079": " to get your items\n                                            back. Yep, thats all! \n                                            ",
+    "t0080": "\n                                            Unless you died in the void, lava, fire, or on\n                                            a cactus, your items may have been destroyed.\n                                            ",
+    "t0081": "\n                                            If a server glitch causes you to lose your items,\n                                            just report it to staff and we can help you!\n                                        ",
+    "t0082": "Can I use client-side mods?",
+    "t0083": "\n                                            Sometimes. As long as they do not provide unfair\n                                            advantages (Yes, we realize calling it this is\n                                            kinda up for interpitation), you might be able\n                                            to use them. Still aren't sure? Just ask us!\n                                        ",
+    "t0084": "How can I suggest a new feature?",
+    "t0085": "\n                                            Have an idea that could improve PyroCraft?\n                                            Just leave it in our Reccomendations\n                                            channel on our Discord!\n                                        ",
+    "t0086": "Does PyroCraft have a world border?",
+    "t0087": "\n                                            Yes, at 25,000 blocks out, we have a world border.\n                                            Border size may change if we get enough players.\n                                        ",
+    "t0088": "No questions match that search.",
+    "t0089": "Can't find an answer?",
+    "t0090": "\n                                    Ask our community on Discord and we'll be happy to help.\n                                ",
+    "t0092": "\n                                    Ask on Discord\n                                ",
+    "t0093": "Quick links",
+    "t0094": "More PyroCraft information",
+    "t0095": "Vote for PyroCraft",
+    "t0096": "Earn keys and in-game rewards",
+    "t0098": "Server home",
+    "t0099": "Server status and details",
+    "t0101": "Server rules",
+    "t0102": "Read the rules on Pyrocraft",
+    "t0104": "Commands guide",
+    "t0105": "Server commands that you can use",
+    "t0107": "Pyrocraft",
+    "t0108": {
+      "$ref": "2026_kevopyro_all_rights_reserved"
+    },
+    "t0109": {
+      "$ref": "links"
+    },
+    "t0110": "Vote For Pyrocraft!",
+    "t0111": {
+      "$ref": "discord"
+    },
+    "t0112": "Youtube",
+    "t0113": {
+      "$ref": "dutch"
+    }
+  },
+  "attributes": {
+    "a0008": "Find answers to common questions about joining, playing, and voting on the PyroCraft Minecraft server.",
+    "a0001": "Pyrocraft home",
+    "a0002": {
+      "$ref": "main"
+    },
+    "a0003": "Search questions and answers",
+    "a0004": {
+      "$ref": "copy_server_address"
+    },
+    "a0005": "FAQ help and links",
+    "a0006": {
+      "$ref": "theme"
+    },
+    "a0007": {
+      "$ref": "language"
+    }
+  },
+  "messages": {
+    "categories": [
+      "Getting Started",
+      "Voting & Economy",
+      "Gameplay & Rules",
+      "Community & Building"
+    ],
+    "other": "Other Questions",
+    "result": "{count} result",
+    "results": "{count} results",
+    "questions": "{count} questions",
+    "linkCopied": "Link copied",
+    "addressCopied": {
+      "$ref": "server_address_copied"
+    },
+    "copyUnavailable": "Copy unavailable",
+    "copyFailed": "Could not copy server address",
+    "copyLink": "Copy link",
+    "copyAddress": {
+      "$ref": "copy_server_address"
+    }
+  }
+}

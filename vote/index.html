@@ -3,95 +3,44 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="Vote for the PyroCraft Minecraft server and earn in-game rewards." data-i18n-attrs="{&quot;content&quot;: &quot;a0006&quot;}" />
 		<meta name="theme-color" content="#0b1118" />
 		<link rel="icon" type="image/png" href="../assets/logo.png" />
-		<title>Vote for PyroCraft | Minecraft Server</title>
-		<link rel="preconnect" href="https://googleapis.com" />
-		<link rel="preconnect" href="https://gstatic.com" crossorigin />
-		<link href="https://googleapis.com" rel="stylesheet" />
+		<title data-i18n-text="t0001">Vote for PyroCraft | Minecraft Server</title>
+		<script src="../language.js" data-page-text="vote/en-vote.json"></script>
 		<script src="../theme.js"></script>
 		<script src="../animations.js" defer></script>
 		<script src="../external-links.js" defer></script>
-		<link rel="stylesheet" href="../style.css" />
-		<link rel="stylesheet" href="../redesign.css?v=10" />
-		<link rel="stylesheet" href="../theme-switch.css" />
-        <script src="vote.js"></script>
-        <style>
-            .ign-copy-bar {
-                display: flex;
-                gap: 8px;
-                margin-bottom: 16px;
-            }
-
-            .ign-copy-bar input {
-                flex: 1;
-                padding: 10px 14px;
-                border-radius: 10px;
-                border: 1px solid rgba(255, 255, 255, 0.12);
-                background: rgba(255, 255, 255, 0.04);
-                color: inherit;
-                font-family: 'DM Sans', sans-serif;
-                font-size: 14px;
-            }
-
-            .ign-copy-bar input:focus {
-                outline: none;
-                border-color: #69d99c;
-            }
-
-            .ign-copy-bar button {
-                padding: 10px 16px;
-                border-radius: 10px;
-                border: none;
-                background: #173528;
-                color: #69d99c;
-                font-family: 'Space Grotesk', sans-serif;
-                font-weight: 600;
-                font-size: 14px;
-                cursor: pointer;
-                white-space: nowrap;
-                transition: opacity 0.15s ease;
-            }
-
-            .ign-copy-bar button:hover {
-                opacity: 0.9;
-            }
-
-            .sr-only {
-                position: absolute;
-                width: 1px;
-                height: 1px;
-                overflow: hidden;
-                clip: rect(0, 0, 0, 0);
-            }
-        </style>
+		<link rel="stylesheet" href="../universal.css" />
+		<link rel="stylesheet" href="vote.css" />
+		<script src="vote.js"></script>
 	</head>
 	<body>
 		<div class="app-shell">
 			<main class="main-content" id="top">
 				<header class="topbar">
-					<a class="brand" id="brand-logo" href="../" aria-label="PyroCraft home">
+					<a class="brand" id="brand-logo" href="../" aria-label="PyroCraft home" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0001&quot;}">
 						<img class="brand-mark" src="../assets/logo.png" alt="" />
-						<span>PyroCraft</span>
+						<span><!--i18n:t0002-->PyroCraft</span>
 					</a>
-					<nav class="site-nav" aria-label="Main">
-						<a href="../">Home</a>
-						<a href="../settlements/">Settlements</a>
-						<a href="../community/">Community</a>
-						<a href="../commands/">Commands</a>
-						<a href="../rules/">Rules</a>
-						<a href="../faq/">FAQ</a>
-						<a href="../vote/" aria-current="page">Vote</a>
+					<nav class="site-nav" aria-label="Main" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0002&quot;}">
+						<a href="../"><!--i18n:t0003-->Home</a>
+						<a href="../settlements/"><!--i18n:t0004-->Settlements</a>
+						<a href="../community/"><!--i18n:t0005-->Community</a>
+						<a href="../commands/"><!--i18n:t0006-->Commands</a>
+						<a href="../rules/"><!--i18n:t0007-->Rules</a>
+						<a href="../faq/"><!--i18n:t0008-->FAQ</a>
+						<a href="../vote/" aria-current="page"><!--i18n:t0009-->Vote</a>
 					</nav>
 					<div class="topbar-actions">
-						<fieldset class="theme-switch">
-							<legend>Theme</legend>
+						<details class="switcher-menu theme-menu"><summary aria-label="Theme" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0004&quot;}"></summary><fieldset class="theme-switch">
+							<legend><!--i18n:t0010-->Theme</legend>
 							<div class="theme-options">
-								<label><input type="radio" name="theme" value="system" checked /><span>System</span></label>
-								<label><input type="radio" name="theme" value="dark" /><span>Dark</span></label>
-								<label><input type="radio" name="theme" value="light" /><span>Light</span></label>
+								<label><input type="radio" name="theme" value="system" checked /><span><!--i18n:t0011-->System</span></label>
+								<label><input type="radio" name="theme" value="dark" /><span><!--i18n:t0012-->Dark</span></label>
+								<label><input type="radio" name="theme" value="light" /><span><!--i18n:t0013-->Light</span></label>
 							</div>
-						</fieldset>
+						</fieldset></details><details class="switcher-menu language-menu"><summary aria-label="Language" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0005&quot;}"></summary><fieldset class="language-switch"><legend><!--i18n:t0014-->Language</legend><div class="language-options"><label><input type="radio" name="language" value="en" checked /><span><!--i18n:t0015-->English</span></label><label><input type="radio" name="language" value="nl" /><span><!--i18n:t0080-->Dutch</span></label></div></fieldset></details>
 					</div>
 				</header>
 
@@ -101,20 +50,21 @@
 					<div class="main-column">
 						<section class="welcome-row" style="align-items: flex-start;">
 							<div>
-								<p class="eyebrow">SUPPORT OUR COMMUNITY <span>•</span> Earn In-Game Loot</p>
-								<h1><em>Vote</em> for PyroCraft</h1>
-								<p class="welcome-copy">
+								<p class="eyebrow"><!--i18n:t0016-->SUPPORT OUR COMMUNITY <span>•</span><!--i18n:t0018--> Earn In-Game Loot</p>
+								<h1><em><!--i18n:t0019-->Vote</em><!--i18n:t0020--> for PyroCraft</h1>
+								<p class="welcome-copy"><!--i18n:t0021-->
 									Voting daily helps our server grow by climbing the public server directories! 
 									Make sure you type your exact Minecraft username on each link to guarantee your rewards are delivered.
 								</p>
-								<a class="text-link" href="../faq/">Questions about voting? Visit our FAQ <span>→</span></a>
+								<a class="text-link" href="../faq/"><!--i18n:t0022-->Questions about voting? Visit our FAQ <span>→</span></a>
+							</div>
 						</section>
 
 						<!-- Voting Sites List -->
 						<div class="latest-updates">
                             <!-- Quick Username Copy Bar -->
                             <div class="ign-copy-bar">
-                                <label for="mc-ign-input" class="sr-only">Minecraft Username</label>
+                                <label for="mc-ign-input" class="sr-only"><!--i18n:t0024-->Minecraft Username</label>
                                 <input
                                     type="text"
                                     id="mc-ign-input"
@@ -122,48 +72,48 @@
                                     maxlength="16"
                                     autocomplete="off"
                                     spellcheck="false"
-                                />
-                                <button type="button" id="copy-ign-btn">Copy Username</button>
+                                 data-i18n-attrs="{&quot;placeholder&quot;: &quot;a0003&quot;}"/>
+                                <button type="button" id="copy-ign-btn"><!--i18n:t0025-->Copy Username</button>
                             </div>
 
 							<a class="update-preview" data-external-link="voteMinecraftServerList" href="https://minecraft-server-list.com" target="_blank" rel="noopener noreferrer">
 								<div>
-									<strong>Minecraft Server List</strong>
-									<span>Vote Link #1 • <b>Vote Again:</b> <time data-reset-tz="CET">Midnight CET</time></span>
+									<strong><!--i18n:t0026-->Minecraft Server List</strong>
+									<span><!--i18n:t0027-->Vote Link #1 • <b><!--i18n:t0028-->Vote Again:</b> <time data-reset-tz="CET"><!--i18n:t0029-->Midnight CET</time></span>
 								</div>
-								<span class="update-arrow">Vote <span>→</span></span>
+								<span class="update-arrow"><!--i18n:t0030-->Vote <span>→</span></span>
 							</a>
 
 							<a class="update-preview" data-external-link="votePlanetMinecraft" href="https://planetminecraft.com" target="_blank" rel="noopener noreferrer">
 								<div>
-									<strong>Planet Minecraft</strong>
-									<span>Vote Link #2 • <b>Vote Again:</b> 24 hours after your last vote</span>
+									<strong><!--i18n:t0032-->Planet Minecraft</strong>
+									<span><!--i18n:t0033-->Vote Link #2 • <b><!--i18n:t0034-->Vote Again:</b> <time data-reset-tz="ET"><!--i18n:t0035-->Midnight ET</time></span>
 								</div>
-								<span class="update-arrow">Vote <span>→</span></span>
+								<span class="update-arrow"><!--i18n:t0036-->Vote <span>→</span></span>
 							</a>
 
 							<a class="update-preview" data-external-link="voteMinecraftServers" href="https://minecraftservers.org" target="_blank" rel="noopener noreferrer">
 								<div>
-									<strong>MinecraftServers.org</strong>
-									<span>Vote Link #3 • <b>Vote Again:</b> <time data-reset-tz="UTC">Midnight UTC</time></span>
+									<strong><!--i18n:t0038-->MinecraftServers.org</strong>
+									<span><!--i18n:t0039-->Vote Link #3 • <b><!--i18n:t0040-->Vote Again:</b> <time data-reset-tz="UTC"><!--i18n:t0041-->Midnight UTC</time></span>
 								</div>
-								<span class="update-arrow">Vote <span>→</span></span>
+								<span class="update-arrow"><!--i18n:t0042-->Vote <span>→</span></span>
 							</a>
 
 							<a class="update-preview" data-external-link="voteTopG" href="https://topg.org" target="_blank" rel="noopener noreferrer">
 								<div>
-									<strong>TopG.org</strong>
-									<span>Vote Link #4 • <b>Vote Again:</b> Every 6 hours</span>
+									<strong><!--i18n:t0044-->TopG.org</strong>
+									<span><!--i18n:t0045-->Vote Link #4 • <b><!--i18n:t0046-->Vote Again:</b><!--i18n:t0047--> Every 6 hours</span>
 								</div>
-								<span class="update-arrow">Vote <span>→</span></span>
+								<span class="update-arrow"><!--i18n:t0048-->Vote <span>→</span></span>
 							</a>
 
 							<a class="update-preview" data-external-link="voteMinecraftBuzz" href="https://minecraft.buzz" target="_blank" rel="noopener noreferrer">
 								<div>
-									<strong>Minecraft Buzz</strong>
-									<span>Vote Link #5 • <b>Vote Again:</b> <time data-reset-tz="UTC">Midnight UTC</time></span>
+									<strong><!--i18n:t0050-->Minecraft Buzz</strong>
+									<span><!--i18n:t0051-->Vote Link #5 • <b><!--i18n:t0052-->Vote Again:</b> <time data-reset-tz="UTC"><!--i18n:t0053-->Midnight UTC</time></span>
 								</div>
-								<span class="update-arrow">Vote <span>→</span></span>
+								<span class="update-arrow"><!--i18n:t0054-->Vote <span>→</span></span>
 							</a>
 						</div>
 					</div>
@@ -173,45 +123,45 @@
 						<article class="panel activity-panel">
 							<div class="panel-heading">
 								<div>
-									<h2>
+									<h2><!--i18n:t0056-->
 										Per-Vote Rewards
-										<span class="count-badge" style="background: #173528; color: #69d99c; width: auto; padding: 0 8px;">Guaranteed</span>
+										<span class="count-badge" style="background: #173528; color: #69d99c; width: auto; padding: 0 8px;"><!--i18n:t0057-->Guaranteed</span>
 									</h2>
-									<p>What you receive for every vote you submit.</p>
+									<p><!--i18n:t0058-->What you receive for every vote you submit.</p>
 								</div>
 							</div>
 
 							<div class="activity-list">
 								<div class="player-row">
 									<div class="avatar small green-avatar" aria-hidden="true">🎫</div>
-									<p><strong>1x Virtual Voting Key</strong><br /><span>Take your key to spawn and use it to claim an in-game reward.</span></p>
+									<p><strong><!--i18n:t0060-->1x Virtual Voting Key</strong><br /><span><!--i18n:t0061-->Take your key to spawn and use it to claim an in-game reward.</span></p>
 								</div>
 
 								<div class="player-row">
 									<div class="avatar small blue-avatar" aria-hidden="true">💵</div>
-									<p><strong>$250 Server Balance</strong><br /><span>Deposited immediately into your in-game account balance.</span></p>
+									<p><strong><!--i18n:t0063-->$250 Server Balance</strong><br /><span><!--i18n:t0064-->Deposited immediately into your in-game account balance.</span></p>
 								</div>
 
 								<div class="player-row">
 									<div class="avatar small" style="background: #28233d; color: var(--purple);" aria-hidden="true">✨</div>
-									<p><strong>1x Experience Level</strong><br /><span>Instantly added to advance your survival progression.</span></p>
+									<p><strong><!--i18n:t0066-->1x Experience Level</strong><br /><span><!--i18n:t0067-->Instantly added to advance your survival progression.</span></p>
 								</div>
 							</div>
 							
-							<div class="plus-more" style="color: #788a91; font-weight: 500;">
+							<div class="plus-more" style="color: #788a91; font-weight: 500;"><!--i18n:t0068-->
 								Maximize rewards by completing all 5 links daily!
 							</div>
 						</article>
 
 						<!-- Help Callout Panel -->
 						<article class="community-card">
-							<p>Missing your rewards?</p>
+							<p><!--i18n:t0069-->Missing your rewards?</p>
 							<div style="flex-direction: column; gap: 8px;">
-								<span style="color: #788a91; font-size: 11px; line-height: 1.5; display: block; margin-bottom: 6px;">
+								<span style="color: #788a91; font-size: 11px; line-height: 1.5; display: block; margin-bottom: 6px;"><!--i18n:t0070-->
 									If you typed your username correctly but haven't received your rewards after 2 minutes, let us know in our Discord reports channel!
 								</span>
 								<a data-external-link="discordReports" href="https://dc.gg" target="_blank" rel="noopener noreferrer" style="justify-content: center;">
-									<span class="community-icon discord-icon" aria-hidden="true">◌</span>
+									<span class="community-icon discord-icon" aria-hidden="true">◌</span><!--i18n:t0072-->
 									Let us know on Discord!
 								</a>
 							</div>
@@ -225,19 +175,19 @@
 						<div class="footer-name">
 							<img src="../assets/logo.png" alt="" class="footer-logo" />
 							<div>
-								<strong class="footer-title">PyroCraft</strong>
-								<small>© 2026 KevoPyro. All rights reserved.</small>
+								<strong class="footer-title"><!--i18n:t0073-->PyroCraft</strong>
+								<small><!--i18n:t0074-->© 2026 KevoPyro. All rights reserved.</small>
 							</div>
 						</div>
 					</div>
 					<span class="spacer"></span>
 					<div class="footer-links">
-						<h2>Links:</h2>
+						<h2><!--i18n:t0075-->Links:</h2>
 						<ul>
-							<li><a href="../vote/">Vote for PyroCraft!</a></li>
-							<li><a href="../faq/">Frequently Asked Questions</a></li>
-							<li><a data-external-link="discord" href="https://dc.gg" target="_blank" rel="noopener noreferrer">Discord</a></li>
-							<li><a data-external-link="youtube" href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+							<li><a href="../vote/"><!--i18n:t0076-->Vote for PyroCraft!</a></li>
+							<li><a href="../faq/"><!--i18n:t0077-->Frequently Asked Questions</a></li>
+							<li><a data-external-link="discord" href="https://dc.gg" target="_blank" rel="noopener noreferrer"><!--i18n:t0078-->Discord</a></li>
+							<li><a data-external-link="youtube" href="https://youtube.com" target="_blank" rel="noopener noreferrer"><!--i18n:t0079-->YouTube</a></li>
 						</ul>
 					</div>
 				</footer>
