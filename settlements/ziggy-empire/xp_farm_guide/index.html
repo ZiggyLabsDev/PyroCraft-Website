@@ -1,104 +1,534 @@
 <!doctype html>
 <html lang="en">
-<head>
-	<meta charset="UTF-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<meta name="description" content="Learn how to safely use the Ziggy Empire's silverfish XP farm, from lighting the campfire to switching it off."  data-i18n-attrs="{&quot;content&quot;: &quot;a0001&quot;}"/>
-	<title data-i18n-text="t0001">Silverfish XP Farm Guide | The Ziggy Empire</title>
-	<link rel="icon" href="../../../assets/logo.png" />
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=optional" rel="stylesheet" />
-	<script src="../../../language.js" data-page-text="settlements/ziggy-empire/xp_farm_guide/en-xp_farm_guide.json"></script>
-	<script src="../../../theme.js"></script>
-	<script src="../../../animations.js" defer></script>
-	<script src="../../../external-links.js" defer></script>
-	<link rel="stylesheet" href="../../../universal.css" />
-	<link rel="stylesheet" href="guide.css" />
-</head>
-<body>
-	<a class="skip-link" href="#main"><!--i18n:t0002-->Skip to content</a>
-	<header class="topbar">
-		<a class="brand" href="../../../"><img class="brand-mark" src="../../../assets/logo.png" alt="" /><span><!--i18n:t0003-->PyroCraft<span class="brand-dot">.</span></span></a>
-		<nav class="site-nav" aria-label="Main navigation" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0002&quot;}"><a href="../../../"><!--i18n:t0005-->Home</a><a href="../../" aria-current="page"><!--i18n:t0006-->Settlements</a><a href="../../../community/"><!--i18n:t0007-->Community</a><a href="../../../commands/"><!--i18n:t0008-->Commands</a><a href="../../../rules/"><!--i18n:t0009-->Rules</a><a href="../../../faq/"><!--i18n:t0010-->FAQ</a><a href="../../../vote/"><!--i18n:t0011-->Vote</a></nav>
-		<div class="topbar-actions"><details class="switcher-menu theme-menu"><summary aria-label="Theme" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0011&quot;}"></summary><fieldset class="theme-switch"><legend><!--i18n:t0012-->Theme</legend><div class="theme-options"><label><input type="radio" name="theme" value="system" checked /><span><!--i18n:t0013-->System</span></label><label><input type="radio" name="theme" value="dark" /><span><!--i18n:t0014-->Dark</span></label><label><input type="radio" name="theme" value="light" /><span><!--i18n:t0015-->Light</span></label></div></fieldset></details><details class="switcher-menu language-menu"><summary aria-label="Language" data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0012&quot;}"></summary><fieldset class="language-switch"><legend><!--i18n:t0016-->Language</legend><div class="language-options"><label><input type="radio" name="language" value="en" checked /><span><!--i18n:t0017-->English</span></label><label><input type="radio" name="language" value="nl" /><span><!--i18n:t0089-->Dutch</span></label></div></fieldset></details></div>
-	</header>
-	<main id="main">
-		<section class="section-wrap subpage-hero farm-hero">
-			<div class="farm-hero-copy">
-				<p class="eyebrow"><!--i18n:t0018-->THE ZIGGY EMPIRE <span>✦</span><!--i18n:t0020--> FARM GUIDE</p>
-				<h1><!--i18n:t0021-->Silverfish XP farm.</h1>
-				<p><!--i18n:t0022-->Follow this guide to start the Empire's silverfish farm, collect experience, and leave the campfire safely switched off when you're done.</p>
-				<div class="farm-actions"><a class="button button-primary" href="#how-to"><!--i18n:t0023-->See how it works <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="../"><!--i18n:t0025-->Back to the Empire <span aria-hidden="true">↗</span></a></div>
-				<div class="farm-location"><span class="location-label"><!--i18n:t0027-->FARM LOCATION</span><strong><!--i18n:t0028-->Northwest of the castle</strong><code>(176, 104, 1276)</code></div>
-			</div>
-			<figure class="farm-feature-image">
-				<picture class="optimized-image"><source type="image/webp" srcset="images/xp_1-720.webp 720w, images/xp_1-1440.webp 1440w, images/xp_1.webp 1920w" sizes="(max-width: 760px) 90vw, (min-width: 1467px) 636px, calc(45vw - 24px)" /><img src="images/xp_1.png" width="1920" height="1008" fetchpriority="high" alt="Exterior of the wooden experience farm, with its entrance and signs reading Experience Farm and Open to Public"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0003&quot;}"/></picture>
-				<figcaption><!--i18n:t0030-->The farm entrance, northwest of the Empire's castle.</figcaption>
-			</figure>
-		</section>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Learn how to safely use the Ziggy Empire's silverfish XP farm, from lighting the campfire to switching it off."
+      data-i18n-attrs="{&quot;content&quot;: &quot;a0001&quot;}"
+    />
+    <title data-i18n-text="t0001">
+      Silverfish XP Farm Guide | The Ziggy Empire
+    </title>
+    <link rel="icon" href="../../../assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=optional"
+      rel="stylesheet"
+    />
+    <script
+      src="../../../language.js"
+      data-page-text="settlements/ziggy-empire/xp_farm_guide/en-xp_farm_guide.json"
+    ></script>
+    <script src="../../../theme.js"></script>
+    <script src="../../../animations.js" defer></script>
+    <script src="../../../external-links.js" defer></script>
+    <link rel="stylesheet" href="../../../universal.css" />
+    <link rel="stylesheet" href="guide.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main"><!--i18n:t0002-->Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="../../../"
+        ><img class="brand-mark" src="../../../assets/logo.png" alt="" /><span
+          ><!--i18n:t0003-->PyroCraft<span class="brand-dot">.</span></span
+        ></a
+      >
+      <nav
+        class="site-nav"
+        aria-label="Main navigation"
+        data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0002&quot;}"
+      >
+        <a href="../../../"><!--i18n:t0005-->Home</a
+        ><a href="../../" aria-current="page"><!--i18n:t0006-->Settlements</a
+        ><a href="../../../community/"><!--i18n:t0007-->Community</a
+        ><a href="../../../commands/"><!--i18n:t0008-->Commands</a
+        ><a href="../../../rules/"><!--i18n:t0009-->Rules</a
+        ><a href="../../../faq/"><!--i18n:t0010-->FAQ</a
+        ><a href="../../../vote/"><!--i18n:t0011-->Vote</a>
+      </nav>
+      <div class="topbar-actions">
+        <details class="switcher-menu theme-menu">
+          <summary
+            aria-label="Theme"
+            data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0011&quot;}"
+          ></summary>
+          <fieldset class="theme-switch">
+            <legend><!--i18n:t0012-->Theme</legend>
+            <div class="theme-options">
+              <label
+                ><input type="radio" name="theme" value="system" checked /><span
+                  ><!--i18n:t0013-->System</span
+                ></label
+              ><label
+                ><input type="radio" name="theme" value="dark" /><span
+                  ><!--i18n:t0014-->Dark</span
+                ></label
+              ><label
+                ><input type="radio" name="theme" value="light" /><span
+                  ><!--i18n:t0015-->Light</span
+                ></label
+              >
+            </div>
+          </fieldset>
+        </details>
+        <details class="switcher-menu language-menu">
+          <summary
+            aria-label="Language"
+            data-i18n-attrs="{&quot;aria-label&quot;: &quot;a0012&quot;}"
+          ></summary>
+          <fieldset class="language-switch">
+            <legend><!--i18n:t0016-->Language</legend>
+            <div class="language-options">
+              <label
+                ><input type="radio" name="language" value="en" checked /><span
+                  ><!--i18n:t0017-->English</span
+                ></label
+              ><label
+                ><input type="radio" name="language" value="nl" /><span
+                  ><!--i18n:t0089-->Dutch</span
+                ></label
+              >
+            </div>
+          </fieldset>
+        </details>
+      </div>
+    </header>
+    <main id="main">
+      <section class="section-wrap subpage-hero farm-hero">
+        <div class="farm-hero-copy">
+          <p class="eyebrow">
+            <!--i18n:t0018-->THE ZIGGY EMPIRE <span>✦</span><!--i18n:t0020-->
+            FARM GUIDE
+          </p>
+          <h1><!--i18n:t0021-->Silverfish XP farm.</h1>
+          <p>
+            <!--i18n:t0022-->Follow this guide to start the Empire's silverfish
+            farm, collect experience, and leave the campfire safely switched off
+            when you're done.
+          </p>
+          <div class="farm-actions">
+            <a class="button button-primary" href="#how-to"
+              ><!--i18n:t0023-->See how it works
+              <span aria-hidden="true">↓</span></a
+            ><a class="button button-quiet" href="../"
+              ><!--i18n:t0025-->Back to the Empire
+              <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <div class="farm-location">
+            <span class="location-label"><!--i18n:t0027-->FARM LOCATION</span
+            ><strong><!--i18n:t0028-->Northwest of the castle</strong
+            ><code>(176, 104, 1276)</code>
+          </div>
+        </div>
+        <figure class="farm-feature-image">
+          <picture class="optimized-image"
+            ><source
+              type="image/webp"
+              srcset="
+                images/xp_1-720.webp   720w,
+                images/xp_1-1440.webp 1440w,
+                images/xp_1.webp      1920w
+              "
+              sizes="(max-width: 760px) 90vw, (min-width: 1467px) 636px, calc(45vw - 24px)" />
+            <img
+              src="images/xp_1.png"
+              width="1920"
+              height="1008"
+              fetchpriority="high"
+              alt="Exterior of the wooden experience farm, with its entrance and signs reading Experience Farm and Open to Public"
+              data-i18n-attrs="{&quot;alt&quot;: &quot;a0003&quot;}"
+          /></picture>
+          <figcaption>
+            <!--i18n:t0030-->The farm entrance, northwest of the Empire's
+            castle.
+          </figcaption>
+        </figure>
+      </section>
 
-		<section class="section-wrap subpage-section farm-overview" aria-labelledby="before-you-start">
-			<div class="section-intro">
-				<div><p class="eyebrow"><!--i18n:t0031-->BEFORE YOU START</p><h2 id="before-you-start"><!--i18n:t0032-->A few things to know.</h2></div>
-				<p><!--i18n:t0033-->You'll need a sword to kill the silverfish and a shovel to put out the campfire afterward. The farm's tools are stored in the barrels.</p>
-			</div>
-			<div class="detail-grid farm-facts">
-				<article class="detail-card"><span class="card-index"><!--i18n:t0034-->01 / SETUP</span><h3><!--i18n:t0035-->Borrow the farm tools</h3><p><!--i18n:t0036-->Take the flint and steel from the lower barrel. A shovel is there too if you need one.</p></article>
-				<article class="detail-card"><span class="card-index"><!--i18n:t0037-->02 / POTION</span><h3><!--i18n:t0038-->Use Infestation</h3><p><!--i18n:t0039-->Splash the armadillos through the trapdoor. The effect can also affect you, which is okay.</p></article>
-				<article class="detail-card"><span class="card-index"><!--i18n:t0040-->03 / RETURNS</span><h3><!--i18n:t0041-->Earn XP and more</h3><p><!--i18n:t0042-->Repair Mending gear, gain enchanting levels, or earn money with the Hunter job.</p></article>
-			</div>
-		</section>
+      <section
+        class="section-wrap subpage-section farm-overview"
+        aria-labelledby="before-you-start"
+      >
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow"><!--i18n:t0031-->BEFORE YOU START</p>
+            <h2 id="before-you-start">
+              <!--i18n:t0032-->A few things to know.
+            </h2>
+          </div>
+          <p>
+            <!--i18n:t0033-->You'll need a sword to kill the silverfish and a
+            shovel to put out the campfire afterward. The farm's tools are
+            stored in the barrels.
+          </p>
+        </div>
+        <div class="detail-grid farm-facts">
+          <article class="detail-card">
+            <span class="card-index"><!--i18n:t0034-->01 / SETUP</span>
+            <h3><!--i18n:t0035-->Borrow the farm tools</h3>
+            <p>
+              <!--i18n:t0036-->Take the flint and steel from the lower barrel. A
+              shovel is there too if you need one.
+            </p>
+          </article>
+          <article class="detail-card">
+            <span class="card-index"><!--i18n:t0037-->02 / POTION</span>
+            <h3><!--i18n:t0038-->Use Infestation</h3>
+            <p>
+              <!--i18n:t0039-->Splash the armadillos through the trapdoor. The
+              effect can also affect you, which is okay.
+            </p>
+          </article>
+          <article class="detail-card">
+            <span class="card-index"><!--i18n:t0040-->03 / RETURNS</span>
+            <h3><!--i18n:t0041-->Earn XP and more</h3>
+            <p>
+              <!--i18n:t0042-->Repair Mending gear, gain enchanting levels, or
+              earn money with the Hunter job.
+            </p>
+          </article>
+        </div>
+      </section>
 
-		<section class="section-wrap subpage-section farm-steps" id="how-to" aria-labelledby="steps-heading">
-			<div class="section-intro">
-				<div><p class="eyebrow"><!--i18n:t0043-->STEP BY STEP</p><h2 id="steps-heading"><!--i18n:t0044-->How to use the farm.</h2></div>
-				<p><!--i18n:t0045-->Keep the lower door closed while the campfire is lit. This lets the farm run as intended.</p>
-			</div>
-			<ol class="step-list">
-				<li class="step-card">
-					<div class="step-copy"><span class="step-number">01</span><div><h3><!--i18n:t0047-->Find the flint and steel</h3><p><!--i18n:t0048-->Go to the lower area of the building and open the barrel. Take the flint and steel, then close the barrel. Turn left and open either door, but don't go inside.</p></div></div>
-					<figure><picture class="optimized-image"><source type="image/webp" srcset="images/xp_2-720.webp 720w, images/xp_2-1440.webp 1440w, images/xp_2.webp 1920w" sizes="(max-width: 760px) 90vw, (min-width: 1467px) 710px, 54vw" /><img src="images/xp_2.png" width="1920" height="1008" alt="A narrow wooden ladder passage inside the farm" loading="lazy" decoding="async"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0004&quot;}"/></picture><figcaption><!--i18n:t0049-->The ladder passage leads between the farm's levels.</figcaption></figure>
-				</li>
-				<li class="step-card">
-					<div class="step-copy"><span class="step-number">02</span><div><h3><!--i18n:t0051-->Light the campfire</h3><p><!--i18n:t0052-->Use the flint and steel to light the campfire inside, then be sure to close the door.</p></div></div>
-					<div class="step-gallery">
-						<figure><picture class="optimized-image"><source type="image/webp" srcset="images/xp_3-720.webp 720w, images/xp_3-1440.webp 1440w, images/xp_3.webp 1920w" sizes="(max-width: 520px) 90vw, (max-width: 760px) 45vw, (min-width: 1467px) 355px, 27vw" /><img src="images/xp_3.png" width="1920" height="1008" alt="An armadillo inside its wooden enclosure, viewed behind the ladder" loading="lazy" decoding="async"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0005&quot;}"/></picture><figcaption><!--i18n:t0053-->The armadillo enclosure is behind the ladder.</figcaption></figure>
-						<figure><picture class="optimized-image"><source type="image/webp" srcset="images/xp_4-720.webp 720w, images/xp_4-1440.webp 1440w, images/xp_4.webp 1920w" sizes="(max-width: 520px) 90vw, (max-width: 760px) 45vw, (min-width: 1467px) 355px, 27vw" /><img src="images/xp_4.png" width="1920" height="1008" alt="An armadillo above the trapdoor opening in the farm" loading="lazy" decoding="async"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0006&quot;}"/></picture><figcaption><!--i18n:t0054-->The door provides access to the armadillo enclosure.</figcaption></figure>
-					</div>
-				</li>
-				<li class="step-card">
-					<div class="step-copy"><span class="step-number">03</span><div><h3><!--i18n:t0056-->Give the armadillos Infestation</h3><p><!--i18n:t0057-->Climb the ladder and take a splash potion of Infestation from the barrel labelled “Potions.” Hold the potion, sneak (hold Shift), and right-click the trapdoor to splash the armadillos below. You can splash yourself too; it's okay if you get the effect.</p><p class="step-note"><!--i18n:t0058-->Infestation can spawn silverfish when an affected player or mob takes damage. Splashing yourself lets you check the remaining duration in your inventory.</p></div></div>
-					<figure><picture class="optimized-image"><source type="image/webp" srcset="images/xp_5-720.webp 720w, images/xp_5-1440.webp 1440w, images/xp_5.webp 1920w" sizes="(max-width: 760px) 90vw, (min-width: 1467px) 710px, 54vw" /><img src="images/xp_5.png" width="1920" height="1008" alt="Barrel marked Potions on the upper level of the farm" loading="lazy" decoding="async"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0007&quot;}"/></picture><figcaption><!--i18n:t0059-->Get the Infestation splash potions from the Potions barrel.</figcaption></figure>
-				</li>
-				<li class="step-card">
-					<div class="step-copy"><span class="step-number">04</span><div><h3><!--i18n:t0061-->Collect the silverfish</h3><p><!--i18n:t0062-->Once the armadillos have the effect, go back down the ladder. Silverfish will begin appearing in the collection chamber at the bottom. Use your sword to kill them and collect the experience.</p></div></div>
-					<figure><picture class="optimized-image"><source type="image/webp" srcset="images/xp_6-720.webp 720w, images/xp_6-1440.webp 1440w, images/xp_6.webp 1920w" sizes="(max-width: 760px) 90vw, (min-width: 1467px) 710px, 54vw" /><img src="images/xp_6.png" width="1920" height="1008" alt="View through the trapdoor into the armadillo enclosure below" loading="lazy" decoding="async"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0008&quot;}"/></picture><figcaption><!--i18n:t0063-->Sneak and throw the potion through the trapdoor to reach the armadillos.</figcaption></figure>
-				</li>
-				<li class="step-card">
-					<div class="step-copy"><span class="step-number">05</span><div><h3><!--i18n:t0065-->Use your rewards</h3><p><!--i18n:t0066-->Silverfish experience can repair your tools and armour if they have Mending, help you gain levels for enchanting, and earn money if you have the Hunter job.</p><p class="step-note"><!--i18n:t0067-->As a rough guide, one potion can repair about two tools or take you from level 0 to 35. Results vary.</p></div></div>
-					<figure><picture class="optimized-image"><source type="image/webp" srcset="images/xp_7-720.webp 720w, images/xp_7-1440.webp 1440w, images/xp_7.webp 1920w" sizes="(max-width: 760px) 90vw, (min-width: 1467px) 710px, 54vw" /><img src="images/xp_7.png" width="1920" height="1008" alt="Silverfish gathered in the collection area beneath the trapdoor" loading="lazy" decoding="async"  data-i18n-attrs="{&quot;alt&quot;: &quot;a0009&quot;}"/></picture><figcaption><!--i18n:t0068-->Silverfish collect beneath the armadillo enclosure, where you can hit them with your sword.</figcaption></figure>
-				</li>
-			</ol>
-		</section>
+      <section
+        class="section-wrap subpage-section farm-steps"
+        id="how-to"
+        aria-labelledby="steps-heading"
+      >
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow"><!--i18n:t0043-->STEP BY STEP</p>
+            <h2 id="steps-heading"><!--i18n:t0044-->How to use the farm.</h2>
+          </div>
+          <p>
+            <!--i18n:t0045-->Keep the lower door closed while the campfire is
+            lit. This lets the farm run as intended.
+          </p>
+        </div>
+        <ol class="step-list">
+          <li class="step-card">
+            <div class="step-copy">
+              <span class="step-number">01</span>
+              <div>
+                <h3><!--i18n:t0047-->Find the flint and steel</h3>
+                <p>
+                  <!--i18n:t0048-->Go to the lower area of the building and open
+                  the barrel. Take the flint and steel, then close the barrel.
+                  Turn left and open either door, but don't go inside.
+                </p>
+              </div>
+            </div>
+            <figure>
+              <picture class="optimized-image"
+                ><source
+                  type="image/webp"
+                  srcset="
+                    images/xp_2-720.webp   720w,
+                    images/xp_2-1440.webp 1440w,
+                    images/xp_2.webp      1920w
+                  "
+                  sizes="(max-width: 760px) 90vw, (min-width: 1467px) 710px, 54vw" />
+                <img
+                  src="images/xp_2.png"
+                  width="1920"
+                  height="1008"
+                  alt="A narrow wooden ladder passage inside the farm"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-attrs="{&quot;alt&quot;: &quot;a0004&quot;}"
+              /></picture>
+              <figcaption>
+                <!--i18n:t0049-->The ladder passage leads between the farm's
+                levels.
+              </figcaption>
+            </figure>
+          </li>
+          <li class="step-card">
+            <div class="step-copy">
+              <span class="step-number">02</span>
+              <div>
+                <h3><!--i18n:t0051-->Light the campfire</h3>
+                <p>
+                  <!--i18n:t0052-->Use the flint and steel to light the campfire
+                  inside, then be sure to close the door.
+                </p>
+              </div>
+            </div>
+            <div class="step-gallery">
+              <figure>
+                <picture class="optimized-image"
+                  ><source
+                    type="image/webp"
+                    srcset="
+                      images/xp_3-720.webp   720w,
+                      images/xp_3-1440.webp 1440w,
+                      images/xp_3.webp      1920w
+                    "
+                    sizes="(max-width: 520px) 90vw, (max-width: 760px) 45vw, (min-width: 1467px) 355px, 27vw" />
+                  <img
+                    src="images/xp_3.png"
+                    width="1920"
+                    height="1008"
+                    alt="An armadillo inside its wooden enclosure, viewed behind the ladder"
+                    loading="lazy"
+                    decoding="async"
+                    data-i18n-attrs="{&quot;alt&quot;: &quot;a0005&quot;}"
+                /></picture>
+                <figcaption>
+                  <!--i18n:t0053-->The armadillo enclosure is behind the ladder.
+                </figcaption>
+              </figure>
+              <figure>
+                <picture class="optimized-image"
+                  ><source
+                    type="image/webp"
+                    srcset="
+                      images/xp_4-720.webp   720w,
+                      images/xp_4-1440.webp 1440w,
+                      images/xp_4.webp      1920w
+                    "
+                    sizes="(max-width: 520px) 90vw, (max-width: 760px) 45vw, (min-width: 1467px) 355px, 27vw" />
+                  <img
+                    src="images/xp_4.png"
+                    width="1920"
+                    height="1008"
+                    alt="An armadillo above the trapdoor opening in the farm"
+                    loading="lazy"
+                    decoding="async"
+                    data-i18n-attrs="{&quot;alt&quot;: &quot;a0006&quot;}"
+                /></picture>
+                <figcaption>
+                  <!--i18n:t0054-->The door provides access to the armadillo
+                  enclosure.
+                </figcaption>
+              </figure>
+            </div>
+          </li>
+          <li class="step-card">
+            <div class="step-copy">
+              <span class="step-number">03</span>
+              <div>
+                <h3><!--i18n:t0056-->Give the armadillos Infestation</h3>
+                <p>
+                  <!--i18n:t0057-->Climb the ladder and take a splash potion of
+                  Infestation from the barrel labelled “Potions.” Hold the
+                  potion, sneak (hold Shift), and right-click the trapdoor to
+                  splash the armadillos below. You can splash yourself too; it's
+                  okay if you get the effect.
+                </p>
+                <p class="step-note">
+                  <!--i18n:t0058-->Infestation can spawn silverfish when an
+                  affected player or mob takes damage. Splashing yourself lets
+                  you check the remaining duration in your inventory.
+                </p>
+              </div>
+            </div>
+            <figure>
+              <picture class="optimized-image"
+                ><source
+                  type="image/webp"
+                  srcset="
+                    images/xp_5-720.webp   720w,
+                    images/xp_5-1440.webp 1440w,
+                    images/xp_5.webp      1920w
+                  "
+                  sizes="(max-width: 760px) 90vw, (min-width: 1467px) 710px, 54vw" />
+                <img
+                  src="images/xp_5.png"
+                  width="1920"
+                  height="1008"
+                  alt="Barrel marked Potions on the upper level of the farm"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-attrs="{&quot;alt&quot;: &quot;a0007&quot;}"
+              /></picture>
+              <figcaption>
+                <!--i18n:t0059-->Get the Infestation splash potions from the
+                Potions barrel.
+              </figcaption>
+            </figure>
+          </li>
+          <li class="step-card">
+            <div class="step-copy">
+              <span class="step-number">04</span>
+              <div>
+                <h3><!--i18n:t0061-->Collect the silverfish</h3>
+                <p>
+                  <!--i18n:t0062-->Once the armadillos have the effect, go back
+                  down the ladder. Silverfish will begin appearing in the
+                  collection chamber at the bottom. Use your sword to kill them
+                  and collect the experience.
+                </p>
+              </div>
+            </div>
+            <figure>
+              <picture class="optimized-image"
+                ><source
+                  type="image/webp"
+                  srcset="
+                    images/xp_6-720.webp   720w,
+                    images/xp_6-1440.webp 1440w,
+                    images/xp_6.webp      1920w
+                  "
+                  sizes="(max-width: 760px) 90vw, (min-width: 1467px) 710px, 54vw" />
+                <img
+                  src="images/xp_6.png"
+                  width="1920"
+                  height="1008"
+                  alt="View through the trapdoor into the armadillo enclosure below"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-attrs="{&quot;alt&quot;: &quot;a0008&quot;}"
+              /></picture>
+              <figcaption>
+                <!--i18n:t0063-->Sneak and throw the potion through the trapdoor
+                to reach the armadillos.
+              </figcaption>
+            </figure>
+          </li>
+          <li class="step-card">
+            <div class="step-copy">
+              <span class="step-number">05</span>
+              <div>
+                <h3><!--i18n:t0065-->Use your rewards</h3>
+                <p>
+                  <!--i18n:t0066-->Silverfish experience can repair your tools
+                  and armour if they have Mending, help you gain levels for
+                  enchanting, and earn money if you have the Hunter job.
+                </p>
+                <p class="step-note">
+                  <!--i18n:t0067-->As a rough guide, one potion can repair about
+                  two tools or take you from level 0 to 35. Results vary.
+                </p>
+              </div>
+            </div>
+            <figure>
+              <picture class="optimized-image"
+                ><source
+                  type="image/webp"
+                  srcset="
+                    images/xp_7-720.webp   720w,
+                    images/xp_7-1440.webp 1440w,
+                    images/xp_7.webp      1920w
+                  "
+                  sizes="(max-width: 760px) 90vw, (min-width: 1467px) 710px, 54vw" />
+                <img
+                  src="images/xp_7.png"
+                  width="1920"
+                  height="1008"
+                  alt="Silverfish gathered in the collection area beneath the trapdoor"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-attrs="{&quot;alt&quot;: &quot;a0009&quot;}"
+              /></picture>
+              <figcaption>
+                <!--i18n:t0068-->Silverfish collect beneath the armadillo
+                enclosure, where you can hit them with your sword.
+              </figcaption>
+            </figure>
+          </li>
+        </ol>
+      </section>
 
-		<section class="section-wrap subpage-section farm-shutdown" aria-labelledby="shutdown-heading">
-			<div class="shutdown-panel">
-				<div class="shutdown-copy"><p class="eyebrow"><!--i18n:t0069-->WHEN YOU'RE DONE</p><h2 id="shutdown-heading"><!--i18n:t0070-->Switch the farm off.</h2><p><!--i18n:t0071-->Wait until all silverfish are gone and the armadillos' Infestation effect has worn off before putting out the fire.</p></div>
-				<ol class="shutdown-list">
-					<li><span>01</span><p><!--i18n:t0073-->Check that no more silverfish are appearing above the campfire. You can also check the effect timer in your inventory if you splashed yourself.</p></li>
-					<li><span>02</span><p><!--i18n:t0075-->Open the same door and right-click the campfire with a shovel to put it out.</p></li>
-					<li><span>03</span><p><!--i18n:t0077-->Return the flint and steel and, if borrowed, the shovel to the barrel.</p></li>
-				</ol>
-			</div>
-		</section>
+      <section
+        class="section-wrap subpage-section farm-shutdown"
+        aria-labelledby="shutdown-heading"
+      >
+        <div class="shutdown-panel">
+          <div class="shutdown-copy">
+            <p class="eyebrow"><!--i18n:t0069-->WHEN YOU'RE DONE</p>
+            <h2 id="shutdown-heading"><!--i18n:t0070-->Switch the farm off.</h2>
+            <p>
+              <!--i18n:t0071-->Wait until all silverfish are gone and the
+              armadillos' Infestation effect has worn off before putting out the
+              fire.
+            </p>
+          </div>
+          <ol class="shutdown-list">
+            <li>
+              <span>01</span>
+              <p>
+                <!--i18n:t0073-->Check that no more silverfish are appearing
+                above the campfire. You can also check the effect timer in your
+                inventory if you splashed yourself.
+              </p>
+            </li>
+            <li>
+              <span>02</span>
+              <p>
+                <!--i18n:t0075-->Open the same door and right-click the campfire
+                with a shovel to put it out.
+              </p>
+            </li>
+            <li>
+              <span>03</span>
+              <p>
+                <!--i18n:t0077-->Return the flint and steel and, if borrowed,
+                the shovel to the barrel.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
 
-		<section class="section-wrap subpage-section farm-video" aria-labelledby="video-heading">
-			<div class="section-intro"><div><p class="eyebrow"><!--i18n:t0078-->VIDEO WALKTHROUGH</p><h2 id="video-heading"><!--i18n:t0079-->Prefer to watch?</h2></div><p><!--i18n:t0080-->A video walkthrough will be added here when it's ready.</p></div>
-			<!-- Replace this coming-soon frame with the YouTube embed URL when the video is published. -->
-			<iframe class="video-placeholder" title="Silverfish XP farm video walkthrough, coming soon" loading="lazy" srcdoc="<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><style>*{box-sizing:border-box}body{min-height:100vh;margin:0;display:grid;place-items:center;background:#111;color:#d7d4cb;font:500 16px/1.6 Arial,sans-serif;text-align:center;padding:24px}main{max-width:380px}strong{display:block;color:#f2f0e9;font-size:18px;margin-bottom:8px}p{margin:0;color:#aaa}</style><main><strong>Video coming soon</strong><p>The walkthrough will appear here once it has been published.</p></main></html>" data-i18n-attrs="{&quot;title&quot;: &quot;a0010&quot;}"></iframe>
-		</section>
-	</main>
-	<footer class="main-footer"><div class="footer-brand"><div class="footer-name"><img src="../../../assets/logo.png" class="footer-logo" alt="" /><div><strong><!--i18n:t0081-->PyroCraft<span class="brand-dot">.</span></strong><small><!--i18n:t0083-->A world worth coming back to.</small></div></div></div><div class="footer-links"><h2><!--i18n:t0084-->EXPLORE</h2><ul><li><a href="../../"><!--i18n:t0085-->Settlements</a></li><li><a href="../"><!--i18n:t0086-->The Ziggy Empire</a></li><li><a href="../constitution/"><!--i18n:t0087-->Constitution</a></li><li><a href="../../../community/"><!--i18n:t0088-->Community</a></li></ul></div></footer>
-</body>
+      <section
+        class="section-wrap subpage-section farm-video"
+        aria-labelledby="video-heading"
+      >
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow"><!--i18n:t0078-->VIDEO WALKTHROUGH</p>
+            <h2 id="video-heading"><!--i18n:t0079-->Prefer to watch?</h2>
+          </div>
+          <p>
+            <!--i18n:t0080-->A video walkthrough will be added here when it's
+            ready.
+          </p>
+        </div>
+        <!-- Replace this coming-soon frame with the YouTube embed URL when the video is published. -->
+        <iframe
+          class="video-placeholder"
+          title="Silverfish XP farm video walkthrough, coming soon"
+          loading="lazy"
+          srcdoc="<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><style>*{box-sizing:border-box}body{min-height:100vh;margin:0;display:grid;place-items:center;background:#111;color:#d7d4cb;font:500 16px/1.6 Arial,sans-serif;text-align:center;padding:24px}main{max-width:380px}strong{display:block;color:#f2f0e9;font-size:18px;margin-bottom:8px}p{margin:0;color:#aaa}</style><main><strong>Video coming soon</strong><p>The walkthrough will appear here once it has been published.</p></main></html>"
+          data-i18n-attrs="{&quot;title&quot;: &quot;a0010&quot;}"
+        ></iframe>
+      </section>
+    </main>
+    <footer class="main-footer">
+      <div class="footer-brand">
+        <div class="footer-name">
+          <img src="../../../assets/logo.png" class="footer-logo" alt="" />
+          <div>
+            <strong
+              ><!--i18n:t0081-->PyroCraft<span class="brand-dot"
+                >.</span
+              ></strong
+            ><small><!--i18n:t0083-->A world worth coming back to.</small>
+          </div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h2><!--i18n:t0084-->EXPLORE</h2>
+        <ul>
+          <li>
+            <a href="../../"><!--i18n:t0085-->Settlements</a>
+          </li>
+          <li>
+            <a href="../"><!--i18n:t0086-->The Ziggy Empire</a>
+          </li>
+          <li>
+            <a href="../constitution/"><!--i18n:t0087-->Constitution</a>
+          </li>
+          <li>
+            <a href="../../../community/"><!--i18n:t0088-->Community</a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
 </html>

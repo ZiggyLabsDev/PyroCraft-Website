@@ -1,6 +1,6 @@
 {
   "text": {
-    "t0001": "Vote for PyroCraft | Minecraft Server",
+    "t0001": "Stem op PyroCraft | Minecraft-server",
     "t0002": {
       "$ref": "pyrocraft"
     },
@@ -43,69 +43,69 @@
     "t0015": {
       "$ref": "english"
     },
-    "t0016": "SUPPORT OUR COMMUNITY ",
-    "t0018": " Earn In-Game Loot",
+    "t0016": "STEUN ONZE GEMEENSCHAP ",
+    "t0018": " Verdien buit in de game",
     "t0019": {
       "$ref": "vote"
     },
-    "t0020": " for PyroCraft",
-    "t0021": "\n\t\t\t\t\t\t\t\t\tVoting daily helps our server grow by climbing the public server directories! \n\t\t\t\t\t\t\t\t\tMake sure you type your exact Minecraft username on each link to guarantee your rewards are delivered.\n\t\t\t\t\t\t\t\t",
-    "t0022": "Questions about voting? Visit our FAQ ",
-    "t0024": "Minecraft Username",
-    "t0025": "Copy Username",
+    "t0020": " voor PyroCraft",
+    "t0021": "\n\t\t\t\t\t\t\t\t\tDoor dagelijks te stemmen, help je onze server hoger te komen in openbare serverlijsten! \n\t\t\t\t\t\t\t\t\tVul bij elke link precies je Minecraft-gebruikersnaam in, zodat je beloningen goed worden bezorgd.\n\t\t\t\t\t\t\t\t",
+    "t0022": "Vragen over stemmen? Bekijk onze veelgestelde vragen ",
+    "t0024": "Minecraft-gebruikersnaam",
+    "t0025": "Gebruikersnaam kopiëren",
     "t0026": "Minecraft Server List",
-    "t0027": "Vote Link #1 • ",
-    "t0028": "Vote Again:",
-    "t0029": "Midnight CET",
+    "t0027": "Stemlink #1 • ",
+    "t0028": "Opnieuw stemmen:",
+    "t0029": "Middernacht CET",
     "t0030": {
       "$ref": "vote",
       "suffix": " "
     },
     "t0032": "Planet Minecraft",
-    "t0033": "Vote Link #2 • ",
-    "t0034": "Vote Again:",
-    "t0035": "Midnight ET",
+    "t0033": "Stemlink #2 • ",
+    "t0034": "Opnieuw stemmen:",
+    "t0035": "Middernacht ET",
     "t0036": {
       "$ref": "vote",
       "suffix": " "
     },
     "t0038": "MinecraftServers.org",
-    "t0039": "Vote Link #3 • ",
-    "t0040": "Vote Again:",
-    "t0041": "Midnight UTC",
+    "t0039": "Stemlink #3 • ",
+    "t0040": "Opnieuw stemmen:",
+    "t0041": "Middernacht UTC",
     "t0042": {
       "$ref": "vote",
       "suffix": " "
     },
     "t0044": "TopG.org",
-    "t0045": "Vote Link #4 • ",
-    "t0046": "Vote Again:",
-    "t0047": " Every 6 hours",
+    "t0045": "Stemlink #4 • ",
+    "t0046": "Opnieuw stemmen:",
+    "t0047": " Elke 6 uur",
     "t0048": {
       "$ref": "vote",
       "suffix": " "
     },
     "t0050": "Minecraft Buzz",
-    "t0051": "Vote Link #5 • ",
-    "t0052": "Vote Again:",
-    "t0053": "Midnight UTC",
+    "t0051": "Stemlink #5 • ",
+    "t0052": "Opnieuw stemmen:",
+    "t0053": "Middernacht UTC",
     "t0054": {
       "$ref": "vote",
       "suffix": " "
     },
-    "t0056": "\n\t\t\t\t\t\t\t\t\t\tPer-Vote Rewards\n\t\t\t\t\t\t\t\t\t\t",
-    "t0057": "Guaranteed",
-    "t0058": "What you receive for every vote you submit.",
-    "t0060": "1x Virtual Voting Key",
-    "t0061": "Take your key to spawn and use it to claim an in-game reward.",
-    "t0063": "$250 Server Balance",
-    "t0064": "Deposited immediately into your in-game account balance.",
-    "t0066": "1x Experience Level",
-    "t0067": "Instantly added to advance your survival progression.",
-    "t0068": "\n\t\t\t\t\t\t\t\tMaximize rewards by completing all 5 links daily!\n\t\t\t\t\t\t\t",
-    "t0069": "Missing your rewards?",
-    "t0070": "\n\t\t\t\t\t\t\t\t\tIf you typed your username correctly but haven't received your rewards after 2 minutes, let us know in our Discord reports channel!\n\t\t\t\t\t\t\t\t",
-    "t0072": "\n\t\t\t\t\t\t\t\t\tLet us know on Discord!\n\t\t\t\t\t\t\t\t",
+    "t0056": "\n\t\t\t\t\t\t\t\t\t\tBeloningen per stem\n\t\t\t\t\t\t\t\t\t\t",
+    "t0057": "Gegarandeerd",
+    "t0058": "Dit ontvang je voor elke stem die je uitbrengt.",
+    "t0060": "1x virtuele stemsleutel",
+    "t0061": "Neem je sleutel mee naar spawn en gebruik hem om een beloning in de game te claimen.",
+    "t0063": "Speltegoed: $250",
+    "t0064": "Wordt direct bijgeschreven op je accountsaldo in de game.",
+    "t0066": "1 ervaringsniveau",
+    "t0067": "Wordt meteen toegevoegd aan je voortgang in survival.",
+    "t0068": "\n\t\t\t\t\t\t\t\tVerdien zoveel mogelijk door dagelijks op alle 5 links te stemmen!\n\t\t\t\t\t\t\t",
+    "t0069": "Beloningen niet ontvangen?",
+    "t0070": "\n\t\t\t\t\t\t\t\t\tAls je je gebruikersnaam goed hebt ingevuld maar je beloningen na 2 minuten nog niet hebt ontvangen, laat het ons dan weten in het meldingenkanaal op Discord!\n\t\t\t\t\t\t\t\t",
+    "t0072": "\n\t\t\t\t\t\t\t\t\tLaat het ons weten op Discord!\n\t\t\t\t\t\t\t\t",
     "t0073": {
       "$ref": "pyrocraft"
     },
@@ -115,8 +115,8 @@
     "t0075": {
       "$ref": "links"
     },
-    "t0076": "Vote for PyroCraft!",
-    "t0077": "Frequently Asked Questions",
+    "t0076": "Stem op PyroCraft!",
+    "t0077": "Veelgestelde vragen",
     "t0078": {
       "$ref": "discord"
     },
@@ -126,14 +126,14 @@
     }
   },
   "attributes": {
-    "a0006": "Vote for the PyroCraft Minecraft server and earn in-game rewards.",
+    "a0006": "Stem op de PyroCraft-Minecraftserver en verdien beloningen in de game.",
     "a0001": {
       "$ref": "pyrocraft_home"
     },
     "a0002": {
       "$ref": "main"
     },
-    "a0003": "Enter your exact Minecraft username...",
+    "a0003": "Vul precies je Minecraft-gebruikersnaam in...",
     "a0004": {
       "$ref": "theme"
     },
@@ -142,9 +142,9 @@
     }
   },
   "messages": {
-    "localTime": "{original} ({time} your time)",
-    "voted": "Voted ✓",
-    "copied": "Copied! ✓",
-    "copyUsername": "Copy Username"
+    "localTime": "{original} ({time} jouw tijd)",
+    "voted": "Gestemd ✓",
+    "copied": "Gekopieerd! ✓",
+    "copyUsername": "Gebruikersnaam kopiëren"
   }
 }

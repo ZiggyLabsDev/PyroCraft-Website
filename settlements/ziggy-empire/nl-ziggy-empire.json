@@ -46,36 +46,36 @@
     "t0017": {
       "$ref": "english"
     },
-    "t0018": "FEATURED SETTLEMENT ",
+    "t0018": "UITGELICHTE NEDERZETTING ",
     "t0020": "The Ziggy Empire.",
-    "t0021": "A player-created empire on PyroCraft, built around a community of citizens and a constitution of its own.",
-    "t0022": "Read the constitution ",
+    "t0021": "Een door spelers gesticht rijk op PyroCraft, met een gemeenschap van inwoners en een eigen grondwet.",
+    "t0022": "Lees de grondwet ",
     "t0024": {
       "$ref": "explore_settlements",
       "suffix": " "
     },
-    "t0026": "A view of the Ziggy Empire",
-    "t0027": "THE EMPIRE",
-    "t0028": "A place to build together.",
-    "t0029": "The Empire's constitution describes a community where citizens can build, trade, and play together.",
+    "t0026": "Een beeld van The Ziggy Empire",
+    "t0027": "HET RIJK",
+    "t0028": "Een plek om samen te bouwen.",
+    "t0029": "De grondwet van het rijk beschrijft een gemeenschap waar inwoners samen kunnen bouwen, handelen en spelen.",
     "t0030": {
       "$ref": "01_community"
     },
-    "t0031": "Life in the empire",
-    "t0032": "Learn about citizenship, housing, and the rights and responsibilities of citizens in the constitution.",
-    "t0033": "Explore citizenship ↗",
-    "t0034": "02 / THE CHARTER",
-    "t0035": "Read the constitution",
-    "t0036": "Explore the Empire's revised constitution, including its laws, protections, and amendments.",
-    "t0037": "View the constitution ↗",
-    "t0038": "03 / DISCOVER MORE",
-    "t0039": "A story still unfolding",
-    "t0040": "More details about the Empire and its places are coming soon.",
-    "t0041": "Meet the community on Discord ↗",
-    "t0042": "AROUND THE EMPIRE",
-    "t0043": "More to discover.",
-    "t0044": "More images and stories from the Ziggy Empire will be added here as they become available.",
-    "t0045": "XP farm guide ",
+    "t0031": "Het leven in het rijk",
+    "t0032": "Lees in de grondwet meer over burgerschap, huisvesting en de rechten en plichten van inwoners.",
+    "t0033": "Lees meer over burgerschap ↗",
+    "t0034": "02 / HET HANDVEST",
+    "t0035": "Lees de grondwet",
+    "t0036": "Ontdek de herziene grondwet van het rijk, met wetten, waarborgen en amendementen.",
+    "t0037": "Bekijk de grondwet ↗",
+    "t0038": "03 / ONTDEK MEER",
+    "t0039": "Een verhaal dat nog verdergaat",
+    "t0040": "Binnenkort volgt meer informatie over het rijk en de verschillende plekken.",
+    "t0041": "Ontmoet de gemeenschap op Discord ↗",
+    "t0042": "IN HET RIJK",
+    "t0043": "Er valt nog meer te ontdekken.",
+    "t0044": "Zodra ze beschikbaar zijn, voegen we hier meer afbeeldingen en verhalen over The Ziggy Empire toe.",
+    "t0045": "XP-farmgids ",
     "t0047": {
       "$ref": "pyrocraft"
     },
@@ -99,7 +99,7 @@
     }
   },
   "attributes": {
-    "a0001": "Explore the Ziggy Empire, a player-created settlement on PyroCraft.",
+    "a0001": "Ontdek The Ziggy Empire, een door spelers gemaakte nederzetting op PyroCraft.",
     "a0002": {
       "$ref": "main_navigation"
     },

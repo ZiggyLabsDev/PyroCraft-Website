@@ -1,6 +1,6 @@
 {
   "text": {
-    "t0001": "Settlements | PyroCraft",
+    "t0001": "Nederzettingen | PyroCraft",
     "t0002": {
       "$ref": "skip_to_content"
     },
@@ -46,13 +46,13 @@
     "t0017": {
       "$ref": "english"
     },
-    "t0018": "MADE BY PLAYERS ",
-    "t0020": "Find your ",
-    "t0021": "place in the world",
-    "t0023": "From shared builds to growing kingdoms, settlements are where players make PyroCraft their own. Explore the featured community below or start building something new.",
-    "t0024": "THE SETTLEMENT DIRECTORY",
-    "t0025": "Places with a story.",
-    "t0026": "Discover settlements built by the PyroCraft community.",
+    "t0018": "GEMAAKT DOOR SPELERS ",
+    "t0020": "Vind jouw ",
+    "t0021": "plek in de wereld",
+    "t0023": "Van gezamenlijke bouwwerken tot groeiende koninkrijken: in nederzettingen maken spelers PyroCraft eigen. Ontdek hieronder de uitgelichte gemeenschap of begin zelf iets nieuws te bouwen.",
+    "t0024": "OVERZICHT VAN NEDERZETTINGEN",
+    "t0025": "Plekken met een verhaal.",
+    "t0026": "Ontdek nederzettingen die door de PyroCraft-gemeenschap zijn gebouwd.",
     "t0027": {
       "$ref": "featured_settlement_01"
     },
@@ -62,7 +62,7 @@
     "t0029": {
       "$ref": "a_player_created_empire_with_a_constitution_and_a_community_of_it"
     },
-    "t0030": "Explore the empire ↗",
+    "t0030": "Ontdek het rijk ↗",
     "t0031": {
       "$ref": "settlement_02"
     },
@@ -81,21 +81,21 @@
     "t0036": {
       "$ref": "the_server_owner_s_settlement_on_pyrocraft_more_details_coming_so"
     },
-    "t0037": "MAKE IT YOURS",
-    "t0038": "Build together, protect your space.",
-    "t0039": "Start a claim",
-    "t0040": "Use ",
+    "t0037": "MAAK HET JOUW PLEK",
+    "t0038": "Bouw samen en bescherm je plek.",
+    "t0039": "Begin een claim",
+    "t0040": "Gebruik ",
     "t0041": "/lands create <name>",
-    "t0042": " to start or manage a land claim. Use ",
+    "t0042": " om een landclaim te beginnen of te beheren. Gebruik ",
     "t0043": "/lands map",
-    "t0044": " to view and buy claims.",
-    "t0045": "Invite collaborators",
-    "t0046": "Use ",
+    "t0044": " om claims te bekijken en te kopen.",
+    "t0045": "Nodig anderen uit",
+    "t0046": "Gebruik ",
     "t0047": "/lands trust <player>",
-    "t0048": " to give someone access. Make sure everyone agrees on plans and permissions.",
-    "t0049": "Need a hand?",
-    "t0050": "Read the FAQ or ask the community for help with settlements and claims.",
-    "t0051": "Explore the FAQ ↗",
+    "t0048": " om iemand toegang te geven. Zorg dat iedereen het eens is over de plannen en rechten.",
+    "t0049": "Hulp nodig?",
+    "t0050": "Lees de veelgestelde vragen of vraag de gemeenschap om hulp met nederzettingen en claims.",
+    "t0051": "Bekijk de veelgestelde vragen ↗",
     "t0052": {
       "$ref": "pyrocraft"
     },
@@ -119,7 +119,7 @@
     }
   },
   "attributes": {
-    "a0001": "Discover player-created settlements on PyroCraft.",
+    "a0001": "Ontdek door spelers gemaakte nederzettingen op PyroCraft.",
     "a0002": {
       "$ref": "main_navigation"
     },

@@ -1,1 +1,0 @@
-To turn on the languge switcher again, delete line 752 of universal.css

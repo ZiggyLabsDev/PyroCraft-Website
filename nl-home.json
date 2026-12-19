@@ -1,6 +1,6 @@
 {
   "text": {
-    "t0001": "PyroCraft | Your world, your story",
+    "t0001": "PyroCraft | Jouw wereld, jouw verhaal",
     "t0002": {
       "$ref": "skip_to_content"
     },
@@ -46,7 +46,7 @@
     "t0017": {
       "$ref": "english"
     },
-    "t0018": " A MINECRAFT JAVA COMMUNITY",
+    "t0018": " EEN MINECRAFT-GEMEENSCHAP VOOR JAVA EDITION",
     "t0019": {
       "$ref": "welcome_to_a_community",
       "suffix": " "
@@ -54,42 +54,42 @@
     "t0020": {
       "$ref": "without_competition"
     },
-    "t0021": "Find your place in a friendly Vanilla+ world. Build something brilliant, explore custom terrain, and make stories worth coming back for.",
-    "t0022": "Start your adventure ",
-    "t0024": "Explore PyroCraft ",
-    "t0026": "Checking status",
+    "t0021": "Vind je plek in een vriendelijke Vanilla+-wereld. Bouw iets prachtigs, verken aangepast terrein en beleef avonturen om naar terug te keren.",
+    "t0022": "Begin je avontuur ",
+    "t0024": "Ontdek PyroCraft ",
+    "t0026": "Status controleren",
     "t0027": "JAVA EDITION 26.3",
-    "t0028": "YOUR NEXT ADVENTURE AWAITS",
-    "t0029": "Made for exploring",
-    "t0031": "PyroCraft spawn",
+    "t0028": "JE VOLGENDE AVONTUUR WACHT",
+    "t0029": "Gemaakt om te verkennen",
+    "t0031": "Spawn van PyroCraft",
     "t0032": "PC / 01",
-    "t0033": "THE PYROCRAFT EXPERIENCE ",
-    "t0035": "Familiar game.",
-    "t0036": "Fresh possibilities.",
-    "t0037": "All the survival you love, with thoughtful extras that make this world your own.",
-    "t0038": "01 / EXPLORE",
-    "t0039": "Go beyond the familiar.",
-    "t0040": "Discover custom terrain and find a new favorite place to call home.",
-    "t0041": "02 / BUILD",
-    "t0042": "Claim your corner.",
-    "t0043": "Protect your builds, team up with friends, and create a town or kingdom with Lands.",
-    "t0044": "03 / PLAY YOUR WAY",
-    "t0045": "Make your own path.",
-    "t0046": "Earn with jobs, meet other players, and opt into PvP when you're ready.",
-    "t0047": "Pyrocraft. A small survival Minecraft server. But what makes it special? What sets it apart from other Minecraft servers?",
-    "t0048": "To be honest, PyroCraft isn't \"special.\" Not special in the way most would call special, and certainly not in ways you can see. It's special in a different way.",
-    "t0049": "Many could look at PyroCraft and say, \"Oh, custom terrain great for building and exploring? Rewards that you get for doing certain things and participating in certain events? A small player base? Yeah, sounds like the typical small Minecraft server.\"",
-    "t0050": "But, none of those features is what makes PyroCraft special. What sets it apart from other servers is the goal the owner, Kevo, had in mind while creating PyroCraft:",
-    "t0051": "\"Create a friendly, non-toxic place for people to make friends, without competition.\"",
-    "t0052": "Kevo wanted to make a server ",
-    "t0053": "where the goal wasn't to be the richest, be the biggest, be the strongest, or anything like that.",
-    "t0054": " All he wanted was a place for people from all around the world to come and play together, as friends but strangers. A place without competition. A place where it isn't about winning or losing. Kevo wanted a place where you can just have fun and make friends.",
-    "t0055": "And that place is PyroCraft.",
-    "t0056": "BUILT BY THE COMMUNITY ",
-    "t0058": "Every settlement has",
-    "t0059": "a story.",
-    "t0060": "Big plans, shared adventures, and places made by players. ",
-    "t0061": "Explore all settlements ↗",
+    "t0033": "DE PYROCRAFT-ERVARING ",
+    "t0035": "Een vertrouwde game.",
+    "t0036": "Nieuwe mogelijkheden.",
+    "t0037": "Alle survival die je kent en leuk vindt, met doordachte extra's waarmee je deze wereld eigen maakt.",
+    "t0038": "01 / ONTDEKKEN",
+    "t0039": "Ontdek meer dan je gewend bent.",
+    "t0040": "Ontdek aangepast terrein en vind een nieuwe favoriete plek om je thuis te noemen.",
+    "t0041": "02 / BOUWEN",
+    "t0042": "Claim jouw stukje wereld.",
+    "t0043": "Bescherm je bouwwerken, werk samen met vrienden en sticht met Lands een dorp of koninkrijk.",
+    "t0044": "03 / SPEEL OP JOUW MANIER",
+    "t0045": "Kies je eigen pad.",
+    "t0046": "Verdien geld met banen, ontmoet andere spelers en doe mee aan PvP wanneer jij er klaar voor bent.",
+    "t0047": "PyroCraft. Een kleine Minecraft-survivalserver. Maar wat maakt hem bijzonder? Wat onderscheidt hem van andere Minecraft-servers?",
+    "t0048": "Eerlijk gezegd is PyroCraft niet 'bijzonder' op de manier waarop de meeste mensen dat bedoelen, en zeker niet vanwege iets wat je meteen kunt zien. Het bijzondere zit ergens anders.",
+    "t0049": "Sommigen zien PyroCraft misschien en denken: 'Aangepast terrein dat ideaal is om te bouwen en te verkennen? Beloningen voor bepaalde activiteiten en evenementen? Een kleine spelersgroep? Klinkt als een doorsnee kleine Minecraft-server.'",
+    "t0050": "Maar geen van die functies maakt PyroCraft bijzonder. Wat de server onderscheidt, is het doel dat eigenaar Kevo voor ogen had toen hij PyroCraft maakte:",
+    "t0051": "'Een vriendelijke, niet-toxische plek creëren waar mensen vrienden kunnen maken, zonder competitie.'",
+    "t0052": "Kevo wilde een server maken ",
+    "t0053": "waar het niet draait om de rijkste, grootste of sterkste zijn, of iets dergelijks.",
+    "t0054": " Hij wilde alleen een plek waar mensen van over de hele wereld samen konden komen en spelen, als vrienden die elkaar nog niet kennen. Een plek zonder competitie, waar het niet om winnen of verliezen draait. Kevo wilde een plek waar je gewoon plezier kunt maken en vrienden kunt ontmoeten.",
+    "t0055": "En die plek is PyroCraft.",
+    "t0056": "GEMAAKT DOOR DE GEMEENSCHAP ",
+    "t0058": "Elke nederzetting heeft",
+    "t0059": "een verhaal.",
+    "t0060": "Grote plannen, gezamenlijke avonturen en plekken die door spelers zijn gemaakt. ",
+    "t0061": "Ontdek alle nederzettingen ↗",
     "t0062": {
       "$ref": "featured_settlement_01"
     },
@@ -99,7 +99,7 @@
     "t0064": {
       "$ref": "a_player_created_empire_with_a_constitution_and_a_community_of_it"
     },
-    "t0065": "Explore the empire ",
+    "t0065": "Ontdek het rijk ",
     "t0067": {
       "$ref": "settlement_02"
     },
@@ -118,13 +118,13 @@
     "t0072": {
       "$ref": "the_server_owner_s_settlement_on_pyrocraft_more_details_coming_so"
     },
-    "t0073": "YOUR COMMUNITY HUB ",
-    "t0075": "Stay in the ",
-    "t0076": "loop.",
-    "t0077": "Check the server or find your people. ",
-    "t0078": "Visit the community page ↗",
-    "t0079": "YOUR SERVER AT A GLANCE",
-    "t0080": "SAY HELLO",
+    "t0073": "JOUW PLEK IN DE GEMEENSCHAP ",
+    "t0075": "Blijf op de ",
+    "t0076": "hoogte.",
+    "t0077": "Bekijk de server of vind gelijkgestemden. ",
+    "t0078": "Bekijk de gemeenschapspagina ↗",
+    "t0079": "JOUW SERVER IN ÉÉN OOGOPSLAG",
+    "t0080": "ZEG HALLO",
     "t0081": {
       "$ref": "online_now"
     },
@@ -137,45 +137,45 @@
     "t0084": {
       "$ref": "checking_player_data"
     },
-    "t0085": "GOOD TO HAVE YOU HERE",
-    "t0086": "Better together.",
-    "t0087": "Find friends, get help, and support the server.",
-    "t0088": "Join our Discord ",
-    "t0090": "Watch on YouTube ",
-    "t0092": "Vote & earn rewards ",
-    "t0094": "Browse the FAQ ",
-    "t0096": "Server uptime",
+    "t0085": "FIJN DAT JE ER BENT",
+    "t0086": "Samen staan we sterker.",
+    "t0087": "Maak vrienden, vraag om hulp en steun de server.",
+    "t0088": "Word lid van onze Discord ",
+    "t0090": "Bekijk ons op YouTube ",
+    "t0092": "Stem en verdien beloningen ",
+    "t0094": "Bekijk de veelgestelde vragen ",
+    "t0096": "Serverbeschikbaarheid",
     "t0098": {
       "$ref": "collecting_data"
     },
     "t0099": {
       "$ref": "waiting_for_history"
     },
-    "t0100": "Uptime history",
-    "t0102": "Server location",
+    "t0100": "Beschikbaarheidsgeschiedenis",
+    "t0102": "Serverlocatie",
     "t0104": "Amsterdam",
-    "t0105": "Netherlands",
-    "t0106": "Daily restart",
-    "t0107": "Restart Time Unavalible",
-    "t0108": "Next Restart",
-    "t0109": "YOUR NEXT CHAPTER STARTS HERE ",
-    "t0111": "Come on in.",
-    "t0112": "We'll save you a spot.",
-    "t0113": "Getting started only takes a moment. Bring your curiosity; the rest is up to you.",
-    "t0114": "MINECRAFT JAVA SERVER ADDRESS",
+    "t0105": "Nederland",
+    "t0106": "Dagelijkse herstart",
+    "t0107": "Herstarttijd niet beschikbaar",
+    "t0108": "Volgende herstart",
+    "t0109": "JOUW VOLGENDE HOOFDSTUK BEGINT HIER ",
+    "t0111": "Kom erbij.",
+    "t0112": "We houden een plekje voor je vrij.",
+    "t0113": "Beginnen is zo gedaan. Neem je nieuwsgierigheid mee; de rest is aan jou.",
+    "t0114": "MINECRAFT JAVA-SERVERADRES",
     "t0115": {
       "$ref": "play_pyrocraft_world"
     },
     "t0116": {
       "$ref": "copy_address"
     },
-    "t0118": "Open Minecraft Java",
-    "t0119": "Use Java Edition 26.3 to play.",
-    "t0121": "Add the server",
-    "t0122": "Choose Multiplayer, then Add Server, and paste the address.",
-    "t0124": "Join the world",
-    "t0125": "Select PyroCraft, hop in, and start exploring.",
-    "t0126": "Explore the quick-start commands ",
+    "t0118": "Start Minecraft Java Edition",
+    "t0119": "Gebruik Java Edition 26.3 om te spelen.",
+    "t0121": "Voeg de server toe",
+    "t0122": "Kies Multiplayer, dan Add Server en plak het adres.",
+    "t0124": "Betreed de wereld",
+    "t0125": "Selecteer PyroCraft, betreed de server en begin met verkennen.",
+    "t0126": "Ontdek de commando's om snel te beginnen ",
     "t0128": {
       "$ref": "pyrocraft"
     },
@@ -197,7 +197,7 @@
     "t0135": {
       "$ref": "vote"
     },
-    "t0136": "COMMUNITY",
+    "t0136": "GEMEENSCHAP",
     "t0137": "Discord ↗",
     "t0138": "YouTube ↗",
     "t0139": {
@@ -207,13 +207,13 @@
       "$ref": "community"
     },
     "t0141": "PYROCRAFT ",
-    "t0143": " SERVER GUIDE",
-    "t0144": "Your first steps.",
-    "t0145": "Copy a command and replace placeholders such as <player> before sending.",
-    "t0147": "Be kind. Griefing is not allowed.",
-    "t0148": "View all listed commands ↗",
-    "t0149": "Read the FAQ ↗",
-    "t0150": "Ask on Discord ↗",
+    "t0143": " SERVERGIDS",
+    "t0144": "Je eerste stappen.",
+    "t0145": "Kopieer een commando en vervang tijdelijke aanduidingen zoals <player> voordat je het verstuurt.",
+    "t0147": "Wees aardig. Griefen is niet toegestaan.",
+    "t0148": "Bekijk alle commando's ↗",
+    "t0149": "Lees de veelgestelde vragen ↗",
+    "t0150": "Vraag het op Discord ↗",
     "t0151": {
       "$ref": "dutch"
     }
@@ -228,8 +228,8 @@
     "a0003": {
       "$ref": "main_navigation"
     },
-    "a0004": "The PyroCraft spawn area, with buildings and colorful banners",
-    "a0005": "What makes PyroCraft different",
+    "a0004": "Het spawngebied van PyroCraft, met gebouwen en kleurrijke vaandels",
+    "a0005": "Wat PyroCraft anders maakt",
     "a0006": {
       "$ref": "a_view_of_the_ziggy_empire_settlement"
     },
@@ -239,11 +239,11 @@
     "a0008": {
       "$ref": "a_view_of_the_yappy_settlement"
     },
-    "a0009": "Join PyroCraft",
+    "a0009": "Speel mee op PyroCraft",
     "a0010": {
       "$ref": "copy_server_address"
     },
-    "a0011": "Close server information",
+    "a0011": "Serverinformatie sluiten",
     "a0012": {
       "$ref": "theme"
     },

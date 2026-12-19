@@ -1,8 +1,8 @@
 {
   "text": {
-    "t0001": "PyroCraft | A world for the community",
-    "t0002": "\n                0 Online - Server status: Online - Ping: 128ms - Java(Paper) 26.3\n            ",
-    "t0003": " A community. Not a competition.",
+    "t0001": "PyroCraft | Een wereld voor de gemeenschap",
+    "t0002": "\n                0 Online - Serverstatus: Online - Ping: 128ms - Java(Paper) 26.3\n            ",
+    "t0003": " Een gemeenschap, geen competitie.",
     "t0004": {
       "$ref": "welcome_to_a_community",
       "suffix": " "
@@ -10,7 +10,7 @@
     "t0005": {
       "$ref": "without_competition"
     },
-    "t0006": "Pyrocraft started with a goal. To create a place to make freinds and have fun. All without competition.",
+    "t0006": "PyroCraft begon met een doel: een plek creëren waar mensen vrienden kunnen maken en plezier kunnen hebben, zonder competitie.",
     "t0007": {
       "$ref": "home"
     },
@@ -23,7 +23,7 @@
     "t0010": {
       "$ref": "rules"
     },
-    "t0011": "FRQ",
+    "t0011": "FAQ",
     "t0012": {
       "$ref": "vote"
     }

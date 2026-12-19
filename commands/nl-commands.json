@@ -1,6 +1,6 @@
 {
   "text": {
-    "t0001": "Commands | PyroCraft",
+    "t0001": "Commando's | PyroCraft",
     "t0002": {
       "$ref": "skip_to_content"
     },
@@ -46,16 +46,16 @@
     "t0017": {
       "$ref": "english"
     },
-    "t0018": "YOUR SERVER GUIDE ",
-    "t0020": "Commands for your ",
-    "t0021": "adventure",
-    "t0023": "Search the directory, copy a command, and replace anything in angle brackets with your own details before sending it in chat.",
-    "t0024": "COMMAND DIRECTORY",
-    "t0025": "Find your next move.",
-    "t0026": "Need help with a command? ",
-    "t0027": "Ask the community on Discord ↗",
-    "t0028": "Search commands",
-    "t0029": "All",
+    "t0018": "JOUW SERVERGIDS ",
+    "t0020": "Commando's voor jouw ",
+    "t0021": "avontuur",
+    "t0023": "Zoek in de lijst, kopieer een commando en vervang alles tussen punthaken door je eigen gegevens voordat je het in de chat verstuurt.",
+    "t0024": "COMMANDOOVERZICHT",
+    "t0025": "Wat wordt je volgende stap?",
+    "t0026": "Hulp nodig bij een commando? ",
+    "t0027": "Vraag het aan de gemeenschap op Discord ↗",
+    "t0028": "Commando's zoeken",
+    "t0029": "Alle",
     "t0030": {
       "$ref": "getting_around"
     },
@@ -68,11 +68,11 @@
     "t0033": {
       "$ref": "jobs_voting"
     },
-    "t0034": "Examples are illustrative. Copying keeps placeholders such as ",
+    "t0034": "De voorbeelden zijn ter illustratie. Bij het kopiëren blijven tijdelijke aanduidingen zoals ",
     "t0035": "<player>",
-    "t0036": " intact; replace them with real names and values before sending.",
-    "t0037": "Cooldowns are shown where confirmed. Permissions and limits have not been verified against the live server configuration.",
-    "t0038": "Loading commands...",
+    "t0036": " behouden; vervang ze door echte namen en waarden voordat je het commando verstuurt.",
+    "t0037": "Afkoeltijden worden alleen vermeld als ze zijn bevestigd. Rechten en limieten zijn niet gecontroleerd aan de hand van de live serverconfiguratie.",
+    "t0038": "Commando's laden...",
     "t0039": {
       "$ref": "pyrocraft"
     },
@@ -96,12 +96,12 @@
     }
   },
   "attributes": {
-    "a0001": "Browse useful commands for exploring, playing, and building on PyroCraft.",
+    "a0001": "Bekijk handige commando's om PyroCraft te verkennen, te spelen en te bouwen.",
     "a0002": {
       "$ref": "main_navigation"
     },
-    "a0003": "Try /home, claims, or teleport",
-    "a0004": "Filter commands by category",
+    "a0003": "Probeer /home, claims of teleporteren",
+    "a0004": "Filter commando's op categorie",
     "a0005": {
       "$ref": "theme"
     },
