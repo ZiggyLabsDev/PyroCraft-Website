@@ -140,6 +140,12 @@
           throw new Error(`Missing page text: ${key}`);
         element.textContent = page.text[key];
       });
+      document.querySelectorAll("[data-i18n-shared]").forEach((element) => {
+        const key = element.dataset.i18nShared;
+        if (typeof shared.common[key] !== "string")
+          throw new Error(`Missing shared text: ${key}`);
+        element.textContent = shared.common[key];
+      });
       const format = (template, values) =>
         template.replace(/\{(\w+)\}/g, (match, key) => {
           if (!Object.hasOwn(values, key))

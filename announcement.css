@@ -1,0 +1,32 @@
+.language-announcement {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 80%;
+  max-width: calc(100% - 24px);
+  margin: 0;
+  padding: 6px 14px;
+  transform: translateX(-50%);
+  border: 1px solid #dc9565;
+  border-top: 0;
+  border-radius: 0 0 8px 8px;
+  background: #dc9565;
+  color: #252a29;
+  font: 600 12px/1.4 "DM Sans", sans-serif;
+  text-align: center;
+}
+
+.topbar:has(.language-announcement),
+.imperial-toolbar:has(.language-announcement) {
+  margin-bottom: 36px;
+}
+
+.imperial-toolbar:has(.language-announcement) {
+  position: relative;
+}
+
+@media print {
+  .language-announcement {
+    display: none;
+  }
+}

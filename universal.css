@@ -311,7 +311,7 @@ a[data-external-link][aria-disabled="true"] {
   --shadow-new: 0 18px 50px rgba(50, 36, 76, 0.07);
 }
 html {
-  scroll-padding-top: 110px;
+  scroll-padding-top: 146px;
 }
 button {
   border: 0;
@@ -1850,7 +1850,7 @@ a {
 }
 @media (max-width: 1200px) {
   html {
-    scroll-padding-top: 150px;
+    scroll-padding-top: 186px;
   }
   .topbar {
     flex-wrap: wrap;
@@ -1942,7 +1942,7 @@ a {
 }
 @media (max-width: 420px) {
   html {
-    scroll-padding-top: 210px;
+    scroll-padding-top: 246px;
   }
   .topbar {
     top: 8px;

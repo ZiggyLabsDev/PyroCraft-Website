@@ -116,6 +116,14 @@ for (const file of pages(root)) {
       (match) => match[1],
     ),
   ];
+  const sharedKeys = Array.from(
+    html.matchAll(/data-i18n-shared="([^"]+)"/g),
+    (match) => match[1],
+  );
+  for (const key of sharedKeys) {
+    if (typeof shared.common[key] !== "string")
+      throw new Error(`${file}: missing shared text ${key}`);
+  }
   const attributeKeys = Array.from(
     html.matchAll(/data-i18n-attrs="([^"]+)"/g),
     (match) => {
